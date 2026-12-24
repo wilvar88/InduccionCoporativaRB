@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-24T17:07:57.932Z",
+  "ultimaActualizacion": "2026-12-24T17:08:17.172Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -29,7 +29,8 @@
     27,
     28,
     29,
-    30
+    30,
+    71
   ],
   "temasAgregados": [
     {
@@ -19539,7 +19540,7 @@
       "modulosCompletados": 3,
       "totalModulosHabilitados": 14,
       "temasVistos": 22,
-      "totalTemasHabilitados": 57,
+      "totalTemasHabilitados": 56,
       "porcentajeAvance": 39,
       "progresoModulos": {
         "1": {
@@ -21395,9 +21396,9 @@
       "ultimoTemaTitulo": "Bienestar",
       "modulosCompletados": 4,
       "totalModulosHabilitados": 14,
-      "temasVistos": 28,
-      "totalTemasHabilitados": 57,
-      "porcentajeAvance": 49,
+      "temasVistos": 27,
+      "totalTemasHabilitados": 56,
+      "porcentajeAvance": 48,
       "progresoModulos": {
         "1": {
           "0": true,
@@ -23801,8 +23802,8 @@
       "modulosCompletados": 8,
       "totalModulosHabilitados": 14,
       "temasVistos": 40,
-      "totalTemasHabilitados": 60,
-      "porcentajeAvance": 67,
+      "totalTemasHabilitados": 59,
+      "porcentajeAvance": 68,
       "progresoModulos": {
         "1": {
           "0": true,
@@ -24400,6 +24401,5 @@
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
-  "_syncJsFile": true
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
 }
