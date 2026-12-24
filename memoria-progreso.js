@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-12-24T16:53:57.703Z",
+  "ultimaActualizacion": "2026-12-24T16:54:13.662Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -91,7 +91,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-24T16:53:53.319Z"
+      "updatedAt": "2026-12-24T16:53:50.361Z"
     },
     {
       "colIndex": 1006,
@@ -106,7 +106,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-24T16:32:25.257Z"
+      "updatedAt": "2026-12-24T16:54:13.403Z"
     },
     {
       "colIndex": 1007,
@@ -648,7 +648,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-24T16:53:53.319Z"
+      "updatedAt": "2026-12-24T16:53:50.361Z"
     },
     "1006": {
       "colIndex": 1006,
@@ -663,7 +663,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-24T16:32:25.257Z"
+      "updatedAt": "2026-12-24T16:54:13.403Z"
     },
     "1007": {
       "colIndex": 1007,
