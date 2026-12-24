@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-11-25T21:57:43.252Z",
+  "ultimaActualizacion": "2026-12-24T16:53:50.745Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -24,7 +24,13 @@ window.RB_MEMORIA_INICIAL_JSON = {
     76,
     77,
     78,
-    79
+    79,
+    1004,
+    26,
+    27,
+    28,
+    29,
+    30
   ],
   "temasAgregados": [
     {
@@ -71,9 +77,54 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "popup": null,
       "isAddedByAdmin": true,
       "updatedAt": "2026-11-19T19:37:03.554Z"
+    },
+    {
+      "colIndex": 1005,
+      "moduloId": 4,
+      "titulo": "Perfiles Especiales",
+      "descripcion": "Ingresa aquí la descripción y los lineamientos principales de este tema para el Módulo 4: Tarjetas y medios de acceso.",
+      "tipo": "html",
+      "url": "",
+      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Perfiles Especiales | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);--warn:#b91c1c;\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(14px,2.2vh,24px) clamp(20px,4.5vw,56px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera */\n.header-container{\n  max-width:1250px;width:100%;margin:0 auto;\n  display:flex;justify-content:space-between;align-items:flex-start;flex-shrink:0;gap:16px;\n}\n.header-text{text-align:left}\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:4px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.78rem,.96vw,.9rem);color:#68788c;margin:5px 0 0;max-width:860px;line-height:1.4}\n\n.fare-pill{\n  background:var(--navy);color:#fff;\n  padding:8px 16px;border-radius:14px;\n  border:1px solid rgba(205,212,0,.6);\n  box-shadow:0 8px 20px rgba(0,30,71,.14);\n  text-align:right;flex-shrink:0;\n}\n.fare-pill small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}\n.fare-pill strong{font-size:clamp(1rem,1.45vw,1.3rem);font-weight:900;letter-spacing:-.02em}\n\n/* Contenedor central equilibrado */\n.main-content{\n  max-width:1250px;width:100%;margin:auto;\n  display:flex;flex-direction:column;\n  gap:clamp(12px,1.8vh,18px);\n}\n\n/* Banner explicativo del esquema actual */\n.scheme-banner{\n  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(247,250,252,.88));\n  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);\n  border:1px solid rgba(0,30,71,.08);\n  border-left:5px solid var(--lime);\n  border-radius:14px;\n  padding:clamp(10px,1.4vh,14px) 20px;\n  box-shadow:0 6px 18px rgba(0,30,71,.04);\n}\n.scheme-banner p{\n  margin:0;font-size:clamp(.78rem,.95vw,.88rem);line-height:1.48;color:var(--ink);\n}\n.scheme-banner strong{color:var(--navy)}\n\n/* Grid de 3 Perfiles Especiales sin espacios vacíos */\n.profiles-grid{\n  display:grid;\n  grid-template-columns:repeat(3,1fr);\n  gap:clamp(14px,2vw,24px);\n  align-items:stretch;\n}\n\n.profile-card{\n  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(247,250,252,.85));\n  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);\n  border:1px solid rgba(0,30,71,.08);\n  border-radius:20px;\n  padding:clamp(16px,2vh,22px);\n  box-shadow:0 10px 26px rgba(0,30,71,.05),inset 0 1px 0 rgba(255,255,255,.92);\n  display:flex;flex-direction:column;gap:12px;\n}\n\n.profile-top{\n  display:flex;align-items:center;justify-content:space-between;gap:10px;\n}\n.profile-badge{\n  font-size:.64rem;font-weight:900;text-transform:uppercase;letter-spacing:.1em;\n  padding:4px 10px;border-radius:99px;\n  background:rgba(0,30,71,.07);color:var(--navy);\n}\n.profile-tag{\n  font-size:.64rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;\n  color:#7c8600;background:rgba(205,212,0,.2);padding:4px 10px;border-radius:99px;\n}\n\n/* Contenedor de la imagen de la tarjeta */\n.profile-media{\n  width:100%;\n  height:clamp(130px,19vh,175px);\n  display:flex;align-items:center;justify-content:center;\n  padding:10px;\n  border-radius:14px;\n  background:radial-gradient(circle,rgba(205,212,0,.14) 0%,rgba(248,250,252,.65) 72%);\n  border:1px solid rgba(0,30,71,.05);\n}\n.profile-media img{\n  max-width:90%;\n  max-height:100%;\n  object-fit:contain;\n  filter:drop-shadow(0 12px 18px rgba(0,20,40,.2));\n}\n\n.profile-body{\n  display:flex;flex-direction:column;gap:6px;\n}\n.profile-card h2{\n  margin:0;\n  font-size:clamp(1rem,1.25vw,1.18rem);\n  font-weight:850;color:var(--navy);letter-spacing:-.02em;\n}\n.profile-card p{\n  margin:0;\n  font-size:clamp(.8rem,.96vw,.9rem);\n  color:#344a64;line-height:1.48;\n}\n\n/* Nota Operativa Inferior */\n.operational-note{\n  background:rgba(185,28,28,.06);\n  border:1px solid rgba(185,28,28,.24);\n  border-radius:14px;\n  padding:11px 18px;\n  display:flex;align-items:center;gap:14px;\n}\n.note-icon{font-size:1.35rem;flex-shrink:0}\n.note-text{font-size:clamp(.76rem,.94vw,.86rem);color:#7f1d1d;line-height:1.42}\n.note-text strong{color:#5a0b1e;font-weight:900}\n\n/* Footer */\n.footer{max-width:1250px;width:100%;margin:0 auto;padding-top:8px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,200px);max-height:32px;}\n.footer-copy{font-size:.62rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Responsive */\n@media(max-width:950px){\n  .profiles-grid{grid-template-columns:1fr}\n  .page{overflow-y:auto;height:auto;gap:18px}\n}\n@media(max-width:650px){\n  .header-container{flex-direction:column}\n  .fare-pill{text-align:left}\n  .operational-note{flex-direction:column;align-items:flex-start}\n  .footer{flex-direction:column;align-items:flex-start;margin-top:10px}\n  .footer-copy{text-align:left}\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n\n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Perfiles <span>Especiales</span></h1>\n        <p class=\"subtitle\">Esquema vigente de validación y asignación mensual de pasajes gratuitos (subsidio) para Adulto Mayor, Apoyo Ciudadano y Discapacidad.</p>\n      </div>\n      <div class=\"fare-pill\" aria-label=\"Tarifa plena vigente\">\n        <small>Tarifa Plena Vigente</small>\n        <strong>$3.550 COP</strong>\n      </div>\n    </div>\n  </header>\n\n  <div class=\"main-content\">\n\n    <!-- EXPLICACIÓN GENERAL DEL ESQUEMA -->\n    <section class=\"scheme-banner\">\n      <p>\n        <strong>Adulto Mayor, Apoyo Ciudadano y Discapacidad:</strong> Actualmente, el sistema <strong>no maneja tarifas preferenciales ni descuentos por viaje</strong>; todos los(as) usuarios(as) con perfiles especiales validan su ingreso con la tarifa plena vigente (<strong>$3.550</strong>). El beneficio de estas tarjetas opera bajo un esquema de <strong>pasajes gratuitos (subsidio) cargados mensualmente</strong> según la focalización socioeconómica del(a) ciudadano(a).\n      </p>\n    </section>\n\n    <!-- 3 TARJETAS DE PERFILES CON IMÁGENES -->\n    <section class=\"profiles-grid\">\n\n      <!-- 1. ADULTO MAYOR -->\n      <article class=\"profile-card\">\n        <div class=\"profile-top\">\n          <span class=\"profile-badge\">Tarifa Plena $3.550</span>\n          <span class=\"profile-tag\">Subsidio Mensual</span>\n        </div>\n        <div class=\"profile-media\">\n          <img src=\"https://wilvar88.github.io/Imagenes/TarjetaAdultoMayor.png\" alt=\"Tarjeta TuLlave Adulto Mayor\">\n        </div>\n        <div class=\"profile-body\">\n          <h2>Tarjeta Adulto Mayor</h2>\n          <p>Aplica tarifa plena ($3.550) por validación y cuenta con una carga mensual de pasajes gratis (subsidio) determinada exclusivamente por el nivel socioeconómico del(a) usuario(a).</p>\n        </div>\n      </article>\n\n      <!-- 2. APOYO CIUDADANO -->\n      <article class=\"profile-card\">\n        <div class=\"profile-top\">\n          <span class=\"profile-badge\">Tarifa Plena $3.550</span>\n          <span class=\"profile-tag\">Subsidio Mensual</span>\n        </div>\n        <div class=\"profile-media\">\n          <img src=\"https://wilvar88.github.io/Imagenes/TarjetaApoyoCiudadano.png\" alt=\"Tarjeta TuLlave Apoyo Ciudadano\">\n        </div>\n        <div class=\"profile-body\">\n          <h2>Tarjeta Apoyo Ciudadano</h2>\n          <p>Aplica tarifa plena ($3.550) por validación y recibe una asignación particular de pasajes gratuitos al mes, definida única y exclusivamente por su nivel socioeconómico.</p>\n        </div>\n      </article>\n\n      <!-- 3. DISCAPACIDAD -->\n      <article class=\"profile-card\">\n        <div class=\"profile-top\">\n          <span class=\"profile-badge\">Tarifa Plena $3.550</span>\n          <span class=\"profile-tag\">Subsidio Mensual</span>\n        </div>\n        <div class=\"profile-media\">\n          <img src=\"https://wilvar88.github.io/Imagenes/TarjetaDiscapacidad.png\" alt=\"Tarjeta TuLlave Discapacidad\">\n        </div>\n        <div class=\"profile-body\">\n          <h2>Tarjeta Discapacidad</h2>\n          <p>Aplica tarifa plena ($3.550) por validación y recibe una asignación particular de pasajes gratuitos al mes, definida única y exclusivamente por su nivel socioeconómico.</p>\n        </div>\n      </article>\n\n    </section>\n\n    <!-- NOTA OPERATIVA -->\n    <div class=\"operational-note\" role=\"note\" aria-label=\"Nota operativa\">\n      <div class=\"note-icon\">⚠️</div>\n      <div class=\"note-text\">\n        <strong>Nota operativa:</strong> No se debe confirmar ni asegurar una cantidad fija de pasajes para estos perfiles, ya que el número de viajes subsidiados al mes depende estrictamente de la clasificación socioeconómica de cada beneficiario(a).\n      </div>\n    </div>\n\n  </div>\n\n  <footer class=\"footer\">\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n</body>\n</html>",
+      "fileDataUrl": null,
+      "fileName": "Perfiles Especiales.html",
+      "audio": "",
+      "popup": null,
+      "isAddedByAdmin": true,
+      "updatedAt": "2026-12-24T16:53:50.361Z"
+    },
+    {
+      "colIndex": 1006,
+      "moduloId": 4,
+      "titulo": "Tarjetas Híbridas",
+      "descripcion": "Ingresa aquí la descripción y los lineamientos principales de este tema para el Módulo 4: Tarjetas y medios de acceso.",
+      "tipo": "html",
+      "url": "",
+      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Tarjetas Híbridas | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(14px,2.2vh,26px) clamp(20px,4.5vw,56px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera */\n.header-container{\n  max-width:1250px;width:100%;margin:0 auto;\n  display:flex;justify-content:space-between;align-items:flex-start;flex-shrink:0;\n}\n.header-text{text-align:left}\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:5px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.6rem,2.8vw,2.5rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.8rem,.98vw,.92rem);color:#68788c;margin:6px 0 0;max-width:900px;line-height:1.45}\n\n/* Layout principal de 2 columnas */\n.slide-layout{\n  flex:1;\n  display:grid;\n  grid-template-columns:minmax(310px,.92fr) minmax(0,1.35fr);\n  gap:clamp(20px,3.2vw,42px);\n  max-width:1250px;width:100%;\n  margin:14px auto;\n  min-height:0;\n  align-items:center;\n}\n\n/* Columna Izquierda: Tarjetas + 4 Entidades Aliadas */\n.left-showcase{\n  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(247,250,252,.86));\n  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);\n  border:1px solid rgba(0,30,71,.08);\n  border-radius:24px;\n  padding:clamp(18px,2.4vh,26px);\n  box-shadow:0 20px 45px rgba(0,30,71,.07),inset 0 1px 0 rgba(255,255,255,.92);\n  display:flex;flex-direction:column;gap:16px;\n}\n\n.showcase-header{\n  display:flex;align-items:center;justify-content:space-between;gap:10px;\n}\n.badge{\n  background:var(--navy);color:#fff;\n  font-size:.64rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;\n  padding:6px 12px;border-radius:8px;\n}\n.count-pill{\n  background:rgba(205,212,0,.22);border:1px solid rgba(174,182,0,.55);\n  color:var(--navy);font-size:.66rem;font-weight:900;\n  padding:5px 11px;border-radius:99px;\n}\n\n.media-box{\n  width:100%;\n  height:clamp(160px,24vh,230px);\n  border-radius:16px;\n  background:radial-gradient(circle,rgba(205,212,0,.16) 0%,rgba(248,250,252,.7) 72%);\n  border:1px solid rgba(0,30,71,.06);\n  display:flex;align-items:center;justify-content:center;\n  padding:14px;\n}\n.media-box img{\n  max-width:92%;\n  max-height:100%;\n  object-fit:contain;\n  filter:drop-shadow(0 14px 22px rgba(0,20,40,.2));\n}\n\n.banks-section{\n  border-top:1px solid rgba(0,30,71,.08);\n  padding-top:14px;\n}\n.banks-label{\n  font-size:.72rem;font-weight:850;text-transform:uppercase;letter-spacing:.1em;\n  color:var(--navy);margin:0 0 10px;\n}\n.banks-grid{\n  display:grid;\n  grid-template-columns:repeat(2,1fr);\n  gap:10px;\n}\n.bank-item{\n  background:rgba(0,30,71,.04);\n  border:1px solid rgba(0,30,71,.1);\n  border-radius:12px;\n  padding:10px 12px;\n  display:flex;align-items:center;gap:8px;\n  font-size:clamp(.76rem,.92vw,.86rem);\n  font-weight:800;color:var(--navy);\n}\n.bank-dot{\n  width:8px;height:8px;border-radius:50%;\n  background:var(--lime);border:1px solid #8b9400;flex-shrink:0;\n}\n\n/* Columna Derecha: Características y Funcionamiento */\n.right-info{\n  display:flex;flex-direction:column;\n  gap:clamp(10px,1.5vh,14px);\n}\n.section-kicker{\n  margin:0;\n  font-size:.76rem;font-weight:900;text-transform:uppercase;\n  letter-spacing:.14em;color:#7c8600;\n}\n\n.feature-card{\n  background:rgba(255,255,255,.88);\n  backdrop-filter:blur(12px);\n  border:1px solid rgba(0,30,71,.07);\n  border-radius:16px;\n  padding:clamp(12px,1.6vh,16px) 18px;\n  display:flex;gap:14px;align-items:flex-start;\n  box-shadow:0 6px 18px rgba(0,30,71,.04);\n}\n.feature-icon{\n  flex-shrink:0;\n  width:42px;height:42px;\n  background:radial-gradient(circle,rgba(205,212,0,.28) 0%,rgba(205,212,0,.06) 100%);\n  border:1px solid rgba(174,182,0,.38);\n  border-radius:12px;\n  display:grid;place-items:center;\n  font-size:1.25rem;color:var(--navy);\n}\n.feature-text h2{\n  margin:0 0 4px;\n  font-size:clamp(.88rem,1.08vw,1rem);\n  color:var(--navy);font-weight:850;\n}\n.feature-text p{\n  margin:0;\n  font-size:clamp(.76rem,.94vw,.86rem);\n  color:#344a64;line-height:1.45;\n}\n\n/* Footer */\n.footer{max-width:1250px;width:100%;margin:0 auto;padding-top:8px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,200px);max-height:32px;}\n.footer-copy{font-size:.62rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Responsive */\n@media(max-width:950px){\n  .slide-layout{grid-template-columns:1fr;gap:18px}\n  .page{overflow-y:auto;height:auto;gap:16px}\n}\n@media(max-width:600px){\n  .banks-grid{grid-template-columns:1fr}\n  .footer{flex-direction:column;align-items:flex-start;margin-top:10px}\n  .footer-copy{text-align:left}\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n\n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Tarjetas <span>Híbridas</span></h1>\n        <p class=\"subtitle\">Tarjetas emitidas por entidades aliadas que integran servicios financieros (débito o crédito) con la funcionalidad de acceso TuLlave para el Sistema Integrado de Transporte Público.</p>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"slide-layout\">\n\n    <!-- COLUMNA IZQUIERDA: IMAGEN Y ENTIDADES CON CONVENIO -->\n    <div class=\"left-showcase\">\n      <div class=\"showcase-header\">\n        <span class=\"badge\">Tarjetas Híbridas con Convenio</span>\n        <span class=\"count-pill\">4 Entidades Vigentes</span>\n      </div>\n\n      <div class=\"media-box\">\n        <img src=\"https://wilvar88.github.io/Imagenes/TarjetasHibridas.png\" alt=\"Tarjetas Híbridas con Convenio\">\n      </div>\n\n      <div class=\"banks-section\">\n        <p class=\"banks-label\">Únicamente con convenio vigente:</p>\n        <div class=\"banks-grid\">\n          <div class=\"bank-item\"><span class=\"bank-dot\"></span>Bancolombia</div>\n          <div class=\"bank-item\"><span class=\"bank-dot\"></span>Codensa (Crédito Fácil)</div>\n          <div class=\"bank-item\"><span class=\"bank-dot\"></span>Banco de Bogotá</div>\n          <div class=\"bank-item\"><span class=\"bank-dot\"></span>AV Villas</div>\n        </div>\n      </div>\n    </div>\n\n    <!-- COLUMNA DERECHA: CARACTERÍSTICAS Y FUNCIONAMIENTO -->\n    <div class=\"right-info\">\n      <p class=\"section-kicker\">Características y funcionamiento del medio de pago híbrido</p>\n\n      <article class=\"feature-card\">\n        <div class=\"feature-icon\">📲</div>\n        <div class=\"feature-text\">\n          <h2>Personalización virtual y transbordos</h2>\n          <p>Las tarjetas híbridas se pueden personalizar de forma virtual, lo que permite al(a) usuario(a) acceder al beneficio de transbordos en caso de que lo desee.</p>\n        </div>\n      </article>\n\n      <article class=\"feature-card\">\n        <div class=\"feature-icon\">💳</div>\n        <div class=\"feature-text\">\n          <h2>Bolsillo modalidad de transporte</h2>\n          <p>Cuentan con un chip interno que habilita un bolsillo adicional llamado bolsillo modalidad de transporte, haciendo que el plástico opere de manera equivalente a una tarjeta básica del sistema.</p>\n        </div>\n      </article>\n\n      <article class=\"feature-card\">\n        <div class=\"feature-icon\">💵</div>\n        <div class=\"feature-text\">\n          <h2>Recarga directa en taquilla</h2>\n          <p>Si el(la) usuario(a) lo desea, puede recargar su tarjeta débito o crédito con dinero propio directamente en las taquillas del sistema.</p>\n        </div>\n      </article>\n\n      <article class=\"feature-card\">\n        <div class=\"feature-icon\">🏦</div>\n        <div class=\"feature-text\">\n          <h2>Débito o cupo bancario</h2>\n          <p>Todo valor que se descuente directamente de la cuenta de ahorros, corriente o cupo de crédito asociado a la tarjeta depende única y exclusivamente del acuerdo comercial establecido entre el(la) usuario(a) y su entidad financiera.</p>\n        </div>\n      </article>\n    </div>\n\n  </section>\n\n  <footer class=\"footer\">\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n</body>\n</html>",
+      "fileDataUrl": null,
+      "fileName": "Tarjetas Híbridas.html",
+      "audio": "",
+      "popup": null,
+      "isAddedByAdmin": true,
+      "updatedAt": "2026-12-24T16:32:25.257Z"
+    },
+    {
+      "colIndex": 1007,
+      "moduloId": 4,
+      "titulo": "Condiciones y Usos",
+      "descripcion": "Ingresa aquí la descripción y los lineamientos principales de este tema para el Módulo 4: Tarjetas y medios de acceso.",
+      "tipo": "html",
+      "url": "",
+      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Condiciones y Usos | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);--warn:#b91c1c;\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(14px,2.4vh,26px) clamp(20px,4.5vw,56px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera */\n.header-container{\n  max-width:1250px;width:100%;margin:0 auto;\n  display:flex;justify-content:space-between;align-items:flex-start;flex-shrink:0;gap:16px;\n}\n.header-text{text-align:left}\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:5px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.6rem,2.8vw,2.5rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.8rem,.98vw,.92rem);color:#68788c;margin:6px 0 0;max-width:860px;line-height:1.45}\n\n.fare-pill{\n  background:var(--navy);color:#fff;\n  padding:8px 16px;border-radius:14px;\n  border:1px solid rgba(205,212,0,.6);\n  box-shadow:0 8px 20px rgba(0,30,71,.14);\n  text-align:right;flex-shrink:0;\n}\n.fare-pill small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}\n.fare-pill strong{font-size:clamp(1rem,1.45vw,1.3rem);font-weight:900;letter-spacing:-.02em}\n\n/* Cuadrícula 2x2 equilibrada */\n.conditions-grid{\n  max-width:1250px;width:100%;margin:auto;\n  display:grid;\n  grid-template-columns:repeat(2,1fr);\n  gap:clamp(16px,2.2vw,26px);\n  align-items:stretch;\n}\n\n.condition-card{\n  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(247,250,252,.86));\n  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);\n  border:1px solid rgba(0,30,71,.08);\n  border-radius:22px;\n  padding:clamp(18px,2.5vh,26px) clamp(20px,2.4vw,28px);\n  box-shadow:0 12px 28px rgba(0,30,71,.05),inset 0 1px 0 rgba(255,255,255,.92);\n  display:flex;flex-direction:column;justify-content:space-between;gap:14px;\n  position:relative;\n  overflow:hidden;\n}\n.condition-card:before{\n  content:\"\";position:absolute;top:0;left:0;width:5px;height:100%;\n  background:var(--lime);\n}\n.condition-card.is-warn:before{\n  background:var(--warn);\n}\n\n.card-top{\n  display:flex;align-items:center;justify-content:space-between;gap:12px;\n}\n.card-title-group{\n  display:flex;align-items:center;gap:14px;min-width:0;\n}\n.card-icon{\n  width:48px;height:48px;border-radius:14px;\n  background:radial-gradient(circle,rgba(205,212,0,.28) 0%,rgba(205,212,0,.06) 100%);\n  border:1px solid rgba(174,182,0,.38);\n  display:grid;place-items:center;font-size:1.45rem;flex-shrink:0;\n}\n.is-warn .card-icon{\n  background:radial-gradient(circle,rgba(185,28,28,.14) 0%,rgba(185,28,28,.03) 100%);\n  border:1px solid rgba(185,28,28,.24);\n}\n\n.card-index{\n  display:block;font-size:.62rem;font-weight:900;letter-spacing:.16em;\n  text-transform:uppercase;color:#7c8600;margin-bottom:2px;\n}\n.is-warn .card-index{color:var(--warn)}\n\n.condition-card h2{\n  margin:0;font-size:clamp(1.02rem,1.3vw,1.22rem);\n  font-weight:850;color:var(--navy);letter-spacing:-.02em;line-height:1.18;\n}\n\n.pill-tag{\n  font-size:.64rem;font-weight:850;text-transform:uppercase;letter-spacing:.08em;\n  padding:5px 11px;border-radius:99px;white-space:nowrap;flex-shrink:0;\n  background:rgba(0,30,71,.06);color:var(--navy);\n  border:1px solid rgba(0,30,71,.1);\n}\n.pill-tag.lime{\n  background:rgba(205,212,0,.22);color:var(--navy);border-color:rgba(174,182,0,.5);\n}\n.pill-tag.warn{\n  background:rgba(185,28,28,.08);color:var(--warn);border-color:rgba(185,28,28,.25);\n}\n\n.condition-card p{\n  margin:0;\n  font-size:clamp(.84rem,1vw,.95rem);\n  color:#344a64;line-height:1.56;\n}\n.condition-card p strong{color:var(--navy)}\n\n/* Chips de bancos autorizados en tarjeta 4 */\n.banks-chips{\n  display:flex;flex-wrap:wrap;gap:8px;margin-top:2px;\n}\n.bank-chip{\n  display:inline-flex;align-items:center;gap:6px;\n  background:rgba(0,30,71,.045);border:1px solid rgba(0,30,71,.1);\n  border-radius:10px;padding:6px 11px;\n  font-size:.76rem;font-weight:800;color:var(--navy);\n}\n.bank-chip:before{\n  content:\"\";width:7px;height:7px;border-radius:50%;\n  background:var(--lime);border:1px solid #8b9400;\n}\n\n/* Footer */\n.footer{max-width:1250px;width:100%;margin:0 auto;padding-top:8px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,200px);max-height:32px;}\n.footer-copy{font-size:.62rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Responsive */\n@media(max-width:900px){\n  .conditions-grid{grid-template-columns:1fr;gap:14px}\n  .page{overflow-y:auto;height:auto;gap:18px}\n}\n@media(max-width:600px){\n  .header-container{flex-direction:column}\n  .fare-pill{text-align:left}\n  .card-top{flex-direction:column;align-items:flex-start}\n  .footer{flex-direction:column;align-items:flex-start;margin-top:10px}\n  .footer-copy{text-align:left}\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n\n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Condiciones <span>y Usos</span></h1>\n        <p class=\"subtitle\">Lineamientos generales de operación, tarifación, asignación de subsidios y uso autorizado de los medios de acceso en el sistema.</p>\n      </div>\n      <div class=\"fare-pill\" aria-label=\"Tarifa plena vigente\">\n        <small>Tarifa Plena Vigente</small>\n        <strong>$3.550 COP</strong>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"conditions-grid\">\n\n    <!-- 1. TARIFA UNIFICADA -->\n    <article class=\"condition-card\">\n      <div class=\"card-top\">\n        <div class=\"card-title-group\">\n          <div class=\"card-icon\">💳</div>\n          <div>\n            <span class=\"card-index\">Condición 01</span>\n            <h2>Tarifa unificada</h2>\n          </div>\n        </div>\n        <span class=\"pill-tag lime\">$3.550 / Validación</span>\n      </div>\n      <p>\n        Todos los medios de acceso y perfiles especiales operan bajo el cobro de la <strong>tarifa plena vigente ($3.550)</strong> por validación.\n      </p>\n    </article>\n\n    <!-- 2. ASIGNACIÓN DE SUBSIDIOS -->\n    <article class=\"condition-card\">\n      <div class=\"card-top\">\n        <div class=\"card-title-group\">\n          <div class=\"card-icon\">🎟️</div>\n          <div>\n            <span class=\"card-index\">Condición 02</span>\n            <h2>Asignación de subsidios</h2>\n          </div>\n        </div>\n        <span class=\"pill-tag\">Variable por nivel</span>\n      </div>\n      <p>\n        Los beneficios para perfiles especiales (<strong>Adulto Mayor y Apoyo Ciudadano</strong>) consisten en paquetes mensuales de pasajes gratuitos variables, sujetos únicamente al nivel socioeconómico del(a) titular, por lo cual <strong>no existe una cantidad estándar garantizada</strong>.\n      </p>\n    </article>\n\n    <!-- 3. USO PERSONAL E INTRANSFERIBLE -->\n    <article class=\"condition-card is-warn\">\n      <div class=\"card-top\">\n        <div class=\"card-title-group\">\n          <div class=\"card-icon\">🛡️</div>\n          <div>\n            <span class=\"card-index\">Condición 03</span>\n            <h2>Uso personal e intransferible</h2>\n          </div>\n        </div>\n        <span class=\"pill-tag warn\">Bloqueo por mal uso</span>\n      </div>\n      <p>\n        Las tarjetas personalizadas (física o virtualmente), con perfil especial (subsidio) e híbridas son de <strong>uso exclusivo del(a) titular registrado(a)</strong>. El uso indebido o préstamo a terceros(as) conlleva el <strong>bloqueo del beneficio</strong>.\n      </p>\n    </article>\n\n    <!-- 4. MEDIOS HÍBRIDOS AUTORIZADOS -->\n    <article class=\"condition-card\">\n      <div class=\"card-top\">\n        <div class=\"card-title-group\">\n          <div class=\"card-icon\">🏦</div>\n          <div>\n            <span class=\"card-index\">Condición 04</span>\n            <h2>Medios híbridos autorizados</h2>\n          </div>\n        </div>\n        <span class=\"pill-tag\">4 Convenios activos</span>\n      </div>\n      <p>\n        Solo se aceptan como tarjetas híbridas los plásticos emitidos bajo los convenios activos con las siguientes entidades:\n      </p>\n      <div class=\"banks-chips\" aria-label=\"Entidades con convenio activo\">\n        <span class=\"bank-chip\">Bancolombia</span>\n        <span class=\"bank-chip\">Codensa</span>\n        <span class=\"bank-chip\">Banco de Bogotá</span>\n        <span class=\"bank-chip\">AV Villas</span>\n      </div>\n    </article>\n\n  </section>\n\n  <footer class=\"footer\">\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n</body>\n</html>",
+      "fileDataUrl": null,
+      "fileName": "Condiciones y Usos.html",
+      "audio": "",
+      "popup": null,
+      "isAddedByAdmin": true,
+      "updatedAt": "2026-12-24T16:36:54.776Z"
     }
   ],
-  "totalTemasPersonalizados": 44,
+  "totalTemasPersonalizados": 42,
   "contenidosTemas": {
     "2": {
       "colIndex": 2,
@@ -313,81 +364,6 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "popup": null,
       "isAddedByAdmin": false,
       "updatedAt": "2026-11-10T20:53:54.950Z"
-    },
-    "26": {
-      "colIndex": 26,
-      "moduloId": 4,
-      "titulo": "Discapacidad",
-      "descripcion": "Medio de acceso con beneficio de subsidio mensual dirigido a población con discapacidad registrada en el Distrito.",
-      "tipo": "html",
-      "url": "",
-      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Tarjeta TuLlave Discapacidad | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(15px,3vh,30px) clamp(20px,5vw,60px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera sin botón */\n.header-container {\n  max-width: 1200px;\n  width: 100%;\n  margin: 0 auto;\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  flex-shrink: 0;\n}\n.header-text { text-align: left; }\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.85rem,1.1vw,1rem);color:#68788c;margin:12px 0 0;max-width:850px;line-height:1.5}\n\n/* Layout del Slide (2 columnas) */\n.slide-layout {\n  flex: 1;\n  display: flex;\n  align-items: center;\n  gap: clamp(20px, 4vw, 50px);\n  max-width: 1200px;\n  width: 100%;\n  margin: 20px auto;\n  min-height: 0; \n}\n\n/* Columna Izquierda: Showcase de la Tarjeta */\n.device-showcase {\n  flex: 0 0 42%;\n  height: clamp(300px, 60vh, 500px);\n  position: relative;\n  border-radius: 28px;\n  background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(247,250,252,.85));\n  backdrop-filter: blur(16px);\n  -webkit-backdrop-filter: blur(16px);\n  border: 1px solid rgba(0,30,71,.08);\n  box-shadow: 0 25px 50px rgba(0,30,71,.08), inset 0 1px 0 rgba(255,255,255,.9);\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  padding: 30px;\n  cursor: pointer;\n  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;\n}\n.device-showcase:hover {\n  transform: translateY(-8px);\n  box-shadow: 0 35px 60px rgba(0,30,71,.12), 0 0 0 4px rgba(205,212,0,.15);\n  border-color: rgba(205,212,0,.8);\n}\n.device-showcase:before {\n  content: \"\";\n  position: absolute;\n  width: 70%; height: 70%;\n  background: radial-gradient(circle, rgba(205,212,0,0.15) 0%, transparent 70%);\n  z-index: 0;\n  border-radius: 50%;\n  transition: background .4s ease;\n}\n.device-showcase:hover:before {\n  background: radial-gradient(circle, rgba(205,212,0,0.3) 0%, rgba(205,212,0,0.05) 70%, transparent 100%);\n}\n\n.device-img {\n  position: relative;\n  z-index: 1;\n  width: 85%;\n  max-width: 350px;\n  object-fit: contain;\n  filter: drop-shadow(0 20px 30px rgba(0,20,40,0.25));\n  transition: transform .4s ease;\n}\n.device-showcase:hover .device-img {\n  transform: scale(1.05) rotate(-2deg);\n}\n\n.badge {\n  position: absolute;\n  top: 24px; left: 24px;\n  background: var(--navy);\n  color: #fff;\n  font-size: 0.65rem;\n  font-weight: 800;\n  letter-spacing: 0.15em;\n  text-transform: uppercase;\n  padding: 6px 14px;\n  border-radius: 8px;\n  z-index: 2;\n  box-shadow: 0 4px 12px rgba(0,30,71,0.2);\n}\n.action-hint-large {\n  position: absolute;\n  bottom: 30px;\n  font-size: .75rem;\n  font-weight: 800;\n  letter-spacing: .12em;\n  text-transform: uppercase;\n  color: #899500;\n  background: rgba(205,212,0,.15);\n  padding: 10px 24px;\n  border-radius: 99px;\n  transition: background .2s, color .2s;\n  z-index: 2;\n}\n.device-showcase:hover .action-hint-large {\n  background: var(--lime);\n  color: var(--navy);\n}\n\n/* Columna Derecha: Información */\n.device-info {\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n  gap: clamp(10px, 1.5vh, 15px);\n  overflow-y: auto;\n  padding-right: 10px;\n  height: 100%;\n  justify-content: center;\n}\n.info-desc {\n  font-size: clamp(.9rem, 1.2vw, 1.05rem);\n  color: var(--muted);\n  line-height: 1.6;\n  margin: 0 0 5px;\n}\n\n/* Tarjetas de características */\n.feature-card {\n  background: rgba(255,255,255,.85);\n  border: 1px solid rgba(0,30,71,.06);\n  border-radius: 16px;\n  padding: clamp(12px, 1.5vh, 18px) 18px;\n  display: flex;\n  gap: 16px;\n  align-items: flex-start;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.feature-card:hover {\n  transform: translateX(6px);\n  box-shadow: 0 8px 24px rgba(0,30,71,.06);\n  border-color: rgba(205,212,0,.4);\n}\n.feature-icon {\n  flex-shrink: 0;\n  width: 40px; height: 40px;\n  background: rgba(205,212,0,.2);\n  border-radius: 10px;\n  display: grid;\n  place-items: center;\n  font-size: 1.2rem;\n  color: var(--navy);\n}\n.feature-text h3 {\n  margin: 0 0 4px;\n  font-size: clamp(.85rem, 1.1vw, .95rem);\n  color: var(--navy);\n  font-weight: 800;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.feature-text h3 span.price-tag {\n  color: #005b8c;\n  font-weight: 900;\n  background: rgba(0,91,140,0.1);\n  padding: 2px 8px;\n  border-radius: 6px;\n  font-size: 0.8rem;\n}\n.feature-text p {\n  margin: 0;\n  font-size: clamp(.75rem, 1vw, .85rem);\n  color: var(--ink);\n  line-height: 1.45;\n}\n\n/* Footer */\n.footer{max-width:1200px;width:100%;margin:0 auto;padding-top:12px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,240px);max-height:40px;}\n.footer-copy{font-size:.65rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Modal 3D Flip-Card */\n.modal{position:fixed;inset:0;z-index:20;background:rgba(0,17,42,.42);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,34px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s ease}\n.modal.open{opacity:1;visibility:visible}\n.modal-shell{width:min(950px,100%);height:min(620px,calc(100vh - 36px));position:relative;perspective:1600px;transform:translateY(22px) scale(.94);transition:transform .45s cubic-bezier(.2,.8,.2,1)}\n.modal.open .modal-shell{transform:translateY(0) scale(1)}\n.modal-card{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .82s cubic-bezier(.2,.75,.2,1);border-radius:28px}\n.modal-card.flipped{transform:rotateY(180deg)}\n.modal-face{position:absolute;inset:0;border-radius:28px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 35px 90px rgba(0,12,34,.28),0 4px 18px rgba(0,12,34,.12);border:1px solid rgba(255,255,255,.8)}\n\n.modal-front{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(247,250,252,.89));backdrop-filter:blur(22px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;color:var(--navy)}\n.modal-front:before{content:\"\";position:absolute;inset:14px;border:1px solid rgba(0,30,71,.09);border-radius:19px;pointer-events:none}\n.modal-front .big-index{font-size:.78rem;letter-spacing:.2em;font-weight:900;color:#899500;margin-bottom:22px}\n.modal-front h2{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.04;letter-spacing:-.04em;margin:0;max-width:750px}\n.modal-front .front-instruction{margin-top:45px;padding:11px 18px;border-radius:999px;background:rgba(205,212,0,.18);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}\n\n.modal-back{transform:rotateY(180deg);background:linear-gradient(135deg,rgba(255,255,255,.97),rgba(246,249,252,.94));backdrop-filter:blur(24px);display:flex;flex-direction:column;padding:clamp(24px,4vw,48px);color:var(--ink)}\n.modal-back:before{content:\"\";position:absolute;inset:12px;border:1px solid rgba(0,30,71,.09);border-radius:19px;pointer-events:none}\n.modal-top{display:flex;align-items:center;justify-content:space-between;gap:15px;position:relative;z-index:1;padding-right:46px}\n.modal-kicker{font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;font-weight:900;color:#8b9400}\n.close{position:absolute;right:25px;top:23px;z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid rgba(0,30,71,.14);background:rgba(255,255,255,.8);color:var(--navy);font-size:1.35rem;cursor:pointer;display:grid;place-items:center;transition:.2s}\n.close:hover{background:var(--lime);border-color:var(--lime);transform:rotate(90deg)}\n\n.detail-layout{display:grid;grid-template-columns:minmax(200px,.78fr) minmax(0,1.5fr);gap:clamp(20px,4vw,48px);align-items:center;flex:1;min-height:0;position:relative;z-index:1;padding:22px 8px 14px}\n.detail-aside{border-right:1px solid rgba(0,30,71,.12);padding-right:clamp(16px,3vw,34px)}\n.detail-icon{font-size:clamp(3.8rem,6vw,5.5rem);line-height:.9;color:var(--navy);opacity:0.8;margin-bottom:12px}\n.detail-aside h2{font-size:clamp(1.35rem,2vw,1.8rem);line-height:1.08;letter-spacing:-.04em;color:var(--navy);margin:0 0 12px}\n.detail-aside .tagline{font-size:.88rem;font-weight:800;color:#7a8798}\n\n.detail-content{min-width:0; overflow-y:auto; padding-right:10px; height:100%; display:flex; flex-direction:column; justify-content:center;}\n.detail-content p{font-size:clamp(.88rem,1vw,1rem);line-height:1.62;color:#344a64;margin:0 0 13px}\n.detail-content p:last-of-type{margin-bottom:0}\n\n/* Cajas de Beneficios en el Modal */\n.benefits-container { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 15px; }\n.benefit-box { background: rgba(0,91,140,.08); padding: 12px; border-radius: 12px; border: 1px solid rgba(0,91,140,.2); }\n.benefit-box strong { display: block; color: var(--navy-2); font-size: 0.85rem; margin-bottom: 4px; }\n.benefit-box span { font-size: 0.8rem; color: var(--ink); line-height: 1.3; display: block;}\n\n.modal-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid rgba(0,30,71,.10);padding-top:14px;position:relative;z-index:1}\n.modal-note{font-size:.68rem;line-height:1.4;color:#78879a;max-width:75%}\n.modal-count{font-size:.68rem;font-weight:900;letter-spacing:.12em;color:#8c9600;white-space:nowrap}\n\n/* Responsive */\n@media(max-width: 900px){\n  .slide-layout { flex-direction: column; gap: 20px; overflow-y: auto; padding-bottom: 20px; }\n  .device-showcase { flex: 0 0 auto; width: 100%; height: 320px; }\n  .page { overflow-y: auto; }\n}\n@media(max-width: 600px){\n  .header-container { flex-direction: column; gap: 15px; }\n  .footer { flex-direction: column; align-items: flex-start; margin-top: 25px; }\n  .footer-copy { text-align: left; }\n  .detail-layout{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;padding:18px 2px 10px;overflow:auto}\n  .detail-aside{border-right:0;border-bottom:1px solid rgba(0,30,71,.12);padding:0 0 12px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}\n  .detail-icon{font-size:3rem;grid-row:span 2;margin:0}.detail-aside h2{font-size:1.3rem;margin:0 0 4px}.detail-aside .tagline{font-size:.73rem}\n  .modal-shell{height:calc(100dvh - 16px);max-height:760px}.modal-card,.modal-face{border-radius:20px}.modal-back{padding:22px 20px 18px}.modal-top{padding-right:42px}.close{right:17px;top:16px;width:36px;height:36px}\n  .benefits-container { grid-template-columns: 1fr; }\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n  \n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Subsidio por <span>Discapacidad</span></h1>\n        <p class=\"subtitle\">Conoce el medio de pago personalizado diseñado para garantizar el acceso al sistema con beneficios y tarifas diferenciales a la población con discapacidad.</p>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"slide-layout\">\n    \n    <!-- LADO IZQUIERDO: SHOWCASE DE LA TARJETA -->\n    <div class=\"device-showcase card-trigger\" data-card=\"0\" aria-label=\"Ver detalle técnico\">\n      <div class=\"badge\">Perfil Tarifario Especial</div>\n      \n      <!-- Imagen de la Tarjeta Discapacidad -->\n      <img class=\"device-img\" src=\"https://wilvar88.github.io/Imagenes/TarjetaDiscapacidad.png\" alt=\"Tarjeta TuLlave Discapacidad\">\n      \n      <span class=\"action-hint-large\">Ver Detalle y Beneficios ↗</span>\n    </div>\n\n    <!-- LADO DERECHO: INFORMACIÓN RÁPIDA -->\n    <div class=\"device-info\">\n      <p class=\"info-desc\">\n        La <b>Tarjeta TuLlave Apoyo Ciudadano (Discapacidad)</b> otorga un subsidio de transporte mensual financiado por el Distrito a las personas inscritas en el registro de la Secretaría de Salud.\n      </p>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">💳</div>\n        <div class=\"feature-text\">\n          <h3>Costo de Emisión <span class=\"price-tag\">$8.000 COP</span></h3>\n          <p>La tarjeta tiene un valor único por el plástico. Debe ser tramitada y adquirida directamente por el beneficiario en los Puntos de Atención Especializados (CAS).</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">💰</div>\n        <div class=\"feature-text\">\n          <h3>Subsidio Mensual del Distrito</h3>\n          <p>El Distrito deposita mensualmente un valor económico en la cuenta del usuario. Este saldo se activa o se \"descarga\" automáticamente al pasar la tarjeta por los validadores o terminales TCS.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">✅</div>\n        <div class=\"feature-text\">\n          <h3>Beneficios Base (TuLlave Plus)</h3>\n          <p>Al ser una tarjeta personalizada, hereda todos los beneficios de la TuLlave Plus: Transbordos integrados con descuentos y hasta 2 viajes a crédito en caso de emergencia.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">🛡️</div>\n        <div class=\"feature-text\">\n          <h3>Protección de Saldo y Subsidio</h3>\n          <p>En caso de pérdida o robo, el usuario puede bloquear la tarjeta. Recaudo Bogotá garantiza la recuperación del saldo propio y del subsidio asignado transfiriéndolo al nuevo plástico.</p>\n        </div>\n      </div>\n\n    </div>\n  </section>\n\n  <footer class=\"footer\">\n    <!-- LOGO CORPORATIVO EN SVG PURO -->\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n<!-- MODAL INTERACTIVO -->\n<div class=\"modal\" id=\"detailModal\" aria-hidden=\"true\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Detalle de la Tarjeta\">\n  <div class=\"modal-shell\">\n    <div class=\"modal-card\" id=\"modalCard\">\n      <!-- FRENTE DEL MODAL -->\n      <section class=\"modal-face modal-front\">\n        <div class=\"big-index\" id=\"frontIndex\">TARJETA</div>\n        <h2 id=\"frontTitle\">TITULO</h2>\n        <div class=\"front-instruction\">Procesando detalle...</div>\n      </section>\n      <!-- REVERSO DEL MODAL (INFO) -->\n      <section class=\"modal-face modal-back\">\n        <div class=\"modal-top\"><span class=\"modal-kicker\" id=\"detailKicker\">Medio de Pago</span></div>\n        <button class=\"close\" id=\"closeModal\" aria-label=\"Cerrar detalle\">×</button>\n        <div class=\"detail-layout\">\n          <aside class=\"detail-aside\">\n            <div class=\"detail-icon\" id=\"detailIcon\">ℹ️</div>\n            <h2 id=\"detailTitle\">TITULO</h2>\n            <div class=\"tagline\" id=\"detailTagline\">Línea descriptiva</div>\n          </aside>\n          <!-- Contenido Dinámico -->\n          <div class=\"detail-content\" id=\"detailContent\"></div>\n        </div>\n        <div class=\"modal-bottom\">\n          <span class=\"modal-note\" id=\"detailNote\">Infraestructura financiera SIRCI.</span>\n          <span class=\"modal-count\" id=\"detailCount\">01 / 01</span>\n        </div>\n      </section>\n    </div>\n  </div>\n</div>\n\n<script>\n// Data específica para la Tarjeta de Discapacidad\nconst components = [\n {\n  title: \"TARJETA DISCAPACIDAD\", icon: \"♿\", tagline: \"Apoyo a Población con Discapacidad\", kicker: \"Perfil Tarifario Especial\",\n  paragraphs: [\n   \"Es una tarjeta personalizada de uso intransferible, diseñada tecnológicamente por Recaudo Bogotá para garantizar la movilidad incluyente. Su costo de emisión o reposición es de $8.000 COP.\",\n   \"Para obtenerla, el usuario debe estar registrado formalmente en el Registro de Localización y Caracterización de Personas con Discapacidad (RLCPD) validado por la Secretaría de Salud.\"\n  ],\n  benefits: [\n    { label: \"Carga de Subsidio (Descarga)\", text: \"El subsidio mensual no se cobra en efectivo; se deposita digitalmente y se hace efectivo al acercar la tarjeta a un Validador (BCA/Bus) o a una Terminal de Consulta de Saldo (TCS).\" },\n    { label: \"Uso de Saldo Propio\", text: \"Una vez el usuario agota el subsidio entregado por el Distrito, la tarjeta sigue funcionando con el saldo propio que el usuario haya recargado.\" },\n    { label: \"Transbordos Integrados\", text: \"Al igual que la TuLlave Plus, mantiene los beneficios de integración tarifaria, permitiendo cambios entre buses zonales y troncales sin doble cobro en una ventana de 110 minutos.\" },\n    { label: \"Protección Total\", text: \"El sistema bloquea inmediatamente la tarjeta al reportarse pérdida, asegurando tanto los fondos propios del usuario como el saldo restante del subsidio.\" }\n  ],\n  note: \"Tarjeta intransferible (Bloqueo por uso indebido).\"\n }\n];\n\nconst modal = document.getElementById(\"detailModal\");\nconst card = document.getElementById(\"modalCard\");\nconst closeBtn = document.getElementById(\"closeModal\");\nlet lastFocus = null, flipTimer = null;\n\nfunction openDetail(index) {\n const d = components[index];\n lastFocus = document.activeElement;\n \n // Llenar Frente\n document.getElementById(\"frontIndex\").textContent = `TARJETA ${String(index + 1).padStart(2, \"0\")}`;\n document.getElementById(\"frontTitle\").textContent = d.title;\n document.getElementById(\"detailKicker\").textContent = d.kicker;\n \n // Llenar Reverso (Textos)\n document.getElementById(\"detailIcon\").textContent = d.icon;\n document.getElementById(\"detailTitle\").textContent = d.title;\n document.getElementById(\"detailTagline\").textContent = d.tagline;\n document.getElementById(\"detailNote\").textContent = d.note;\n document.getElementById(\"detailCount\").textContent = `01 / 01`;\n \n // Construir Contenido Dinámico\n const content = document.getElementById(\"detailContent\");\n content.replaceChildren(); \n \n // Textos base\n d.paragraphs.forEach(text => {\n   const p = document.createElement(\"p\");\n   p.textContent = text;\n   content.appendChild(p);\n });\n\n // Caja de Beneficios\n if(d.benefits) {\n   const bContainer = document.createElement(\"div\");\n   bContainer.className = \"benefits-container\";\n   \n   d.benefits.forEach(b => {\n     const box = document.createElement(\"div\");\n     box.className = \"benefit-box\";\n     box.innerHTML = `<strong>${b.label}</strong><span>${b.text}</span>`;\n     bContainer.appendChild(box);\n   });\n   \n   content.appendChild(bContainer);\n }\n \n // Disparar Modal\n modal.classList.add(\"open\");\n modal.setAttribute(\"aria-hidden\", \"false\");\n card.classList.remove(\"flipped\");\n \n clearTimeout(flipTimer);\n flipTimer = setTimeout(() => card.classList.add(\"flipped\"), 170);\n document.body.style.overflow = \"hidden\";\n closeBtn.focus({preventScroll: true});\n}\n\nfunction closeDetail() {\n modal.classList.remove(\"open\");\n modal.setAttribute(\"aria-hidden\", \"true\");\n card.classList.remove(\"flipped\");\n document.body.style.overflow = \"\";\n clearTimeout(flipTimer);\n if(lastFocus) lastFocus.focus({preventScroll: true});\n}\n\ndocument.querySelectorAll(\".card-trigger\").forEach(btn => \n  btn.addEventListener(\"click\", () => openDetail(Number(btn.dataset.card)))\n);\ncloseBtn.addEventListener(\"click\", closeDetail);\nmodal.addEventListener(\"click\", e => { if(e.target === modal) closeDetail() });\ndocument.addEventListener(\"keydown\", e => { if(e.key === \"Escape\" && modal.classList.contains(\"open\")) closeDetail() });\n</script>\n</body>\n</html>",
-      "fileDataUrl": null,
-      "fileName": "Tarjeta TuLlave con Subsidio por Discapacidad.html",
-      "audio": "",
-      "popup": null,
-      "isAddedByAdmin": false,
-      "updatedAt": "2026-11-10T21:01:44.982Z"
-    },
-    "27": {
-      "colIndex": 27,
-      "moduloId": 4,
-      "titulo": "Adulto Mayor",
-      "descripcion": "Tarifa diferencial para personas mayores beneficiarias de acuerdo con la normatividad distrital vigente.",
-      "tipo": "html",
-      "url": "",
-      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Tarjeta TuLlave Adulto Mayor | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(15px,3vh,30px) clamp(20px,5vw,60px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera sin botón */\n.header-container {\n  max-width: 1200px;\n  width: 100%;\n  margin: 0 auto;\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  flex-shrink: 0;\n}\n.header-text { text-align: left; }\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.85rem,1.1vw,1rem);color:#68788c;margin:12px 0 0;max-width:850px;line-height:1.5}\n\n/* Layout del Slide (2 columnas) */\n.slide-layout {\n  flex: 1;\n  display: flex;\n  align-items: center;\n  gap: clamp(20px, 4vw, 50px);\n  max-width: 1200px;\n  width: 100%;\n  margin: 20px auto;\n  min-height: 0; \n}\n\n/* Columna Izquierda: Showcase de la Tarjeta */\n.device-showcase {\n  flex: 0 0 42%;\n  height: clamp(300px, 60vh, 500px);\n  position: relative;\n  border-radius: 28px;\n  background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(247,250,252,.85));\n  backdrop-filter: blur(16px);\n  -webkit-backdrop-filter: blur(16px);\n  border: 1px solid rgba(0,30,71,.08);\n  box-shadow: 0 25px 50px rgba(0,30,71,.08), inset 0 1px 0 rgba(255,255,255,.9);\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  padding: 30px;\n  cursor: pointer;\n  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;\n}\n.device-showcase:hover {\n  transform: translateY(-8px);\n  box-shadow: 0 35px 60px rgba(0,30,71,.12), 0 0 0 4px rgba(205,212,0,.15);\n  border-color: rgba(205,212,0,.8);\n}\n.device-showcase:before {\n  content: \"\";\n  position: absolute;\n  width: 70%; height: 70%;\n  background: radial-gradient(circle, rgba(205,212,0,0.15) 0%, transparent 70%);\n  z-index: 0;\n  border-radius: 50%;\n  transition: background .4s ease;\n}\n.device-showcase:hover:before {\n  background: radial-gradient(circle, rgba(205,212,0,0.3) 0%, rgba(205,212,0,0.05) 70%, transparent 100%);\n}\n\n.device-img {\n  position: relative;\n  z-index: 1;\n  width: 85%;\n  max-width: 350px;\n  object-fit: contain;\n  filter: drop-shadow(0 20px 30px rgba(0,20,40,0.25));\n  transition: transform .4s ease;\n}\n.device-showcase:hover .device-img {\n  transform: scale(1.05) rotate(-2deg);\n}\n\n.badge {\n  position: absolute;\n  top: 24px; left: 24px;\n  background: var(--navy);\n  color: #fff;\n  font-size: 0.65rem;\n  font-weight: 800;\n  letter-spacing: 0.15em;\n  text-transform: uppercase;\n  padding: 6px 14px;\n  border-radius: 8px;\n  z-index: 2;\n  box-shadow: 0 4px 12px rgba(0,30,71,0.2);\n}\n.action-hint-large {\n  position: absolute;\n  bottom: 30px;\n  font-size: .75rem;\n  font-weight: 800;\n  letter-spacing: .12em;\n  text-transform: uppercase;\n  color: #899500;\n  background: rgba(205,212,0,.15);\n  padding: 10px 24px;\n  border-radius: 99px;\n  transition: background .2s, color .2s;\n  z-index: 2;\n}\n.device-showcase:hover .action-hint-large {\n  background: var(--lime);\n  color: var(--navy);\n}\n\n/* Columna Derecha: Información */\n.device-info {\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n  gap: clamp(10px, 1.5vh, 15px);\n  overflow-y: auto;\n  padding-right: 10px;\n  height: 100%;\n  justify-content: center;\n}\n.info-desc {\n  font-size: clamp(.9rem, 1.2vw, 1.05rem);\n  color: var(--muted);\n  line-height: 1.6;\n  margin: 0 0 5px;\n}\n\n/* Tarjetas de características */\n.feature-card {\n  background: rgba(255,255,255,.85);\n  border: 1px solid rgba(0,30,71,.06);\n  border-radius: 16px;\n  padding: clamp(12px, 1.5vh, 18px) 18px;\n  display: flex;\n  gap: 16px;\n  align-items: flex-start;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.feature-card:hover {\n  transform: translateX(6px);\n  box-shadow: 0 8px 24px rgba(0,30,71,.06);\n  border-color: rgba(205,212,0,.4);\n}\n.feature-icon {\n  flex-shrink: 0;\n  width: 40px; height: 40px;\n  background: rgba(205,212,0,.2);\n  border-radius: 10px;\n  display: grid;\n  place-items: center;\n  font-size: 1.2rem;\n  color: var(--navy);\n}\n.feature-text h3 {\n  margin: 0 0 4px;\n  font-size: clamp(.85rem, 1.1vw, .95rem);\n  color: var(--navy);\n  font-weight: 800;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.feature-text h3 span.price-tag {\n  color: #007a33;\n  font-weight: 900;\n  background: rgba(0,122,51,0.1);\n  padding: 2px 8px;\n  border-radius: 6px;\n  font-size: 0.8rem;\n}\n.feature-text p {\n  margin: 0;\n  font-size: clamp(.75rem, 1vw, .85rem);\n  color: var(--ink);\n  line-height: 1.45;\n}\n\n/* Footer */\n.footer{max-width:1200px;width:100%;margin:0 auto;padding-top:12px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,240px);max-height:40px;}\n.footer-copy{font-size:.65rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Modal 3D Flip-Card */\n.modal{position:fixed;inset:0;z-index:20;background:rgba(0,17,42,.42);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,34px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s ease}\n.modal.open{opacity:1;visibility:visible}\n.modal-shell{width:min(950px,100%);height:min(620px,calc(100vh - 36px));position:relative;perspective:1600px;transform:translateY(22px) scale(.94);transition:transform .45s cubic-bezier(.2,.8,.2,1)}\n.modal.open .modal-shell{transform:translateY(0) scale(1)}\n.modal-card{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .82s cubic-bezier(.2,.75,.2,1);border-radius:28px}\n.modal-card.flipped{transform:rotateY(180deg)}\n.modal-face{position:absolute;inset:0;border-radius:28px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 35px 90px rgba(0,12,34,.28),0 4px 18px rgba(0,12,34,.12);border:1px solid rgba(255,255,255,.8)}\n\n.modal-front{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(247,250,252,.89));backdrop-filter:blur(22px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;color:var(--navy)}\n.modal-front:before{content:\"\";position:absolute;inset:14px;border:1px solid rgba(0,30,71,.09);border-radius:19px;pointer-events:none}\n.modal-front .big-index{font-size:.78rem;letter-spacing:.2em;font-weight:900;color:#899500;margin-bottom:22px}\n.modal-front h2{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.04;letter-spacing:-.04em;margin:0;max-width:750px}\n.modal-front .front-instruction{margin-top:45px;padding:11px 18px;border-radius:999px;background:rgba(205,212,0,.18);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}\n\n.modal-back{transform:rotateY(180deg);background:linear-gradient(135deg,rgba(255,255,255,.97),rgba(246,249,252,.94));backdrop-filter:blur(24px);display:flex;flex-direction:column;padding:clamp(24px,4vw,48px);color:var(--ink)}\n.modal-back:before{content:\"\";position:absolute;inset:12px;border:1px solid rgba(0,30,71,.09);border-radius:19px;pointer-events:none}\n.modal-top{display:flex;align-items:center;justify-content:space-between;gap:15px;position:relative;z-index:1;padding-right:46px}\n.modal-kicker{font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;font-weight:900;color:#8b9400}\n.close{position:absolute;right:25px;top:23px;z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid rgba(0,30,71,.14);background:rgba(255,255,255,.8);color:var(--navy);font-size:1.35rem;cursor:pointer;display:grid;place-items:center;transition:.2s}\n.close:hover{background:var(--lime);border-color:var(--lime);transform:rotate(90deg)}\n\n.detail-layout{display:grid;grid-template-columns:minmax(200px,.78fr) minmax(0,1.5fr);gap:clamp(20px,4vw,48px);align-items:center;flex:1;min-height:0;position:relative;z-index:1;padding:22px 8px 14px}\n.detail-aside{border-right:1px solid rgba(0,30,71,.12);padding-right:clamp(16px,3vw,34px)}\n.detail-icon{font-size:clamp(3.8rem,6vw,5.5rem);line-height:.9;color:var(--navy);opacity:0.8;margin-bottom:12px}\n.detail-aside h2{font-size:clamp(1.35rem,2vw,1.8rem);line-height:1.08;letter-spacing:-.04em;color:var(--navy);margin:0 0 12px}\n.detail-aside .tagline{font-size:.88rem;font-weight:800;color:#7a8798}\n\n.detail-content{min-width:0; overflow-y:auto; padding-right:10px; height:100%; display:flex; flex-direction:column; justify-content:center;}\n.detail-content p{font-size:clamp(.88rem,1vw,1rem);line-height:1.62;color:#344a64;margin:0 0 13px}\n.detail-content p:last-of-type{margin-bottom:0}\n\n/* Caja de alerta/limitación */\n.warning-box { background: rgba(227,0,27,.06); padding: 12px 18px; border-radius: 12px; margin-top: 15px; border: 1px solid rgba(227,0,27,.2); display:flex; gap:12px; align-items:flex-start;}\n.warning-box span.w-icon { font-size: 1.5rem; }\n.warning-box div { font-size: 0.85rem; color: #7a1029; line-height: 1.4; }\n.warning-box div strong { display: block; margin-bottom: 4px; color: #5a0b1e; font-size: 0.9rem;}\n\n/* Cajas de Beneficios en el Modal */\n.benefits-container { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 15px; }\n.benefit-box { background: rgba(0,122,51,.08); padding: 12px; border-radius: 12px; border: 1px solid rgba(0,122,51,.2); }\n.benefit-box strong { display: block; color: #007a33; font-size: 0.85rem; margin-bottom: 4px; }\n.benefit-box span { font-size: 0.8rem; color: var(--ink); line-height: 1.3; display: block;}\n\n.modal-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid rgba(0,30,71,.10);padding-top:14px;position:relative;z-index:1}\n.modal-note{font-size:.68rem;line-height:1.4;color:#78879a;max-width:75%}\n.modal-count{font-size:.68rem;font-weight:900;letter-spacing:.12em;color:#8c9600;white-space:nowrap}\n\n/* Responsive */\n@media(max-width: 900px){\n  .slide-layout { flex-direction: column; gap: 20px; overflow-y: auto; padding-bottom: 20px; }\n  .device-showcase { flex: 0 0 auto; width: 100%; height: 320px; }\n  .page { overflow-y: auto; }\n}\n@media(max-width: 600px){\n  .header-container { flex-direction: column; gap: 15px; }\n  .footer { flex-direction: column; align-items: flex-start; margin-top: 25px; }\n  .footer-copy { text-align: left; }\n  .detail-layout{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;padding:18px 2px 10px;overflow:auto}\n  .detail-aside{border-right:0;border-bottom:1px solid rgba(0,30,71,.12);padding:0 0 12px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}\n  .detail-icon{font-size:3rem;grid-row:span 2;margin:0}.detail-aside h2{font-size:1.3rem;margin:0 0 4px}.detail-aside .tagline{font-size:.73rem}\n  .modal-shell{height:calc(100dvh - 16px);max-height:760px}.modal-card,.modal-face{border-radius:20px}.modal-back{padding:22px 20px 18px}.modal-top{padding-right:42px}.close{right:17px;top:16px;width:36px;height:36px}\n  .benefits-container { grid-template-columns: 1fr; }\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n  \n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Tarjeta TuLlave <span>Adulto Mayor</span></h1>\n        <p class=\"subtitle\">Medio de pago personalizado que otorga un descuento en la tarifa a ciudadanos mayores de 62 años, garantizando una movilidad accesible e integrada.</p>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"slide-layout\">\n    \n    <!-- LADO IZQUIERDO: SHOWCASE DE LA TARJETA -->\n    <div class=\"device-showcase card-trigger\" data-card=\"0\" aria-label=\"Ver detalle técnico\">\n      <div class=\"badge\">Tarifa Diferencial</div>\n      \n      <!-- Imagen de la Tarjeta Adulto Mayor -->\n      <img class=\"device-img\" src=\"https://wilvar88.github.io/Imagenes/TarjetaAdultoMayor.png\" alt=\"Tarjeta TuLlave Adulto Mayor\">\n      \n      <span class=\"action-hint-large\">Ver Detalle y Restricciones ↗</span>\n    </div>\n\n    <!-- LADO DERECHO: INFORMACIÓN RÁPIDA -->\n    <div class=\"device-info\">\n      <p class=\"info-desc\">\n        La <b>Tarjeta TuLlave Adulto Mayor</b> está diseñada operativamente para otorgar una reducción en el costo del pasaje (hasta por 30 viajes al mes) a ciudadanos que superen los 62 años de edad.\n      </p>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">💳</div>\n        <div class=\"feature-text\">\n          <h3>Costo de Emisión <span class=\"price-tag\">$8.000 COP</span></h3>\n          <p>La tarjeta tiene un valor único por el plástico. Debe ser tramitada y adquirida directamente por el beneficiario (con su documento de identidad) en los Puntos de Atención Especializados.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">📉</div>\n        <div class=\"feature-text\">\n          <h3>Descuento Tarifario (No Subsidio)</h3>\n          <p>A diferencia de la tarjeta de discapacidad, <b>esta tarjeta no recibe recargas gratuitas ni subsidios depositados</b>. El beneficio consiste exclusivamente en un descuento automático al debitar el pasaje en el validador.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">⏱️</div>\n        <div class=\"feature-text\">\n          <h3>Bloqueo Temporal (Anti-Passback)</h3>\n          <p>Para evitar fraudes o que se pague el pasaje a terceros usando el descuento, la tarjeta <b>se bloquea temporalmente (aprox. 20 minutos)</b> en el mismo bus o estación después de cada validación.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">✅</div>\n        <div class=\"feature-text\">\n          <h3>Beneficios Plus</h3>\n          <p>Al estar personalizada, también cuenta con los beneficios de transbordos integrados, viajes a crédito y recuperación del saldo en caso de pérdida o robo.</p>\n        </div>\n      </div>\n\n    </div>\n  </section>\n\n  <footer class=\"footer\">\n    <!-- LOGO CORPORATIVO EN SVG PURO -->\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n<!-- MODAL INTERACTIVO -->\n<div class=\"modal\" id=\"detailModal\" aria-hidden=\"true\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Detalle de la Tarjeta\">\n  <div class=\"modal-shell\">\n    <div class=\"modal-card\" id=\"modalCard\">\n      <!-- FRENTE DEL MODAL -->\n      <section class=\"modal-face modal-front\">\n        <div class=\"big-index\" id=\"frontIndex\">TARJETA</div>\n        <h2 id=\"frontTitle\">TITULO</h2>\n        <div class=\"front-instruction\">Procesando detalle...</div>\n      </section>\n      <!-- REVERSO DEL MODAL (INFO) -->\n      <section class=\"modal-face modal-back\">\n        <div class=\"modal-top\"><span class=\"modal-kicker\" id=\"detailKicker\">Medio de Pago</span></div>\n        <button class=\"close\" id=\"closeModal\" aria-label=\"Cerrar detalle\">×</button>\n        <div class=\"detail-layout\">\n          <aside class=\"detail-aside\">\n            <div class=\"detail-icon\" id=\"detailIcon\">ℹ️</div>\n            <h2 id=\"detailTitle\">TITULO</h2>\n            <div class=\"tagline\" id=\"detailTagline\">Línea descriptiva</div>\n          </aside>\n          <!-- Contenido Dinámico -->\n          <div class=\"detail-content\" id=\"detailContent\"></div>\n        </div>\n        <div class=\"modal-bottom\">\n          <span class=\"modal-note\" id=\"detailNote\">Infraestructura financiera SIRCI.</span>\n          <span class=\"modal-count\" id=\"detailCount\">01 / 01</span>\n        </div>\n      </section>\n    </div>\n  </div>\n</div>\n\n<script>\n// Data específica para la Tarjeta Adulto Mayor\nconst components = [\n {\n  title: \"TARJETA ADULTO MAYOR\", icon: \"👴🏼\", tagline: \"Tarifa Diferencial (+62 años)\", kicker: \"Descuento en Sistema\",\n  paragraphs: [\n   \"Es una tarjeta personalizada y estrictamente intransferible. La plataforma central de Recaudo Bogotá asigna un perfil tarifario especial que deduce un valor inferior al pasaje regular, beneficiando la economía del adulto mayor.\",\n   \"Su costo de emisión es de $8.000 COP. Es importante destacar que el usuario debe recargar su propio dinero para viajar, ya que el sistema no le abona ningún subsidio mensual.\"\n  ],\n  warning: {\n    label: \"Bloqueo Temporal (Anti-Passback)\",\n    desc: \"El sistema está programado para impedir el cobro múltiple del beneficio. Al validar la tarjeta en un torniquete o bus, se genera un <b>bloqueo automático por aproximadamente 20 minutos</b> en ese mismo punto o vehículo. Esto garantiza que la tarjeta sea de uso exclusivo de su titular y evita que se paguen pasajes con descuento a acompañantes.\"\n  },\n  benefits: [\n    { label: \"Descuento en Pasaje\", text: \"Al acercar la tarjeta al validador (NFC), el equipo reconoce el perfil y cobra una tarifa inferior a la estándar, válido hasta por 30 viajes al mes.\" },\n    { label: \"Transbordos Integrados\", text: \"Mantiene los beneficios de la TuLlave Plus, permitiendo realizar cambios entre diferentes componentes (Zonal/Troncal) con descuento en una ventana de 110 minutos.\" },\n    { label: \"Recuperación de Saldo\", text: \"En caso de extravío, el adulto mayor puede bloquear la tarjeta telefónicamente y transferir su saldo a un nuevo plástico.\" }\n  ],\n  note: \"Tarjeta intransferible (Sujeta a bloqueo por uso indebido).\"\n }\n];\n\nconst modal = document.getElementById(\"detailModal\");\nconst card = document.getElementById(\"modalCard\");\nconst closeBtn = document.getElementById(\"closeModal\");\nlet lastFocus = null, flipTimer = null;\n\nfunction openDetail(index) {\n const d = components[index];\n lastFocus = document.activeElement;\n \n // Llenar Frente\n document.getElementById(\"frontIndex\").textContent = `TARJETA ${String(index + 1).padStart(2, \"0\")}`;\n document.getElementById(\"frontTitle\").textContent = d.title;\n document.getElementById(\"detailKicker\").textContent = d.kicker;\n \n // Llenar Reverso (Textos)\n document.getElementById(\"detailIcon\").textContent = d.icon;\n document.getElementById(\"detailTitle\").textContent = d.title;\n document.getElementById(\"detailTagline\").textContent = d.tagline;\n document.getElementById(\"detailNote\").textContent = d.note;\n document.getElementById(\"detailCount\").textContent = `01 / 01`;\n \n // Construir Contenido Dinámico\n const content = document.getElementById(\"detailContent\");\n content.replaceChildren(); \n \n // Textos base\n d.paragraphs.forEach(text => {\n   const p = document.createElement(\"p\");\n   p.textContent = text;\n   content.appendChild(p);\n });\n\n // Caja de advertencia (Limitaciones operativas / Anti-passback)\n if(d.warning) {\n   const wBox = document.createElement(\"div\");\n   wBox.className = \"warning-box\";\n   wBox.innerHTML = `\n     <span class=\"w-icon\">🛑</span>\n     <div>\n       <strong>${d.warning.label}</strong>\n       ${d.warning.desc}\n     </div>\n   `;\n   content.appendChild(wBox);\n }\n\n // Caja de Beneficios\n if(d.benefits) {\n   const bContainer = document.createElement(\"div\");\n   bContainer.className = \"benefits-container\";\n   \n   d.benefits.forEach(b => {\n     const box = document.createElement(\"div\");\n     box.className = \"benefit-box\";\n     box.innerHTML = `<strong>${b.label}</strong><span>${b.text}</span>`;\n     bContainer.appendChild(box);\n   });\n   \n   content.appendChild(bContainer);\n }\n \n // Disparar Modal\n modal.classList.add(\"open\");\n modal.setAttribute(\"aria-hidden\", \"false\");\n card.classList.remove(\"flipped\");\n \n clearTimeout(flipTimer);\n flipTimer = setTimeout(() => card.classList.add(\"flipped\"), 170);\n document.body.style.overflow = \"hidden\";\n closeBtn.focus({preventScroll: true});\n}\n\nfunction closeDetail() {\n modal.classList.remove(\"open\");\n modal.setAttribute(\"aria-hidden\", \"true\");\n card.classList.remove(\"flipped\");\n document.body.style.overflow = \"\";\n clearTimeout(flipTimer);\n if(lastFocus) lastFocus.focus({preventScroll: true});\n}\n\ndocument.querySelectorAll(\".card-trigger\").forEach(btn => \n  btn.addEventListener(\"click\", () => openDetail(Number(btn.dataset.card)))\n);\ncloseBtn.addEventListener(\"click\", closeDetail);\nmodal.addEventListener(\"click\", e => { if(e.target === modal) closeDetail() });\ndocument.addEventListener(\"keydown\", e => { if(e.key === \"Escape\" && modal.classList.contains(\"open\")) closeDetail() });\n</script>\n</body>\n</html>",
-      "fileDataUrl": null,
-      "fileName": "Tarjeta TuLlave Adulto Mayor.html",
-      "audio": "",
-      "popup": null,
-      "isAddedByAdmin": false,
-      "updatedAt": "2026-11-10T21:10:04.910Z"
-    },
-    "28": {
-      "colIndex": 28,
-      "moduloId": 4,
-      "titulo": "Apoyo Ciudadano",
-      "descripcion": "Incentivo tarifario focalizado para ciudadanos clasificados en los grupos definidos del Sisbén en Bogotá.",
-      "tipo": "html",
-      "url": "",
-      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Tarjeta TuLlave Apoyo Ciudadano | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(15px,3vh,30px) clamp(20px,5vw,60px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera sin botón */\n.header-container {\n  max-width: 1200px;\n  width: 100%;\n  margin: 0 auto;\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  flex-shrink: 0;\n}\n.header-text { text-align: left; }\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.85rem,1.1vw,1rem);color:#68788c;margin:12px 0 0;max-width:850px;line-height:1.5}\n\n/* Layout del Slide (2 columnas) */\n.slide-layout {\n  flex: 1;\n  display: flex;\n  align-items: center;\n  gap: clamp(20px, 4vw, 50px);\n  max-width: 1200px;\n  width: 100%;\n  margin: 20px auto;\n  min-height: 0; \n}\n\n/* Columna Izquierda: Showcase de la Tarjeta */\n.device-showcase {\n  flex: 0 0 42%;\n  height: clamp(300px, 60vh, 500px);\n  position: relative;\n  border-radius: 28px;\n  background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(247,250,252,.85));\n  backdrop-filter: blur(16px);\n  -webkit-backdrop-filter: blur(16px);\n  border: 1px solid rgba(0,30,71,.08);\n  box-shadow: 0 25px 50px rgba(0,30,71,.08), inset 0 1px 0 rgba(255,255,255,.9);\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  padding: 30px;\n  cursor: pointer;\n  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;\n}\n.device-showcase:hover {\n  transform: translateY(-8px);\n  box-shadow: 0 35px 60px rgba(0,30,71,.12), 0 0 0 4px rgba(205,212,0,.15);\n  border-color: rgba(205,212,0,.8);\n}\n.device-showcase:before {\n  content: \"\";\n  position: absolute;\n  width: 70%; height: 70%;\n  background: radial-gradient(circle, rgba(205,212,0,0.15) 0%, transparent 70%);\n  z-index: 0;\n  border-radius: 50%;\n  transition: background .4s ease;\n}\n.device-showcase:hover:before {\n  background: radial-gradient(circle, rgba(205,212,0,0.3) 0%, rgba(205,212,0,0.05) 70%, transparent 100%);\n}\n\n.device-img {\n  position: relative;\n  z-index: 1;\n  width: 85%;\n  max-width: 350px;\n  object-fit: contain;\n  filter: drop-shadow(0 20px 30px rgba(0,20,40,0.25));\n  transition: transform .4s ease;\n}\n.device-showcase:hover .device-img {\n  transform: scale(1.05) rotate(-2deg);\n}\n\n.badge {\n  position: absolute;\n  top: 24px; left: 24px;\n  background: var(--navy);\n  color: #fff;\n  font-size: 0.65rem;\n  font-weight: 800;\n  letter-spacing: 0.15em;\n  text-transform: uppercase;\n  padding: 6px 14px;\n  border-radius: 8px;\n  z-index: 2;\n  box-shadow: 0 4px 12px rgba(0,30,71,0.2);\n}\n.action-hint-large {\n  position: absolute;\n  bottom: 30px;\n  font-size: .75rem;\n  font-weight: 800;\n  letter-spacing: .12em;\n  text-transform: uppercase;\n  color: #899500;\n  background: rgba(205,212,0,.15);\n  padding: 10px 24px;\n  border-radius: 99px;\n  transition: background .2s, color .2s;\n  z-index: 2;\n}\n.device-showcase:hover .action-hint-large {\n  background: var(--lime);\n  color: var(--navy);\n}\n\n/* Columna Derecha: Información */\n.device-info {\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n  gap: clamp(10px, 1.5vh, 15px);\n  overflow-y: auto;\n  padding-right: 10px;\n  height: 100%;\n  justify-content: center;\n}\n.info-desc {\n  font-size: clamp(.9rem, 1.2vw, 1.05rem);\n  color: var(--muted);\n  line-height: 1.6;\n  margin: 0 0 5px;\n}\n\n/* Tarjetas de características */\n.feature-card {\n  background: rgba(255,255,255,.85);\n  border: 1px solid rgba(0,30,71,.06);\n  border-radius: 16px;\n  padding: clamp(12px, 1.5vh, 18px) 18px;\n  display: flex;\n  gap: 16px;\n  align-items: flex-start;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.feature-card:hover {\n  transform: translateX(6px);\n  box-shadow: 0 8px 24px rgba(0,30,71,.06);\n  border-color: rgba(205,212,0,.4);\n}\n.feature-icon {\n  flex-shrink: 0;\n  width: 40px; height: 40px;\n  background: rgba(205,212,0,.2);\n  border-radius: 10px;\n  display: grid;\n  place-items: center;\n  font-size: 1.2rem;\n  color: var(--navy);\n}\n.feature-text h3 {\n  margin: 0 0 4px;\n  font-size: clamp(.85rem, 1.1vw, .95rem);\n  color: var(--navy);\n  font-weight: 800;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.feature-text h3 span.price-tag {\n  color: #d95818;\n  font-weight: 900;\n  background: rgba(217,88,24,0.1);\n  padding: 2px 8px;\n  border-radius: 6px;\n  font-size: 0.8rem;\n}\n.feature-text h3 span.free-tag {\n  color: #007a33;\n  font-weight: 900;\n  background: rgba(0,122,51,0.1);\n  padding: 2px 8px;\n  border-radius: 6px;\n  font-size: 0.8rem;\n}\n.feature-text p {\n  margin: 0;\n  font-size: clamp(.75rem, 1vw, .85rem);\n  color: var(--ink);\n  line-height: 1.45;\n}\n\n/* Footer */\n.footer{max-width:1200px;width:100%;margin:0 auto;padding-top:12px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,240px);max-height:40px;}\n.footer-copy{font-size:.65rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Modal 3D Flip-Card */\n.modal{position:fixed;inset:0;z-index:20;background:rgba(0,17,42,.42);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,34px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s ease}\n.modal.open{opacity:1;visibility:visible}\n.modal-shell{width:min(950px,100%);height:min(620px,calc(100vh - 36px));position:relative;perspective:1600px;transform:translateY(22px) scale(.94);transition:transform .45s cubic-bezier(.2,.8,.2,1)}\n.modal.open .modal-shell{transform:translateY(0) scale(1)}\n.modal-card{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .82s cubic-bezier(.2,.75,.2,1);border-radius:28px}\n.modal-card.flipped{transform:rotateY(180deg)}\n.modal-face{position:absolute;inset:0;border-radius:28px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 35px 90px rgba(0,12,34,.28),0 4px 18px rgba(0,12,34,.12);border:1px solid rgba(255,255,255,.8)}\n\n.modal-front{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(247,250,252,.89));backdrop-filter:blur(22px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;color:var(--navy)}\n.modal-front:before{content:\"\";position:absolute;inset:14px;border:1px solid rgba(0,30,71,.09);border-radius:19px;pointer-events:none}\n.modal-front .big-index{font-size:.78rem;letter-spacing:.2em;font-weight:900;color:#899500;margin-bottom:22px}\n.modal-front h2{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.04;letter-spacing:-.04em;margin:0;max-width:750px}\n.modal-front .front-instruction{margin-top:45px;padding:11px 18px;border-radius:999px;background:rgba(205,212,0,.18);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}\n\n.modal-back{transform:rotateY(180deg);background:linear-gradient(135deg,rgba(255,255,255,.97),rgba(246,249,252,.94));backdrop-filter:blur(24px);display:flex;flex-direction:column;padding:clamp(24px,4vw,48px);color:var(--ink)}\n.modal-back:before{content:\"\";position:absolute;inset:12px;border:1px solid rgba(0,30,71,.09);border-radius:19px;pointer-events:none}\n.modal-top{display:flex;align-items:center;justify-content:space-between;gap:15px;position:relative;z-index:1;padding-right:46px}\n.modal-kicker{font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;font-weight:900;color:#8b9400}\n.close{position:absolute;right:25px;top:23px;z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid rgba(0,30,71,.14);background:rgba(255,255,255,.8);color:var(--navy);font-size:1.35rem;cursor:pointer;display:grid;place-items:center;transition:.2s}\n.close:hover{background:var(--lime);border-color:var(--lime);transform:rotate(90deg)}\n\n.detail-layout{display:grid;grid-template-columns:minmax(200px,.78fr) minmax(0,1.5fr);gap:clamp(20px,4vw,48px);align-items:center;flex:1;min-height:0;position:relative;z-index:1;padding:22px 8px 14px}\n.detail-aside{border-right:1px solid rgba(0,30,71,.12);padding-right:clamp(16px,3vw,34px)}\n.detail-icon{font-size:clamp(3.8rem,6vw,5.5rem);line-height:.9;color:var(--navy);opacity:0.8;margin-bottom:12px}\n.detail-aside h2{font-size:clamp(1.35rem,2vw,1.8rem);line-height:1.08;letter-spacing:-.04em;color:var(--navy);margin:0 0 12px}\n.detail-aside .tagline{font-size:.88rem;font-weight:800;color:#7a8798}\n\n/* CONTENEDOR CORREGIDO: flex-start para que el contenido fluya desde arriba */\n.detail-content {\n  min-width: 0; \n  overflow-y: auto; \n  padding-right: 10px; \n  height: 100%; \n  display: flex; \n  flex-direction: column; \n  justify-content: flex-start; /* CORRECCIÓN APLICADA */\n  padding-top: 5px;\n  padding-bottom: 10px;\n}\n.detail-content p{font-size:clamp(.88rem,1vw,1rem);line-height:1.62;color:#344a64;margin:0 0 13px}\n.detail-content p:last-of-type{margin-bottom:0}\n\n/* Caja de alerta/limitación */\n.warning-box { background: rgba(227,0,27,.06); padding: 12px 18px; border-radius: 12px; margin-top: 5px; margin-bottom: 10px; border: 1px solid rgba(227,0,27,.2); display:flex; gap:12px; align-items:flex-start; flex-shrink: 0;}\n.warning-box span.w-icon { font-size: 1.5rem; }\n.warning-box div { font-size: 0.85rem; color: #7a1029; line-height: 1.4; }\n.warning-box div strong { display: block; margin-bottom: 4px; color: #5a0b1e; font-size: 0.9rem;}\n\n/* Cajas de Beneficios en el Modal */\n.benefits-container { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 5px; flex-shrink: 0; }\n.benefit-box { background: rgba(217,88,24,.08); padding: 12px; border-radius: 12px; border: 1px solid rgba(217,88,24,.2); }\n.benefit-box strong { display: block; color: #d95818; font-size: 0.85rem; margin-bottom: 4px; }\n.benefit-box span { font-size: 0.8rem; color: var(--ink); line-height: 1.3; display: block;}\n\n.modal-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid rgba(0,30,71,.10);padding-top:14px;position:relative;z-index:1}\n.modal-note{font-size:.68rem;line-height:1.4;color:#78879a;max-width:75%}\n.modal-count{font-size:.68rem;font-weight:900;letter-spacing:.12em;color:#8c9600;white-space:nowrap}\n\n/* Responsive */\n@media(max-width: 900px){\n  .slide-layout { flex-direction: column; gap: 20px; overflow-y: auto; padding-bottom: 20px; }\n  .device-showcase { flex: 0 0 auto; width: 100%; height: 320px; }\n  .page { overflow-y: auto; }\n}\n@media(max-width: 600px){\n  .header-container { flex-direction: column; gap: 15px; }\n  .footer { flex-direction: column; align-items: flex-start; margin-top: 25px; }\n  .footer-copy { text-align: left; }\n  .detail-layout{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;padding:18px 2px 10px;overflow:auto}\n  .detail-aside{border-right:0;border-bottom:1px solid rgba(0,30,71,.12);padding:0 0 12px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}\n  .detail-icon{font-size:3rem;grid-row:span 2;margin:0}.detail-aside h2{font-size:1.3rem;margin:0 0 4px}.detail-aside .tagline{font-size:.73rem}\n  .modal-shell{height:calc(100dvh - 16px);max-height:760px}.modal-card,.modal-face{border-radius:20px}.modal-back{padding:22px 20px 18px}.modal-top{padding-right:42px}.close{right:17px;top:16px;width:36px;height:36px}\n  .benefits-container { grid-template-columns: 1fr; }\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n  \n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Tarjeta TuLlave <span>Apoyo Ciudadano</span></h1>\n        <p class=\"subtitle\">Tarjeta personalizada que otorga una tarifa diferencial a la población más vulnerable registrada en el Sisbén IV, exclusivamente para la ciudad de Bogotá.</p>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"slide-layout\">\n    \n    <!-- LADO IZQUIERDO: SHOWCASE DE LA TARJETA -->\n    <div class=\"device-showcase card-trigger\" data-card=\"0\" aria-label=\"Ver detalle técnico\">\n      <div class=\"badge\">Tarifa Diferencial Sisbén</div>\n      \n      <!-- Imagen de la Tarjeta Apoyo Ciudadano -->\n      <img class=\"device-img\" src=\"https://wilvar88.github.io/Imagenes/TarjetaApoyoCiudadano.png\" alt=\"Tarjeta TuLlave Apoyo Ciudadano\">\n      \n      <span class=\"action-hint-large\">Ver Requisitos y Reglas ↗</span>\n    </div>\n\n    <!-- LADO DERECHO: INFORMACIÓN RÁPIDA -->\n    <div class=\"device-info\">\n      <p class=\"info-desc\">\n        Este medio de pago cuenta con un perfil tarifario subsidiado (menor costo del pasaje) diseñado para brindar alivio económico. <b>Requiere recarga de saldo</b> para su uso.\n      </p>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">📍</div>\n        <div class=\"feature-text\">\n          <h3>Requisito Exclusivo Sisbén Bogotá</h3>\n          <p>El usuario debe estar activo en el Sisbén IV (Grupos A1 a B7) y el registro <b>debe pertenecer obligatoriamente al distrito de Bogotá</b>. Además, aplica para mayores de 16 años.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">🏷️</div>\n        <div class=\"feature-text\">\n          <h3>Costo de Emisión <span class=\"free-tag\">$0 (1ra Vez)</span> <span class=\"price-tag\">$8.000 Reposición</span></h3>\n          <p>La expedición inicial de esta tarjeta no tiene costo para el beneficiario. Sin embargo, en caso de pérdida o deterioro, la reposición sí tiene un costo estándar de $8.000 COP.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">📉</div>\n        <div class=\"feature-text\">\n          <h3>Descuento Tarifario (No Subsidio de Saldo)</h3>\n          <p>El sistema <b>no deposita dinero mensual</b>. El beneficio consiste en que el validador cobra una tarifa menor al pasaje regular (hasta por 30 viajes al mes). Después, se cobra tarifa completa.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">⏱️</div>\n        <div class=\"feature-text\">\n          <h3>Bloqueo Temporal (Anti-Passback)</h3>\n          <p>Al ser personal e intransferible, la tarjeta se bloquea temporalmente (~20 min) en el mismo validador tras su uso, evitando que se paguen pasajes con descuento a acompañantes.</p>\n        </div>\n      </div>\n\n    </div>\n  </section>\n\n  <footer class=\"footer\">\n    <!-- LOGO CORPORATIVO EN SVG PURO -->\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n<!-- MODAL INTERACTIVO -->\n<div class=\"modal\" id=\"detailModal\" aria-hidden=\"true\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Detalle de la Tarjeta\">\n  <div class=\"modal-shell\">\n    <div class=\"modal-card\" id=\"modalCard\">\n      <!-- FRENTE DEL MODAL -->\n      <section class=\"modal-face modal-front\">\n        <div class=\"big-index\" id=\"frontIndex\">TARJETA</div>\n        <h2 id=\"frontTitle\">TITULO</h2>\n        <div class=\"front-instruction\">Procesando detalle...</div>\n      </section>\n      <!-- REVERSO DEL MODAL (INFO) -->\n      <section class=\"modal-face modal-back\">\n        <div class=\"modal-top\"><span class=\"modal-kicker\" id=\"detailKicker\">Medio de Pago</span></div>\n        <button class=\"close\" id=\"closeModal\" aria-label=\"Cerrar detalle\">×</button>\n        <div class=\"detail-layout\">\n          <aside class=\"detail-aside\">\n            <div class=\"detail-icon\" id=\"detailIcon\">ℹ️</div>\n            <h2 id=\"detailTitle\">TITULO</h2>\n            <div class=\"tagline\" id=\"detailTagline\">Línea descriptiva</div>\n          </aside>\n          <!-- Contenido Dinámico -->\n          <div class=\"detail-content\" id=\"detailContent\"></div>\n        </div>\n        <div class=\"modal-bottom\">\n          <span class=\"modal-note\" id=\"detailNote\">Infraestructura financiera SIRCI.</span>\n          <span class=\"modal-count\" id=\"detailCount\">01 / 01</span>\n        </div>\n      </section>\n    </div>\n  </div>\n</div>\n\n<script>\n// Data específica para la Tarjeta Apoyo Ciudadano\nconst components = [\n {\n  title: \"TARJETA APOYO CIUDADANO\", icon: \"🤝\", tagline: \"Tarifa Diferencial Sisbén\", kicker: \"Apoyo Económico\",\n  paragraphs: [\n   \"Esta tarjeta personalizada aplica una tarifa inferior al costo regular del pasaje para los grupos poblacionales A1 a B7 del Sisbén IV, con la condición estricta de que el registro del usuario corresponda a la ciudad de Bogotá.\",\n   \"Su primera emisión es gratuita ($0). Si el usuario la pierde y solicita una segunda tarjeta, el sistema SIRCI procesará un cobro por reposición de $8.000 COP, igual al de una TuLlave Plus.\"\n  ],\n  warning: {\n    label: \"Bloqueo Temporal (Anti-Passback)\",\n    desc: \"Para proteger el subsidio del Distrito y evitar reventas, la tarjeta <b>se bloquea automáticamente por un lapso de 20 minutos</b> en el mismo validador tras ser utilizada. Es de uso estrictamente personal e intransferible.\"\n  },\n  benefits: [\n    { label: \"Pasaje Económico\", text: \"Al validar, el equipo debita una tarifa preferencial, válida por un tope de 30 viajes al mes. A partir del viaje 31, se cobra la tarifa plena del sistema.\" },\n    { label: \"Transbordos Integrados\", text: \"Comparte los beneficios de la TuLlave Plus, otorgando tarifas de $0 o reducidas al cambiar de bus Zonal a Troncal en un máximo de 110 minutos.\" },\n    { label: \"Viajes a Crédito y Respaldo\", text: \"Otorga saldo prestado (hasta 2 viajes) en emergencias y permite congelar/recuperar el saldo total en caso de robo llamando al Call Center.\" }\n  ],\n  note: \"Solo válida para registros Sisbén IV radicados en Bogotá.\"\n }\n];\n\nconst modal = document.getElementById(\"detailModal\");\nconst card = document.getElementById(\"modalCard\");\nconst closeBtn = document.getElementById(\"closeModal\");\nlet lastFocus = null, flipTimer = null;\n\nfunction openDetail(index) {\n const d = components[index];\n lastFocus = document.activeElement;\n \n // Llenar Frente\n document.getElementById(\"frontIndex\").textContent = `TARJETA ${String(index + 1).padStart(2, \"0\")}`;\n document.getElementById(\"frontTitle\").textContent = d.title;\n document.getElementById(\"detailKicker\").textContent = d.kicker;\n \n // Llenar Reverso (Textos)\n document.getElementById(\"detailIcon\").textContent = d.icon;\n document.getElementById(\"detailTitle\").textContent = d.title;\n document.getElementById(\"detailTagline\").textContent = d.tagline;\n document.getElementById(\"detailNote\").textContent = d.note;\n document.getElementById(\"detailCount\").textContent = `01 / 01`;\n \n // Construir Contenido Dinámico\n const content = document.getElementById(\"detailContent\");\n content.replaceChildren(); \n \n // Textos base\n d.paragraphs.forEach(text => {\n   const p = document.createElement(\"p\");\n   p.textContent = text;\n   content.appendChild(p);\n });\n\n // Caja de advertencia (Limitaciones operativas / Anti-passback)\n if(d.warning) {\n   const wBox = document.createElement(\"div\");\n   wBox.className = \"warning-box\";\n   wBox.innerHTML = `\n     <span class=\"w-icon\">🛑</span>\n     <div>\n       <strong>${d.warning.label}</strong>\n       ${d.warning.desc}\n     </div>\n   `;\n   content.appendChild(wBox);\n }\n\n // Caja de Beneficios\n if(d.benefits) {\n   const bContainer = document.createElement(\"div\");\n   bContainer.className = \"benefits-container\";\n   \n   d.benefits.forEach(b => {\n     const box = document.createElement(\"div\");\n     box.className = \"benefit-box\";\n     box.innerHTML = `<strong>${b.label}</strong><span>${b.text}</span>`;\n     bContainer.appendChild(box);\n   });\n   \n   content.appendChild(bContainer);\n }\n \n // Disparar Modal\n modal.classList.add(\"open\");\n modal.setAttribute(\"aria-hidden\", \"false\");\n card.classList.remove(\"flipped\");\n \n clearTimeout(flipTimer);\n flipTimer = setTimeout(() => card.classList.add(\"flipped\"), 170);\n document.body.style.overflow = \"hidden\";\n closeBtn.focus({preventScroll: true});\n}\n\nfunction closeDetail() {\n modal.classList.remove(\"open\");\n modal.setAttribute(\"aria-hidden\", \"true\");\n card.classList.remove(\"flipped\");\n document.body.style.overflow = \"\";\n clearTimeout(flipTimer);\n if(lastFocus) lastFocus.focus({preventScroll: true});\n}\n\ndocument.querySelectorAll(\".card-trigger\").forEach(btn => \n  btn.addEventListener(\"click\", () => openDetail(Number(btn.dataset.card)))\n);\ncloseBtn.addEventListener(\"click\", closeDetail);\nmodal.addEventListener(\"click\", e => { if(e.target === modal) closeDetail() });\ndocument.addEventListener(\"keydown\", e => { if(e.key === \"Escape\" && modal.classList.contains(\"open\")) closeDetail() });\n</script>\n</body>\n</html>",
-      "fileDataUrl": null,
-      "fileName": "Tarjeta TuLlave Apoyo Ciudadano (Sisbén).html",
-      "audio": "",
-      "popup": null,
-      "isAddedByAdmin": false,
-      "updatedAt": "2026-11-10T21:45:49.943Z"
-    },
-    "29": {
-      "colIndex": 29,
-      "moduloId": 4,
-      "titulo": "Tarjetas híbridas",
-      "descripcion": "Tarjetas débito/crédito de entidades financieras aliadas con funcionalidad de transporte integrada.",
-      "tipo": "html",
-      "url": "",
-      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Tarjetas Híbridas | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(15px,3vh,30px) clamp(20px,5vw,60px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera sin botón */\n.header-container {\n  max-width: 1200px;\n  width: 100%;\n  margin: 0 auto;\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  flex-shrink: 0;\n}\n.header-text { text-align: left; }\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.85rem,1.1vw,1rem);color:#68788c;margin:12px 0 0;max-width:850px;line-height:1.5}\n\n/* Layout del Slide (2 columnas) */\n.slide-layout {\n  flex: 1;\n  display: flex;\n  align-items: center;\n  gap: clamp(20px, 4vw, 50px);\n  max-width: 1200px;\n  width: 100%;\n  margin: 20px auto;\n  min-height: 0; \n}\n\n/* Columna Izquierda: Showcase de la Tarjeta */\n.device-showcase {\n  flex: 0 0 42%;\n  height: clamp(300px, 60vh, 500px);\n  position: relative;\n  border-radius: 28px;\n  background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(247,250,252,.85));\n  backdrop-filter: blur(16px);\n  -webkit-backdrop-filter: blur(16px);\n  border: 1px solid rgba(0,30,71,.08);\n  box-shadow: 0 25px 50px rgba(0,30,71,.08), inset 0 1px 0 rgba(255,255,255,.9);\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  padding: 30px;\n  cursor: pointer;\n  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;\n}\n.device-showcase:hover {\n  transform: translateY(-8px);\n  box-shadow: 0 35px 60px rgba(0,30,71,.12), 0 0 0 4px rgba(205,212,0,.15);\n  border-color: rgba(205,212,0,.8);\n}\n.device-showcase:before {\n  content: \"\";\n  position: absolute;\n  width: 70%; height: 70%;\n  background: radial-gradient(circle, rgba(205,212,0,0.15) 0%, transparent 70%);\n  z-index: 0;\n  border-radius: 50%;\n  transition: background .4s ease;\n}\n.device-showcase:hover:before {\n  background: radial-gradient(circle, rgba(205,212,0,0.3) 0%, rgba(205,212,0,0.05) 70%, transparent 100%);\n}\n\n.device-img {\n  position: relative;\n  z-index: 1;\n  width: 90%;\n  max-width: 380px;\n  object-fit: contain;\n  filter: drop-shadow(0 20px 30px rgba(0,20,40,0.25));\n  transition: transform .4s ease;\n}\n.device-showcase:hover .device-img {\n  transform: scale(1.05) rotate(-2deg);\n}\n\n.badge {\n  position: absolute;\n  top: 24px; left: 24px;\n  background: var(--navy);\n  color: #fff;\n  font-size: 0.65rem;\n  font-weight: 800;\n  letter-spacing: 0.15em;\n  text-transform: uppercase;\n  padding: 6px 14px;\n  border-radius: 8px;\n  z-index: 2;\n  box-shadow: 0 4px 12px rgba(0,30,71,0.2);\n}\n.action-hint-large {\n  position: absolute;\n  bottom: 30px;\n  font-size: .75rem;\n  font-weight: 800;\n  letter-spacing: .12em;\n  text-transform: uppercase;\n  color: #899500;\n  background: rgba(205,212,0,.15);\n  padding: 10px 24px;\n  border-radius: 99px;\n  transition: background .2s, color .2s;\n  z-index: 2;\n}\n.device-showcase:hover .action-hint-large {\n  background: var(--lime);\n  color: var(--navy);\n}\n\n/* Columna Derecha: Información */\n.device-info {\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n  gap: clamp(10px, 1.5vh, 15px);\n  overflow-y: auto;\n  padding-right: 10px;\n  height: 100%;\n  justify-content: center;\n}\n.info-desc {\n  font-size: clamp(.9rem, 1.2vw, 1.05rem);\n  color: var(--muted);\n  line-height: 1.6;\n  margin: 0 0 5px;\n}\n\n/* Tarjetas de características */\n.feature-card {\n  background: rgba(255,255,255,.85);\n  border: 1px solid rgba(0,30,71,.06);\n  border-radius: 16px;\n  padding: clamp(12px, 1.5vh, 18px) 18px;\n  display: flex;\n  gap: 16px;\n  align-items: flex-start;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.feature-card:hover {\n  transform: translateX(6px);\n  box-shadow: 0 8px 24px rgba(0,30,71,.06);\n  border-color: rgba(205,212,0,.4);\n}\n.feature-icon {\n  flex-shrink: 0;\n  width: 40px; height: 40px;\n  background: rgba(205,212,0,.2);\n  border-radius: 10px;\n  display: grid;\n  place-items: center;\n  font-size: 1.2rem;\n  color: var(--navy);\n}\n.feature-text h3 {\n  margin: 0 0 4px;\n  font-size: clamp(.85rem, 1.1vw, .95rem);\n  color: var(--navy);\n  font-weight: 800;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.feature-text p {\n  margin: 0;\n  font-size: clamp(.75rem, 1vw, .85rem);\n  color: var(--ink);\n  line-height: 1.45;\n}\n\n/* Footer */\n.footer{max-width:1200px;width:100%;margin:0 auto;padding-top:12px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,240px);max-height:40px;}\n.footer-copy{font-size:.65rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Modal 3D Flip-Card */\n.modal{position:fixed;inset:0;z-index:20;background:rgba(0,17,42,.42);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,34px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s ease}\n.modal.open{opacity:1;visibility:visible}\n.modal-shell{width:min(950px,100%);height:min(620px,calc(100vh - 36px));position:relative;perspective:1600px;transform:translateY(22px) scale(.94);transition:transform .45s cubic-bezier(.2,.8,.2,1)}\n.modal.open .modal-shell{transform:translateY(0) scale(1)}\n.modal-card{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .82s cubic-bezier(.2,.75,.2,1);border-radius:28px}\n.modal-card.flipped{transform:rotateY(180deg)}\n.modal-face{position:absolute;inset:0;border-radius:28px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 35px 90px rgba(0,12,34,.28),0 4px 18px rgba(0,12,34,.12);border:1px solid rgba(255,255,255,.8)}\n\n.modal-front{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(247,250,252,.89));backdrop-filter:blur(22px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;color:var(--navy)}\n.modal-front:before{content:\"\";position:absolute;inset:14px;border:1px solid rgba(0,30,71,.09);border-radius:19px;pointer-events:none}\n.modal-front .big-index{font-size:.78rem;letter-spacing:.2em;font-weight:900;color:#899500;margin-bottom:22px}\n.modal-front h2{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.04;letter-spacing:-.04em;margin:0;max-width:750px}\n.modal-front .front-instruction{margin-top:45px;padding:11px 18px;border-radius:999px;background:rgba(205,212,0,.18);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}\n\n.modal-back{transform:rotateY(180deg);background:linear-gradient(135deg,rgba(255,255,255,.97),rgba(246,249,252,.94));backdrop-filter:blur(24px);display:flex;flex-direction:column;padding:clamp(24px,4vw,48px);color:var(--ink)}\n.modal-back:before{content:\"\";position:absolute;inset:12px;border:1px solid rgba(0,30,71,.09);border-radius:19px;pointer-events:none}\n.modal-top{display:flex;align-items:center;justify-content:space-between;gap:15px;position:relative;z-index:1;padding-right:46px}\n.modal-kicker{font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;font-weight:900;color:#8b9400}\n.close{position:absolute;right:25px;top:23px;z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid rgba(0,30,71,.14);background:rgba(255,255,255,.8);color:var(--navy);font-size:1.35rem;cursor:pointer;display:grid;place-items:center;transition:.2s}\n.close:hover{background:var(--lime);border-color:var(--lime);transform:rotate(90deg)}\n\n.detail-layout{display:grid;grid-template-columns:minmax(200px,.78fr) minmax(0,1.5fr);gap:clamp(20px,4vw,48px);align-items:center;flex:1;min-height:0;position:relative;z-index:1;padding:22px 8px 14px}\n.detail-aside{border-right:1px solid rgba(0,30,71,.12);padding-right:clamp(16px,3vw,34px)}\n.detail-icon{font-size:clamp(3.8rem,6vw,5.5rem);line-height:.9;color:var(--navy);opacity:0.8;margin-bottom:12px}\n.detail-aside h2{font-size:clamp(1.35rem,2vw,1.8rem);line-height:1.08;letter-spacing:-.04em;color:var(--navy);margin:0 0 12px}\n.detail-aside .tagline{font-size:.88rem;font-weight:800;color:#7a8798}\n\n/* CONTENEDOR CORREGIDO */\n.detail-content {\n  min-width: 0; \n  overflow-y: auto; \n  padding-right: 10px; \n  height: 100%; \n  display: flex; \n  flex-direction: column; \n  justify-content: flex-start;\n  padding-top: 5px;\n  padding-bottom: 10px;\n}\n.detail-content p{font-size:clamp(.88rem,1vw,1rem);line-height:1.62;color:#344a64;margin:0 0 13px}\n.detail-content p:last-of-type{margin-bottom:0}\n\n/* Lista de Bancos */\n.banks-grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 10px;\n  margin-top: 15px;\n  flex-shrink: 0;\n}\n.bank-tag {\n  background: rgba(0,30,71,.05);\n  border: 1px solid rgba(0,30,71,.1);\n  padding: 8px 12px;\n  border-radius: 8px;\n  font-size: 0.8rem;\n  font-weight: 800;\n  color: var(--navy);\n  text-align: center;\n}\n\n.modal-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid rgba(0,30,71,.10);padding-top:14px;position:relative;z-index:1}\n.modal-note{font-size:.68rem;line-height:1.4;color:#78879a;max-width:75%}\n.modal-count{font-size:.68rem;font-weight:900;letter-spacing:.12em;color:#8c9600;white-space:nowrap}\n\n/* Responsive */\n@media(max-width: 900px){\n  .slide-layout { flex-direction: column; gap: 20px; overflow-y: auto; padding-bottom: 20px; }\n  .device-showcase { flex: 0 0 auto; width: 100%; height: 320px; }\n  .page { overflow-y: auto; }\n}\n@media(max-width: 600px){\n  .header-container { flex-direction: column; gap: 15px; }\n  .footer { flex-direction: column; align-items: flex-start; margin-top: 25px; }\n  .footer-copy { text-align: left; }\n  .detail-layout{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;padding:18px 2px 10px;overflow:auto}\n  .detail-aside{border-right:0;border-bottom:1px solid rgba(0,30,71,.12);padding:0 0 12px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}\n  .detail-icon{font-size:3rem;grid-row:span 2;margin:0}.detail-aside h2{font-size:1.3rem;margin:0 0 4px}.detail-aside .tagline{font-size:.73rem}\n  .modal-shell{height:calc(100dvh - 16px);max-height:760px}.modal-card,.modal-face{border-radius:20px}.modal-back{padding:22px 20px 18px}.modal-top{padding-right:42px}.close{right:17px;top:16px;width:36px;height:36px}\n  .banks-grid { grid-template-columns: repeat(2, 1fr); }\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n  \n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Tarjetas <span>Híbridas</span></h1>\n        <p class=\"subtitle\">Tarjetas bancarias con tecnología de doble chip que integran los servicios financieros de tu banco con el acceso y los beneficios del Sistema Integrado de Transporte Público (SITP).</p>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"slide-layout\">\n    \n    <!-- LADO IZQUIERDO: SHOWCASE DE LA TARJETA -->\n    <div class=\"device-showcase card-trigger\" data-card=\"0\" aria-label=\"Ver detalle de Alianzas\">\n      <div class=\"badge\">Alianza Bancaria</div>\n      \n      <!-- Reemplazar con tu imagen (p. ej. el collage de bancos) -->\n      <img class=\"device-img\" src=\"https://wilvar88.github.io/Imagenes/TarjetasHibridas.png\" alt=\"Tarjetas Híbridas de Bancos\">\n      \n      <span class=\"action-hint-large\">Ver Bancos y Detalles ↗</span>\n    </div>\n\n    <!-- LADO DERECHO: INFORMACIÓN RÁPIDA -->\n    <div class=\"device-info\">\n      <p class=\"info-desc\">\n        Fruto de las alianzas entre Recaudo Bogotá y entidades financieras, las <b>Tarjetas Híbridas</b> (Débito o Crédito) facilitan el acceso al sistema unificando el medio de pago.\n      </p>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">💳</div>\n        <div class=\"feature-text\">\n          <h3>Tecnología de Doble Chip</h3>\n          <p>La tarjeta cuenta con el chip tradicional bancario (para compras y cajeros) y, adicionalmente, un chip contactless (NFC) de TuLlave para validar directamente en los torniquetes.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">🏦</div>\n        <div class=\"feature-text\">\n          <h3>Pago con Cuenta (Cupo Diario)</h3>\n          <p>Permite pagar los pasajes utilizando el saldo de la cuenta de ahorros o un cupo diario asignado por el banco, cobrándose automáticamente al final del día sin necesidad de hacer filas.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">💵</div>\n        <div class=\"feature-text\">\n          <h3>Recarga Tradicional Habilitada</h3>\n          <p>Si el usuario no desea usar el cupo del banco, la tarjeta funciona exactamente igual que una TuLlave: se puede recargar con efectivo en cualquier taquilla o Punto de Atención.</p>\n        </div>\n      </div>\n\n      <div class=\"feature-card\">\n        <div class=\"feature-icon\">✅</div>\n        <div class=\"feature-text\">\n          <h3>Beneficios de Transbordo</h3>\n          <p>Al estar vinculada a los datos del cliente bancario, actúa como una tarjeta personalizada (TuLlave Plus), otorgando los descuentos por transbordo entre rutas Zonales y Troncales.</p>\n        </div>\n      </div>\n\n    </div>\n  </section>\n\n  <footer class=\"footer\">\n    <!-- LOGO CORPORATIVO EN SVG PURO -->\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n<!-- MODAL INTERACTIVO -->\n<div class=\"modal\" id=\"detailModal\" aria-hidden=\"true\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Detalle de la Tarjeta\">\n  <div class=\"modal-shell\">\n    <div class=\"modal-card\" id=\"modalCard\">\n      <!-- FRENTE DEL MODAL -->\n      <section class=\"modal-face modal-front\">\n        <div class=\"big-index\" id=\"frontIndex\">TARJETA</div>\n        <h2 id=\"frontTitle\">TITULO</h2>\n        <div class=\"front-instruction\">Procesando detalle...</div>\n      </section>\n      <!-- REVERSO DEL MODAL (INFO) -->\n      <section class=\"modal-face modal-back\">\n        <div class=\"modal-top\"><span class=\"modal-kicker\" id=\"detailKicker\">Medio de Pago</span></div>\n        <button class=\"close\" id=\"closeModal\" aria-label=\"Cerrar detalle\">×</button>\n        <div class=\"detail-layout\">\n          <aside class=\"detail-aside\">\n            <div class=\"detail-icon\" id=\"detailIcon\">ℹ️</div>\n            <h2 id=\"detailTitle\">TITULO</h2>\n            <div class=\"tagline\" id=\"detailTagline\">Línea descriptiva</div>\n          </aside>\n          <!-- Contenido Dinámico -->\n          <div class=\"detail-content\" id=\"detailContent\"></div>\n        </div>\n        <div class=\"modal-bottom\">\n          <span class=\"modal-note\" id=\"detailNote\">Integración tecnológica financiera SIRCI.</span>\n          <span class=\"modal-count\" id=\"detailCount\">01 / 01</span>\n        </div>\n      </section>\n    </div>\n  </div>\n</div>\n\n<script>\n// Data específica para las Tarjetas Híbridas\nconst components = [\n {\n  title: \"ALIANZAS BANCARIAS\", icon: \"🏛️\", tagline: \"Ecosistema Financiero SITP\", kicker: \"Doble Funcionalidad\",\n  paragraphs: [\n   \"Las tarjetas híbridas son el resultado de la integración tecnológica entre el sistema SIRCI de Recaudo Bogotá y el sector financiero colombiano. Su objetivo principal es ofrecerle al usuario la comodidad de acceder al transporte sin preocuparse por tener saldo recargado previamente.\",\n   \"Operan bajo la modalidad de 'Cupo Diario' o 'Bolsillo de Transporte', donde el banco autoriza el paso en los torniquetes y luego debita los pasajes utilizados de la cuenta de ahorros o tarjeta de crédito del usuario al final de la jornada.\",\n   \"Actualmente, Recaudo Bogotá y TransMilenio mantienen convenios activos con las principales entidades financieras para ofrecer este plástico dual:\"\n  ],\n  banks: [\n    \"Bancolombia\", \"Codensa\", \"Banco Itaú\", \"Banco de Bogotá\", \"Banco AV Villas\", \"Scotiabank / Colpatria\"\n  ],\n  note: \"Sujeto a las políticas de expedición de cada entidad bancaria.\"\n }\n];\n\nconst modal = document.getElementById(\"detailModal\");\nconst card = document.getElementById(\"modalCard\");\nconst closeBtn = document.getElementById(\"closeModal\");\nlet lastFocus = null, flipTimer = null;\n\nfunction openDetail(index) {\n const d = components[index];\n lastFocus = document.activeElement;\n \n // Llenar Frente\n document.getElementById(\"frontIndex\").textContent = `TARJETA ${String(index + 1).padStart(2, \"0\")}`;\n document.getElementById(\"frontTitle\").textContent = d.title;\n document.getElementById(\"detailKicker\").textContent = d.kicker;\n \n // Llenar Reverso (Textos)\n document.getElementById(\"detailIcon\").textContent = d.icon;\n document.getElementById(\"detailTitle\").textContent = d.title;\n document.getElementById(\"detailTagline\").textContent = d.tagline;\n document.getElementById(\"detailNote\").textContent = d.note;\n document.getElementById(\"detailCount\").textContent = `01 / 01`;\n \n // Construir Contenido Dinámico\n const content = document.getElementById(\"detailContent\");\n content.replaceChildren(); \n \n // Textos base\n d.paragraphs.forEach(text => {\n   const p = document.createElement(\"p\");\n   p.textContent = text;\n   content.appendChild(p);\n });\n\n // Grid de Bancos Aliados\n if(d.banks) {\n   const bGrid = document.createElement(\"div\");\n   bGrid.className = \"banks-grid\";\n   \n   d.banks.forEach(bank => {\n     const tag = document.createElement(\"div\");\n     tag.className = \"bank-tag\";\n     tag.textContent = bank;\n     bGrid.appendChild(tag);\n   });\n   \n   content.appendChild(bGrid);\n }\n \n // Disparar Modal\n modal.classList.add(\"open\");\n modal.setAttribute(\"aria-hidden\", \"false\");\n card.classList.remove(\"flipped\");\n \n clearTimeout(flipTimer);\n flipTimer = setTimeout(() => card.classList.add(\"flipped\"), 170);\n document.body.style.overflow = \"hidden\";\n closeBtn.focus({preventScroll: true});\n}\n\nfunction closeDetail() {\n modal.classList.remove(\"open\");\n modal.setAttribute(\"aria-hidden\", \"true\");\n card.classList.remove(\"flipped\");\n document.body.style.overflow = \"\";\n clearTimeout(flipTimer);\n if(lastFocus) lastFocus.focus({preventScroll: true});\n}\n\ndocument.querySelectorAll(\".card-trigger\").forEach(btn => \n  btn.addEventListener(\"click\", () => openDetail(Number(btn.dataset.card)))\n);\ncloseBtn.addEventListener(\"click\", closeDetail);\nmodal.addEventListener(\"click\", e => { if(e.target === modal) closeDetail() });\ndocument.addEventListener(\"keydown\", e => { if(e.key === \"Escape\" && modal.classList.contains(\"open\")) closeDetail() });\n</script>\n</body>\n</html>",
-      "fileDataUrl": null,
-      "fileName": "Tarjetas Híbridas.html",
-      "audio": "",
-      "popup": null,
-      "isAddedByAdmin": false,
-      "updatedAt": "2026-11-10T22:00:15.128Z"
-    },
-    "30": {
-      "colIndex": 30,
-      "moduloId": 4,
-      "titulo": "Características y usos",
-      "descripcion": "Reglas de uso, vigencia, cuidado del chip sin contacto y canales de personalización.",
-      "tipo": "html",
-      "url": "",
-      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Características y Usos | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}\n\n/* Fondo corporativo */\n.page{\n  min-height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(15px,2vh,25px) clamp(20px,5vw,60px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera */\n.header-container {\n  max-width: 1250px;\n  width: 100%;\n  margin: 0 auto;\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  flex-shrink: 0;\n}\n.header-text { text-align: left; }\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:6px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.6rem,3vw,2.6rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.8rem,1vw,.9rem);color:#68788c;margin:8px 0 0;max-width:850px;line-height:1.4}\n\n/* Grid Layout de Resumen (3 Columnas x 2 Filas) */\n.summary-grid {\n  flex: 1;\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: clamp(15px, 2vw, 30px);\n  max-width: 1250px;\n  width: 100%;\n  margin: clamp(15px, 3vh, 30px) auto;\n  align-items: stretch;\n}\n\n/* Tarjetas de Resumen Glassmorphism */\n.summary-card {\n  width: 100%;\n  background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(247,250,252,.85));\n  backdrop-filter: blur(16px);\n  -webkit-backdrop-filter: blur(16px);\n  border: 1px solid rgba(0,30,71,.08);\n  border-radius: 18px;\n  padding: clamp(18px, 2vh, 25px);\n  box-shadow: 0 10px 25px rgba(0,30,71,.04), inset 0 1px 0 rgba(255,255,255,.9);\n  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;\n  display: flex;\n  flex-direction: column;\n}\n.summary-card:hover {\n  transform: translateY(-5px);\n  box-shadow: 0 15px 35px rgba(0,30,71,.08), 0 0 0 3px rgba(205,212,0,.15);\n  border-color: rgba(205,212,0,.8);\n}\n\n/* Cabecera de la Tarjeta */\n.card-header {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  margin-bottom: 15px;\n  padding-bottom: 12px;\n  border-bottom: 1px solid rgba(0,30,71,.08);\n}\n.card-icon {\n  width: 48px;\n  height: 48px;\n  background: radial-gradient(circle, rgba(205,212,0,0.25) 0%, rgba(205,212,0,0.05) 100%);\n  border-radius: 12px;\n  display: grid;\n  place-items: center;\n  font-size: 1.6rem;\n  flex-shrink: 0;\n}\n.card-title-box {\n  display: flex;\n  flex-direction: column;\n  gap: 4px;\n}\n.card-title-box h2 {\n  font-size: 1.1rem;\n  color: var(--navy);\n  font-weight: 850;\n  margin: 0;\n  letter-spacing: -0.02em;\n}\n.badge-tag {\n  display: inline-block;\n  font-size: 0.65rem;\n  font-weight: 800;\n  text-transform: uppercase;\n  letter-spacing: 0.1em;\n  padding: 3px 8px;\n  border-radius: 6px;\n  width: max-content;\n}\n\n/* Colores de las etiquetas según la tarjeta */\n.tag-basic { background: rgba(101,117,138,.15); color: #4a5568; }\n.tag-plus { background: rgba(0,160,223,.15); color: #005b8c; }\n.tag-discap { background: rgba(0,122,51,.15); color: #007a33; }\n.tag-mayor { background: rgba(227,0,27,.12); color: #9c0d1e; }\n.tag-sisben { background: rgba(217,88,24,.15); color: #b84a14; }\n.tag-bank { background: rgba(205,212,0,.3); color: var(--navy-2); }\n\n/* Lista de características */\n.feature-list {\n  list-style: none;\n  padding: 0;\n  margin: 0;\n  display: flex;\n  flex-direction: column;\n  gap: 10px;\n}\n.feature-list li {\n  font-size: 0.82rem;\n  line-height: 1.4;\n  color: var(--ink);\n  display: flex;\n  align-items: flex-start;\n  gap: 8px;\n}\n.feature-list li::before {\n  content: \"•\";\n  color: #899500;\n  font-size: 1.2rem;\n  line-height: 1;\n  font-weight: bold;\n}\n.feature-list li strong {\n  color: var(--navy-2);\n}\n\n/* Footer */\n.footer{max-width:1250px;width:100%;margin:0 auto;padding-top:10px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,200px);max-height:35px;}\n.footer-copy{font-size:.65rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Responsive */\n@media(max-width: 950px){\n  .summary-grid { grid-template-columns: repeat(2, 1fr); }\n}\n@media(max-width: 650px){\n  .summary-grid { grid-template-columns: 1fr; }\n  .header-container { flex-direction: column; gap: 15px; }\n  .footer { flex-direction: column; align-items: flex-start; margin-top: 25px; }\n  .footer-copy { text-align: left; }\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n  \n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Resumen de Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Características <span>y Usos</span></h1>\n        <p class=\"subtitle\">Cuadro comparativo con las funcionalidades, beneficios y restricciones operativas de cada tarjeta inteligente dentro del Sistema Integrado de Transporte Público (SITP).</p>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"summary-grid\">\n    \n    <!-- TARJETA BÁSICA -->\n    <article class=\"summary-card\">\n      <div class=\"card-header\">\n        <div class=\"card-icon\">💳</div>\n        <div class=\"card-title-box\">\n          <h2>TuLlave Básica</h2>\n          <span class=\"badge-tag tag-basic\">Anónima / Al Portador</span>\n        </div>\n      </div>\n      <ul class=\"feature-list\">\n        <li><strong>Uso Ocasional:</strong> Ideal para visitantes o turistas; no requiere registro.</li>\n        <li><strong>Sin Transbordos:</strong> Cobra tarifa plena en cada validador sin importar el tiempo.</li>\n        <li><strong>Sin Crédito:</strong> No permite viajes con saldo negativo en emergencias.</li>\n        <li><strong>No Recuperable:</strong> En caso de pérdida, el saldo almacenado en el chip no se puede bloquear ni recuperar.</li>\n      </ul>\n    </article>\n\n    <!-- TARJETA PLUS -->\n    <article class=\"summary-card\">\n      <div class=\"card-header\">\n        <div class=\"card-icon\">👤</div>\n        <div class=\"card-title-box\">\n          <h2>TuLlave Plus</h2>\n          <span class=\"badge-tag tag-plus\">Personalizada</span>\n        </div>\n      </div>\n      <ul class=\"feature-list\">\n        <li><strong>Costo de Emisión:</strong> $8.000 COP. Personalizada con los datos del usuario.</li>\n        <li><strong>Transbordos:</strong> Descuento al cambiar de servicio (Troncal ↔ Zonal) en una ventana de 110 minutos.</li>\n        <li><strong>Viajes a Crédito:</strong> Permite hasta 2 pasajes en saldo negativo si el usuario se queda sin recarga.</li>\n        <li><strong>Protección de Saldo:</strong> Bloqueo y recuperación del dinero en caso de pérdida o robo.</li>\n      </ul>\n    </article>\n\n    <!-- TARJETA APOYO CIUDADANO (SISBÉN) -->\n    <article class=\"summary-card\">\n      <div class=\"card-header\">\n        <div class=\"card-icon\">🤝</div>\n        <div class=\"card-title-box\">\n          <h2>Apoyo Ciudadano</h2>\n          <span class=\"badge-tag tag-sisben\">Sisbén Bogotá (A1 - B7)</span>\n        </div>\n      </div>\n      <ul class=\"feature-list\">\n        <li><strong>Costo:</strong> $0 primera vez / $8.000 reposición. Exclusivo para Sisbén radicados en Bogotá.</li>\n        <li><strong>Tarifa Diferencial:</strong> Descuento en el cobro del pasaje hasta por 30 viajes al mes (requiere saldo).</li>\n        <li><strong>Anti-Passback:</strong> Intransferible. Se bloquea temporalmente (~20 min) tras validar para evitar fraudes.</li>\n        <li><strong>Beneficios Integrados:</strong> Incluye transbordos, crédito y recuperación de saldo de la tarjeta Plus.</li>\n      </ul>\n    </article>\n\n    <!-- TARJETA ADULTO MAYOR -->\n    <article class=\"summary-card\">\n      <div class=\"card-header\">\n        <div class=\"card-icon\">👴🏼</div>\n        <div class=\"card-title-box\">\n          <h2>Adulto Mayor</h2>\n          <span class=\"badge-tag tag-mayor\">Mayores de 62 Años</span>\n        </div>\n      </div>\n      <ul class=\"feature-list\">\n        <li><strong>Costo de Emisión:</strong> $8.000 COP. Exige documento de identidad del titular (+62).</li>\n        <li><strong>Descuento Tarifario:</strong> Cobra un pasaje inferior al regular (hasta 30 viajes/mes). <em>No deposita subsidios.</em></li>\n        <li><strong>Intransferible:</strong> Aplica bloqueo temporal tras su uso (Anti-passback) para evitar prestamos del beneficio.</li>\n        <li><strong>Protección y Beneficios:</strong> Conserva ventajas de transbordo y resguardo de saldo propio.</li>\n      </ul>\n    </article>\n\n    <!-- TARJETA DISCAPACIDAD -->\n    <article class=\"summary-card\">\n      <div class=\"card-header\">\n        <div class=\"card-icon\">♿</div>\n        <div class=\"card-title-box\">\n          <h2>Discapacidad</h2>\n          <span class=\"badge-tag tag-discap\">Subsidio Mensual</span>\n        </div>\n      </div>\n      <ul class=\"feature-list\">\n        <li><strong>Costo de Emisión:</strong> $8.000 COP. Requiere registro en la Secretaría de Salud (RLCPD).</li>\n        <li><strong>Subsidio del Distrito:</strong> Deposita un monto mensual que se activa (\"descarga\") en validadores o TCS.</li>\n        <li><strong>Saldo Híbrido:</strong> Al agotarse el subsidio, opera con el saldo propio que recargue el usuario.</li>\n        <li><strong>Seguridad:</strong> Tarjeta intransferible. Recupera tanto el saldo propio como el subsidio tras bloqueo por pérdida.</li>\n      </ul>\n    </article>\n\n    <!-- TARJETAS HÍBRIDAS -->\n    <article class=\"summary-card\">\n      <div class=\"card-header\">\n        <div class=\"card-icon\">🏛️</div>\n        <div class=\"card-title-box\">\n          <h2>Tarjetas Híbridas</h2>\n          <span class=\"badge-tag tag-bank\">Alianzas Bancarias</span>\n        </div>\n      </div>\n      <ul class=\"feature-list\">\n        <li><strong>Doble Chip:</strong> Integra chip bancario tradicional y tecnología contactless (NFC) de TuLlave.</li>\n        <li><strong>Cupo Diario:</strong> Permite pagar los pasajes usando el saldo de la cuenta de ahorros o crédito bancario.</li>\n        <li><strong>Recarga Tradicional:</strong> Se puede recargar con efectivo en taquillas si no se desea usar el cupo.</li>\n        <li><strong>Beneficios Plus:</strong> Otorga tarifas preferenciales por transbordo al estar a nombre del cliente.</li>\n      </ul>\n    </article>\n\n  </section>\n\n  <footer class=\"footer\">\n    <!-- LOGO CORPORATIVO EN SVG PURO -->\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n</body>\n</html>",
-      "fileDataUrl": null,
-      "fileName": "Resumen_Tarjetas.html",
-      "audio": "",
-      "popup": null,
-      "isAddedByAdmin": false,
-      "updatedAt": "2026-11-10T22:16:10.463Z"
     },
     "31": {
       "colIndex": 31,
@@ -658,6 +634,51 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "popup": null,
       "isAddedByAdmin": true,
       "updatedAt": "2026-11-19T19:37:03.554Z"
+    },
+    "1005": {
+      "colIndex": 1005,
+      "moduloId": 4,
+      "titulo": "Perfiles Especiales",
+      "descripcion": "Ingresa aquí la descripción y los lineamientos principales de este tema para el Módulo 4: Tarjetas y medios de acceso.",
+      "tipo": "html",
+      "url": "",
+      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Perfiles Especiales | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);--warn:#b91c1c;\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(14px,2.2vh,24px) clamp(20px,4.5vw,56px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera */\n.header-container{\n  max-width:1250px;width:100%;margin:0 auto;\n  display:flex;justify-content:space-between;align-items:flex-start;flex-shrink:0;gap:16px;\n}\n.header-text{text-align:left}\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:4px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.78rem,.96vw,.9rem);color:#68788c;margin:5px 0 0;max-width:860px;line-height:1.4}\n\n.fare-pill{\n  background:var(--navy);color:#fff;\n  padding:8px 16px;border-radius:14px;\n  border:1px solid rgba(205,212,0,.6);\n  box-shadow:0 8px 20px rgba(0,30,71,.14);\n  text-align:right;flex-shrink:0;\n}\n.fare-pill small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}\n.fare-pill strong{font-size:clamp(1rem,1.45vw,1.3rem);font-weight:900;letter-spacing:-.02em}\n\n/* Contenedor central equilibrado */\n.main-content{\n  max-width:1250px;width:100%;margin:auto;\n  display:flex;flex-direction:column;\n  gap:clamp(12px,1.8vh,18px);\n}\n\n/* Banner explicativo del esquema actual */\n.scheme-banner{\n  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(247,250,252,.88));\n  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);\n  border:1px solid rgba(0,30,71,.08);\n  border-left:5px solid var(--lime);\n  border-radius:14px;\n  padding:clamp(10px,1.4vh,14px) 20px;\n  box-shadow:0 6px 18px rgba(0,30,71,.04);\n}\n.scheme-banner p{\n  margin:0;font-size:clamp(.78rem,.95vw,.88rem);line-height:1.48;color:var(--ink);\n}\n.scheme-banner strong{color:var(--navy)}\n\n/* Grid de 3 Perfiles Especiales sin espacios vacíos */\n.profiles-grid{\n  display:grid;\n  grid-template-columns:repeat(3,1fr);\n  gap:clamp(14px,2vw,24px);\n  align-items:stretch;\n}\n\n.profile-card{\n  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(247,250,252,.85));\n  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);\n  border:1px solid rgba(0,30,71,.08);\n  border-radius:20px;\n  padding:clamp(16px,2vh,22px);\n  box-shadow:0 10px 26px rgba(0,30,71,.05),inset 0 1px 0 rgba(255,255,255,.92);\n  display:flex;flex-direction:column;gap:12px;\n}\n\n.profile-top{\n  display:flex;align-items:center;justify-content:space-between;gap:10px;\n}\n.profile-badge{\n  font-size:.64rem;font-weight:900;text-transform:uppercase;letter-spacing:.1em;\n  padding:4px 10px;border-radius:99px;\n  background:rgba(0,30,71,.07);color:var(--navy);\n}\n.profile-tag{\n  font-size:.64rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;\n  color:#7c8600;background:rgba(205,212,0,.2);padding:4px 10px;border-radius:99px;\n}\n\n/* Contenedor de la imagen de la tarjeta */\n.profile-media{\n  width:100%;\n  height:clamp(130px,19vh,175px);\n  display:flex;align-items:center;justify-content:center;\n  padding:10px;\n  border-radius:14px;\n  background:radial-gradient(circle,rgba(205,212,0,.14) 0%,rgba(248,250,252,.65) 72%);\n  border:1px solid rgba(0,30,71,.05);\n}\n.profile-media img{\n  max-width:90%;\n  max-height:100%;\n  object-fit:contain;\n  filter:drop-shadow(0 12px 18px rgba(0,20,40,.2));\n}\n\n.profile-body{\n  display:flex;flex-direction:column;gap:6px;\n}\n.profile-card h2{\n  margin:0;\n  font-size:clamp(1rem,1.25vw,1.18rem);\n  font-weight:850;color:var(--navy);letter-spacing:-.02em;\n}\n.profile-card p{\n  margin:0;\n  font-size:clamp(.8rem,.96vw,.9rem);\n  color:#344a64;line-height:1.48;\n}\n\n/* Nota Operativa Inferior */\n.operational-note{\n  background:rgba(185,28,28,.06);\n  border:1px solid rgba(185,28,28,.24);\n  border-radius:14px;\n  padding:11px 18px;\n  display:flex;align-items:center;gap:14px;\n}\n.note-icon{font-size:1.35rem;flex-shrink:0}\n.note-text{font-size:clamp(.76rem,.94vw,.86rem);color:#7f1d1d;line-height:1.42}\n.note-text strong{color:#5a0b1e;font-weight:900}\n\n/* Footer */\n.footer{max-width:1250px;width:100%;margin:0 auto;padding-top:8px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,200px);max-height:32px;}\n.footer-copy{font-size:.62rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Responsive */\n@media(max-width:950px){\n  .profiles-grid{grid-template-columns:1fr}\n  .page{overflow-y:auto;height:auto;gap:18px}\n}\n@media(max-width:650px){\n  .header-container{flex-direction:column}\n  .fare-pill{text-align:left}\n  .operational-note{flex-direction:column;align-items:flex-start}\n  .footer{flex-direction:column;align-items:flex-start;margin-top:10px}\n  .footer-copy{text-align:left}\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n\n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Perfiles <span>Especiales</span></h1>\n        <p class=\"subtitle\">Esquema vigente de validación y asignación mensual de pasajes gratuitos (subsidio) para Adulto Mayor, Apoyo Ciudadano y Discapacidad.</p>\n      </div>\n      <div class=\"fare-pill\" aria-label=\"Tarifa plena vigente\">\n        <small>Tarifa Plena Vigente</small>\n        <strong>$3.550 COP</strong>\n      </div>\n    </div>\n  </header>\n\n  <div class=\"main-content\">\n\n    <!-- EXPLICACIÓN GENERAL DEL ESQUEMA -->\n    <section class=\"scheme-banner\">\n      <p>\n        <strong>Adulto Mayor, Apoyo Ciudadano y Discapacidad:</strong> Actualmente, el sistema <strong>no maneja tarifas preferenciales ni descuentos por viaje</strong>; todos los(as) usuarios(as) con perfiles especiales validan su ingreso con la tarifa plena vigente (<strong>$3.550</strong>). El beneficio de estas tarjetas opera bajo un esquema de <strong>pasajes gratuitos (subsidio) cargados mensualmente</strong> según la focalización socioeconómica del(a) ciudadano(a).\n      </p>\n    </section>\n\n    <!-- 3 TARJETAS DE PERFILES CON IMÁGENES -->\n    <section class=\"profiles-grid\">\n\n      <!-- 1. ADULTO MAYOR -->\n      <article class=\"profile-card\">\n        <div class=\"profile-top\">\n          <span class=\"profile-badge\">Tarifa Plena $3.550</span>\n          <span class=\"profile-tag\">Subsidio Mensual</span>\n        </div>\n        <div class=\"profile-media\">\n          <img src=\"https://wilvar88.github.io/Imagenes/TarjetaAdultoMayor.png\" alt=\"Tarjeta TuLlave Adulto Mayor\">\n        </div>\n        <div class=\"profile-body\">\n          <h2>Tarjeta Adulto Mayor</h2>\n          <p>Aplica tarifa plena ($3.550) por validación y cuenta con una carga mensual de pasajes gratis (subsidio) determinada exclusivamente por el nivel socioeconómico del(a) usuario(a).</p>\n        </div>\n      </article>\n\n      <!-- 2. APOYO CIUDADANO -->\n      <article class=\"profile-card\">\n        <div class=\"profile-top\">\n          <span class=\"profile-badge\">Tarifa Plena $3.550</span>\n          <span class=\"profile-tag\">Subsidio Mensual</span>\n        </div>\n        <div class=\"profile-media\">\n          <img src=\"https://wilvar88.github.io/Imagenes/TarjetaApoyoCiudadano.png\" alt=\"Tarjeta TuLlave Apoyo Ciudadano\">\n        </div>\n        <div class=\"profile-body\">\n          <h2>Tarjeta Apoyo Ciudadano</h2>\n          <p>Aplica tarifa plena ($3.550) por validación y recibe una asignación particular de pasajes gratuitos al mes, definida única y exclusivamente por su nivel socioeconómico.</p>\n        </div>\n      </article>\n\n      <!-- 3. DISCAPACIDAD -->\n      <article class=\"profile-card\">\n        <div class=\"profile-top\">\n          <span class=\"profile-badge\">Tarifa Plena $3.550</span>\n          <span class=\"profile-tag\">Subsidio Mensual</span>\n        </div>\n        <div class=\"profile-media\">\n          <img src=\"https://wilvar88.github.io/Imagenes/TarjetaDiscapacidad.png\" alt=\"Tarjeta TuLlave Discapacidad\">\n        </div>\n        <div class=\"profile-body\">\n          <h2>Tarjeta Discapacidad</h2>\n          <p>Aplica tarifa plena ($3.550) por validación y recibe una asignación particular de pasajes gratuitos al mes, definida única y exclusivamente por su nivel socioeconómico.</p>\n        </div>\n      </article>\n\n    </section>\n\n    <!-- NOTA OPERATIVA -->\n    <div class=\"operational-note\" role=\"note\" aria-label=\"Nota operativa\">\n      <div class=\"note-icon\">⚠️</div>\n      <div class=\"note-text\">\n        <strong>Nota operativa:</strong> No se debe confirmar ni asegurar una cantidad fija de pasajes para estos perfiles, ya que el número de viajes subsidiados al mes depende estrictamente de la clasificación socioeconómica de cada beneficiario(a).\n      </div>\n    </div>\n\n  </div>\n\n  <footer class=\"footer\">\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n</body>\n</html>",
+      "fileDataUrl": null,
+      "fileName": "Perfiles Especiales.html",
+      "audio": "",
+      "popup": null,
+      "isAddedByAdmin": true,
+      "updatedAt": "2026-12-24T16:53:50.361Z"
+    },
+    "1006": {
+      "colIndex": 1006,
+      "moduloId": 4,
+      "titulo": "Tarjetas Híbridas",
+      "descripcion": "Ingresa aquí la descripción y los lineamientos principales de este tema para el Módulo 4: Tarjetas y medios de acceso.",
+      "tipo": "html",
+      "url": "",
+      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Tarjetas Híbridas | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(14px,2.2vh,26px) clamp(20px,4.5vw,56px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera */\n.header-container{\n  max-width:1250px;width:100%;margin:0 auto;\n  display:flex;justify-content:space-between;align-items:flex-start;flex-shrink:0;\n}\n.header-text{text-align:left}\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:5px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.6rem,2.8vw,2.5rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.8rem,.98vw,.92rem);color:#68788c;margin:6px 0 0;max-width:900px;line-height:1.45}\n\n/* Layout principal de 2 columnas */\n.slide-layout{\n  flex:1;\n  display:grid;\n  grid-template-columns:minmax(310px,.92fr) minmax(0,1.35fr);\n  gap:clamp(20px,3.2vw,42px);\n  max-width:1250px;width:100%;\n  margin:14px auto;\n  min-height:0;\n  align-items:center;\n}\n\n/* Columna Izquierda: Tarjetas + 4 Entidades Aliadas */\n.left-showcase{\n  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(247,250,252,.86));\n  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);\n  border:1px solid rgba(0,30,71,.08);\n  border-radius:24px;\n  padding:clamp(18px,2.4vh,26px);\n  box-shadow:0 20px 45px rgba(0,30,71,.07),inset 0 1px 0 rgba(255,255,255,.92);\n  display:flex;flex-direction:column;gap:16px;\n}\n\n.showcase-header{\n  display:flex;align-items:center;justify-content:space-between;gap:10px;\n}\n.badge{\n  background:var(--navy);color:#fff;\n  font-size:.64rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;\n  padding:6px 12px;border-radius:8px;\n}\n.count-pill{\n  background:rgba(205,212,0,.22);border:1px solid rgba(174,182,0,.55);\n  color:var(--navy);font-size:.66rem;font-weight:900;\n  padding:5px 11px;border-radius:99px;\n}\n\n.media-box{\n  width:100%;\n  height:clamp(160px,24vh,230px);\n  border-radius:16px;\n  background:radial-gradient(circle,rgba(205,212,0,.16) 0%,rgba(248,250,252,.7) 72%);\n  border:1px solid rgba(0,30,71,.06);\n  display:flex;align-items:center;justify-content:center;\n  padding:14px;\n}\n.media-box img{\n  max-width:92%;\n  max-height:100%;\n  object-fit:contain;\n  filter:drop-shadow(0 14px 22px rgba(0,20,40,.2));\n}\n\n.banks-section{\n  border-top:1px solid rgba(0,30,71,.08);\n  padding-top:14px;\n}\n.banks-label{\n  font-size:.72rem;font-weight:850;text-transform:uppercase;letter-spacing:.1em;\n  color:var(--navy);margin:0 0 10px;\n}\n.banks-grid{\n  display:grid;\n  grid-template-columns:repeat(2,1fr);\n  gap:10px;\n}\n.bank-item{\n  background:rgba(0,30,71,.04);\n  border:1px solid rgba(0,30,71,.1);\n  border-radius:12px;\n  padding:10px 12px;\n  display:flex;align-items:center;gap:8px;\n  font-size:clamp(.76rem,.92vw,.86rem);\n  font-weight:800;color:var(--navy);\n}\n.bank-dot{\n  width:8px;height:8px;border-radius:50%;\n  background:var(--lime);border:1px solid #8b9400;flex-shrink:0;\n}\n\n/* Columna Derecha: Características y Funcionamiento */\n.right-info{\n  display:flex;flex-direction:column;\n  gap:clamp(10px,1.5vh,14px);\n}\n.section-kicker{\n  margin:0;\n  font-size:.76rem;font-weight:900;text-transform:uppercase;\n  letter-spacing:.14em;color:#7c8600;\n}\n\n.feature-card{\n  background:rgba(255,255,255,.88);\n  backdrop-filter:blur(12px);\n  border:1px solid rgba(0,30,71,.07);\n  border-radius:16px;\n  padding:clamp(12px,1.6vh,16px) 18px;\n  display:flex;gap:14px;align-items:flex-start;\n  box-shadow:0 6px 18px rgba(0,30,71,.04);\n}\n.feature-icon{\n  flex-shrink:0;\n  width:42px;height:42px;\n  background:radial-gradient(circle,rgba(205,212,0,.28) 0%,rgba(205,212,0,.06) 100%);\n  border:1px solid rgba(174,182,0,.38);\n  border-radius:12px;\n  display:grid;place-items:center;\n  font-size:1.25rem;color:var(--navy);\n}\n.feature-text h2{\n  margin:0 0 4px;\n  font-size:clamp(.88rem,1.08vw,1rem);\n  color:var(--navy);font-weight:850;\n}\n.feature-text p{\n  margin:0;\n  font-size:clamp(.76rem,.94vw,.86rem);\n  color:#344a64;line-height:1.45;\n}\n\n/* Footer */\n.footer{max-width:1250px;width:100%;margin:0 auto;padding-top:8px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,200px);max-height:32px;}\n.footer-copy{font-size:.62rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Responsive */\n@media(max-width:950px){\n  .slide-layout{grid-template-columns:1fr;gap:18px}\n  .page{overflow-y:auto;height:auto;gap:16px}\n}\n@media(max-width:600px){\n  .banks-grid{grid-template-columns:1fr}\n  .footer{flex-direction:column;align-items:flex-start;margin-top:10px}\n  .footer-copy{text-align:left}\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n\n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Tarjetas <span>Híbridas</span></h1>\n        <p class=\"subtitle\">Tarjetas emitidas por entidades aliadas que integran servicios financieros (débito o crédito) con la funcionalidad de acceso TuLlave para el Sistema Integrado de Transporte Público.</p>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"slide-layout\">\n\n    <!-- COLUMNA IZQUIERDA: IMAGEN Y ENTIDADES CON CONVENIO -->\n    <div class=\"left-showcase\">\n      <div class=\"showcase-header\">\n        <span class=\"badge\">Tarjetas Híbridas con Convenio</span>\n        <span class=\"count-pill\">4 Entidades Vigentes</span>\n      </div>\n\n      <div class=\"media-box\">\n        <img src=\"https://wilvar88.github.io/Imagenes/TarjetasHibridas.png\" alt=\"Tarjetas Híbridas con Convenio\">\n      </div>\n\n      <div class=\"banks-section\">\n        <p class=\"banks-label\">Únicamente con convenio vigente:</p>\n        <div class=\"banks-grid\">\n          <div class=\"bank-item\"><span class=\"bank-dot\"></span>Bancolombia</div>\n          <div class=\"bank-item\"><span class=\"bank-dot\"></span>Codensa (Crédito Fácil)</div>\n          <div class=\"bank-item\"><span class=\"bank-dot\"></span>Banco de Bogotá</div>\n          <div class=\"bank-item\"><span class=\"bank-dot\"></span>AV Villas</div>\n        </div>\n      </div>\n    </div>\n\n    <!-- COLUMNA DERECHA: CARACTERÍSTICAS Y FUNCIONAMIENTO -->\n    <div class=\"right-info\">\n      <p class=\"section-kicker\">Características y funcionamiento del medio de pago híbrido</p>\n\n      <article class=\"feature-card\">\n        <div class=\"feature-icon\">📲</div>\n        <div class=\"feature-text\">\n          <h2>Personalización virtual y transbordos</h2>\n          <p>Las tarjetas híbridas se pueden personalizar de forma virtual, lo que permite al(a) usuario(a) acceder al beneficio de transbordos en caso de que lo desee.</p>\n        </div>\n      </article>\n\n      <article class=\"feature-card\">\n        <div class=\"feature-icon\">💳</div>\n        <div class=\"feature-text\">\n          <h2>Bolsillo modalidad de transporte</h2>\n          <p>Cuentan con un chip interno que habilita un bolsillo adicional llamado bolsillo modalidad de transporte, haciendo que el plástico opere de manera equivalente a una tarjeta básica del sistema.</p>\n        </div>\n      </article>\n\n      <article class=\"feature-card\">\n        <div class=\"feature-icon\">💵</div>\n        <div class=\"feature-text\">\n          <h2>Recarga directa en taquilla</h2>\n          <p>Si el(la) usuario(a) lo desea, puede recargar su tarjeta débito o crédito con dinero propio directamente en las taquillas del sistema.</p>\n        </div>\n      </article>\n\n      <article class=\"feature-card\">\n        <div class=\"feature-icon\">🏦</div>\n        <div class=\"feature-text\">\n          <h2>Débito o cupo bancario</h2>\n          <p>Todo valor que se descuente directamente de la cuenta de ahorros, corriente o cupo de crédito asociado a la tarjeta depende única y exclusivamente del acuerdo comercial establecido entre el(la) usuario(a) y su entidad financiera.</p>\n        </div>\n      </article>\n    </div>\n\n  </section>\n\n  <footer class=\"footer\">\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n</body>\n</html>",
+      "fileDataUrl": null,
+      "fileName": "Tarjetas Híbridas.html",
+      "audio": "",
+      "popup": null,
+      "isAddedByAdmin": true,
+      "updatedAt": "2026-12-24T16:32:25.257Z"
+    },
+    "1007": {
+      "colIndex": 1007,
+      "moduloId": 4,
+      "titulo": "Condiciones y Usos",
+      "descripcion": "Ingresa aquí la descripción y los lineamientos principales de este tema para el Módulo 4: Tarjetas y medios de acceso.",
+      "tipo": "html",
+      "url": "",
+      "content": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<title>Condiciones y Usos | Recaudo Bogotá</title>\n<style>\n:root{\n  --navy:#001e47;--navy-2:#082c5b;--lime:#CDD400;--ink:#102746;\n  --muted:#65758a;--glass:rgba(255,255,255,.72);--warn:#b91c1c;\n}\n*{box-sizing:border-box}\nhtml,body{margin:0;height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow:hidden}\n\n/* Fondo corporativo */\n.page{\n  height:100vh;position:relative;isolation:isolate;\n  display:flex;flex-direction:column;justify-content:space-between;\n  padding:clamp(14px,2.4vh,26px) clamp(20px,4.5vw,56px);\n  background:\n    radial-gradient(ellipse at 8% 5%,rgba(205,212,0,.15),transparent 24%),\n    radial-gradient(ellipse at 92% 88%,rgba(0,30,71,.07),transparent 28%),\n    linear-gradient(135deg,#fff 0%,#f8fafc 56%,#f2f5f8 100%);\n}\n.page:before,.page:after{content:\"\";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}\n.page:before{width:370px;height:370px;top:-250px;left:-170px;border:1px solid rgba(205,212,0,.4);box-shadow:0 0 0 28px rgba(205,212,0,.035),0 0 0 58px rgba(205,212,0,.025)}\n.page:after{width:420px;height:420px;right:-270px;bottom:-270px;border:1px solid rgba(0,30,71,.13);box-shadow:0 0 0 30px rgba(0,30,71,.025),0 0 0 65px rgba(0,30,71,.018)}\n\n/* Cabecera */\n.header-container{\n  max-width:1250px;width:100%;margin:0 auto;\n  display:flex;justify-content:space-between;align-items:flex-start;flex-shrink:0;gap:16px;\n}\n.header-text{text-align:left}\n.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:.65rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:5px}\n.eyebrow:after{content:\"\";height:1px;width:28px;background:var(--lime)}\nh1{font-size:clamp(1.6rem,2.8vw,2.5rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--navy);font-weight:850}\nh1 span{color:#aeb600}\n.subtitle{font-size:clamp(.8rem,.98vw,.92rem);color:#68788c;margin:6px 0 0;max-width:860px;line-height:1.45}\n\n.fare-pill{\n  background:var(--navy);color:#fff;\n  padding:8px 16px;border-radius:14px;\n  border:1px solid rgba(205,212,0,.6);\n  box-shadow:0 8px 20px rgba(0,30,71,.14);\n  text-align:right;flex-shrink:0;\n}\n.fare-pill small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}\n.fare-pill strong{font-size:clamp(1rem,1.45vw,1.3rem);font-weight:900;letter-spacing:-.02em}\n\n/* Cuadrícula 2x2 equilibrada */\n.conditions-grid{\n  max-width:1250px;width:100%;margin:auto;\n  display:grid;\n  grid-template-columns:repeat(2,1fr);\n  gap:clamp(16px,2.2vw,26px);\n  align-items:stretch;\n}\n\n.condition-card{\n  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(247,250,252,.86));\n  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);\n  border:1px solid rgba(0,30,71,.08);\n  border-radius:22px;\n  padding:clamp(18px,2.5vh,26px) clamp(20px,2.4vw,28px);\n  box-shadow:0 12px 28px rgba(0,30,71,.05),inset 0 1px 0 rgba(255,255,255,.92);\n  display:flex;flex-direction:column;justify-content:space-between;gap:14px;\n  position:relative;\n  overflow:hidden;\n}\n.condition-card:before{\n  content:\"\";position:absolute;top:0;left:0;width:5px;height:100%;\n  background:var(--lime);\n}\n.condition-card.is-warn:before{\n  background:var(--warn);\n}\n\n.card-top{\n  display:flex;align-items:center;justify-content:space-between;gap:12px;\n}\n.card-title-group{\n  display:flex;align-items:center;gap:14px;min-width:0;\n}\n.card-icon{\n  width:48px;height:48px;border-radius:14px;\n  background:radial-gradient(circle,rgba(205,212,0,.28) 0%,rgba(205,212,0,.06) 100%);\n  border:1px solid rgba(174,182,0,.38);\n  display:grid;place-items:center;font-size:1.45rem;flex-shrink:0;\n}\n.is-warn .card-icon{\n  background:radial-gradient(circle,rgba(185,28,28,.14) 0%,rgba(185,28,28,.03) 100%);\n  border:1px solid rgba(185,28,28,.24);\n}\n\n.card-index{\n  display:block;font-size:.62rem;font-weight:900;letter-spacing:.16em;\n  text-transform:uppercase;color:#7c8600;margin-bottom:2px;\n}\n.is-warn .card-index{color:var(--warn)}\n\n.condition-card h2{\n  margin:0;font-size:clamp(1.02rem,1.3vw,1.22rem);\n  font-weight:850;color:var(--navy);letter-spacing:-.02em;line-height:1.18;\n}\n\n.pill-tag{\n  font-size:.64rem;font-weight:850;text-transform:uppercase;letter-spacing:.08em;\n  padding:5px 11px;border-radius:99px;white-space:nowrap;flex-shrink:0;\n  background:rgba(0,30,71,.06);color:var(--navy);\n  border:1px solid rgba(0,30,71,.1);\n}\n.pill-tag.lime{\n  background:rgba(205,212,0,.22);color:var(--navy);border-color:rgba(174,182,0,.5);\n}\n.pill-tag.warn{\n  background:rgba(185,28,28,.08);color:var(--warn);border-color:rgba(185,28,28,.25);\n}\n\n.condition-card p{\n  margin:0;\n  font-size:clamp(.84rem,1vw,.95rem);\n  color:#344a64;line-height:1.56;\n}\n.condition-card p strong{color:var(--navy)}\n\n/* Chips de bancos autorizados en tarjeta 4 */\n.banks-chips{\n  display:flex;flex-wrap:wrap;gap:8px;margin-top:2px;\n}\n.bank-chip{\n  display:inline-flex;align-items:center;gap:6px;\n  background:rgba(0,30,71,.045);border:1px solid rgba(0,30,71,.1);\n  border-radius:10px;padding:6px 11px;\n  font-size:.76rem;font-weight:800;color:var(--navy);\n}\n.bank-chip:before{\n  content:\"\";width:7px;height:7px;border-radius:50%;\n  background:var(--lime);border:1px solid #8b9400;\n}\n\n/* Footer */\n.footer{max-width:1250px;width:100%;margin:0 auto;padding-top:8px;border-top:1px solid rgba(0,30,71,.10);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-shrink:0}\n.brand-svg{width:min(100%,200px);max-height:32px;}\n.footer-copy{font-size:.62rem;color:#7b8796;text-align:right;line-height:1.4}\n\n/* Responsive */\n@media(max-width:900px){\n  .conditions-grid{grid-template-columns:1fr;gap:14px}\n  .page{overflow-y:auto;height:auto;gap:18px}\n}\n@media(max-width:600px){\n  .header-container{flex-direction:column}\n  .fare-pill{text-align:left}\n  .card-top{flex-direction:column;align-items:flex-start}\n  .footer{flex-direction:column;align-items:flex-start;margin-top:10px}\n  .footer-copy{text-align:left}\n}\n</style>\n</head>\n<body>\n\n<main class=\"page\">\n\n  <header>\n    <div class=\"header-container\">\n      <div class=\"header-text\">\n        <div class=\"eyebrow\">Medios de Pago · Ecosistema SIRCI</div>\n        <h1>Condiciones <span>y Usos</span></h1>\n        <p class=\"subtitle\">Lineamientos generales de operación, tarifación, asignación de subsidios y uso autorizado de los medios de acceso en el sistema.</p>\n      </div>\n      <div class=\"fare-pill\" aria-label=\"Tarifa plena vigente\">\n        <small>Tarifa Plena Vigente</small>\n        <strong>$3.550 COP</strong>\n      </div>\n    </div>\n  </header>\n\n  <section class=\"conditions-grid\">\n\n    <!-- 1. TARIFA UNIFICADA -->\n    <article class=\"condition-card\">\n      <div class=\"card-top\">\n        <div class=\"card-title-group\">\n          <div class=\"card-icon\">💳</div>\n          <div>\n            <span class=\"card-index\">Condición 01</span>\n            <h2>Tarifa unificada</h2>\n          </div>\n        </div>\n        <span class=\"pill-tag lime\">$3.550 / Validación</span>\n      </div>\n      <p>\n        Todos los medios de acceso y perfiles especiales operan bajo el cobro de la <strong>tarifa plena vigente ($3.550)</strong> por validación.\n      </p>\n    </article>\n\n    <!-- 2. ASIGNACIÓN DE SUBSIDIOS -->\n    <article class=\"condition-card\">\n      <div class=\"card-top\">\n        <div class=\"card-title-group\">\n          <div class=\"card-icon\">🎟️</div>\n          <div>\n            <span class=\"card-index\">Condición 02</span>\n            <h2>Asignación de subsidios</h2>\n          </div>\n        </div>\n        <span class=\"pill-tag\">Variable por nivel</span>\n      </div>\n      <p>\n        Los beneficios para perfiles especiales (<strong>Adulto Mayor y Apoyo Ciudadano</strong>) consisten en paquetes mensuales de pasajes gratuitos variables, sujetos únicamente al nivel socioeconómico del(a) titular, por lo cual <strong>no existe una cantidad estándar garantizada</strong>.\n      </p>\n    </article>\n\n    <!-- 3. USO PERSONAL E INTRANSFERIBLE -->\n    <article class=\"condition-card is-warn\">\n      <div class=\"card-top\">\n        <div class=\"card-title-group\">\n          <div class=\"card-icon\">🛡️</div>\n          <div>\n            <span class=\"card-index\">Condición 03</span>\n            <h2>Uso personal e intransferible</h2>\n          </div>\n        </div>\n        <span class=\"pill-tag warn\">Bloqueo por mal uso</span>\n      </div>\n      <p>\n        Las tarjetas personalizadas (física o virtualmente), con perfil especial (subsidio) e híbridas son de <strong>uso exclusivo del(a) titular registrado(a)</strong>. El uso indebido o préstamo a terceros(as) conlleva el <strong>bloqueo del beneficio</strong>.\n      </p>\n    </article>\n\n    <!-- 4. MEDIOS HÍBRIDOS AUTORIZADOS -->\n    <article class=\"condition-card\">\n      <div class=\"card-top\">\n        <div class=\"card-title-group\">\n          <div class=\"card-icon\">🏦</div>\n          <div>\n            <span class=\"card-index\">Condición 04</span>\n            <h2>Medios híbridos autorizados</h2>\n          </div>\n        </div>\n        <span class=\"pill-tag\">4 Convenios activos</span>\n      </div>\n      <p>\n        Solo se aceptan como tarjetas híbridas los plásticos emitidos bajo los convenios activos con las siguientes entidades:\n      </p>\n      <div class=\"banks-chips\" aria-label=\"Entidades con convenio activo\">\n        <span class=\"bank-chip\">Bancolombia</span>\n        <span class=\"bank-chip\">Codensa</span>\n        <span class=\"bank-chip\">Banco de Bogotá</span>\n        <span class=\"bank-chip\">AV Villas</span>\n      </div>\n    </article>\n\n  </section>\n\n  <footer class=\"footer\">\n    <svg class=\"brand-svg\" viewBox=\"0 0 350 50\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"0\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"28\" font-weight=\"normal\">Recaudo Bogotá</text>\n      <text x=\"215\" y=\"35\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\">S.A.S.</text>\n      <line x1=\"265\" y1=\"10\" x2=\"265\" y2=\"40\" stroke=\"#001e47\" stroke-width=\"1.5\" opacity=\"0.5\"/>\n      <text x=\"280\" y=\"38\" fill=\"#001e47\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"900\">RB</text>\n    </svg>\n    <div class=\"footer-copy\">Arquitectura Tecnológica e Infraestructura<br>Sistema Integrado de Recaudo, Control e Información (SIRCI)</div>\n  </footer>\n</main>\n\n</body>\n</html>",
+      "fileDataUrl": null,
+      "fileName": "Condiciones y Usos.html",
+      "audio": "",
+      "popup": null,
+      "isAddedByAdmin": true,
+      "updatedAt": "2026-12-24T16:36:54.776Z"
     }
   },
   "permisosPorCargo": {
@@ -18546,7 +18567,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 6,
       "temasVistos": 0,
-      "totalTemasHabilitados": 36,
+      "totalTemasHabilitados": 34,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18569,7 +18590,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18592,7 +18613,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18615,7 +18636,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18638,7 +18659,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18661,7 +18682,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18684,7 +18705,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18707,7 +18728,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18730,7 +18751,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18753,7 +18774,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18776,7 +18797,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18799,7 +18820,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18822,7 +18843,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18845,7 +18866,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18868,7 +18889,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18891,7 +18912,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18914,7 +18935,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18937,7 +18958,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18960,7 +18981,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18983,7 +19004,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19006,7 +19027,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19029,7 +19050,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19052,7 +19073,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19075,7 +19096,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19098,7 +19119,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19121,7 +19142,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19144,7 +19165,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19167,7 +19188,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19190,7 +19211,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19213,7 +19234,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19236,7 +19257,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19259,7 +19280,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19282,7 +19303,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19305,7 +19326,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19328,7 +19349,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19351,7 +19372,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19374,7 +19395,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19397,7 +19418,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19420,7 +19441,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19433,8 +19454,8 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "jefe": "51.881.799",
       "rol": "Estudiante",
       "primerIngreso": "Sin registro",
-      "ultimoIngreso": "Sin registro",
-      "cantidadIngresos": 0,
+      "ultimoIngreso": "14/12/26, 10:37:47 a. m.",
+      "cantidadIngresos": 2,
       "moduloActual": "Sin iniciar",
       "temaActual": "Sin iniciar",
       "ultimoModuloId": null,
@@ -19443,7 +19464,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19466,7 +19487,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19486,11 +19507,11 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "ultimoModuloId": 1,
       "ultimoModuloNombre": "Módulo 1: Bienvenida e introducción corporativa",
       "ultimoTemaTitulo": "Objetivo de la inducción",
-      "modulosCompletados": 2,
+      "modulosCompletados": 3,
       "totalModulosHabilitados": 14,
       "temasVistos": 22,
-      "totalTemasHabilitados": 62,
-      "porcentajeAvance": 35,
+      "totalTemasHabilitados": 57,
+      "porcentajeAvance": 39,
       "progresoModulos": {
         "1": {
           "0": true,
@@ -19565,7 +19586,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19588,7 +19609,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19611,7 +19632,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19634,7 +19655,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19657,7 +19678,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19680,7 +19701,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19703,7 +19724,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19726,7 +19747,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19749,7 +19770,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19772,7 +19793,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19795,7 +19816,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19818,7 +19839,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19841,7 +19862,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19864,7 +19885,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 6,
       "temasVistos": 0,
-      "totalTemasHabilitados": 36,
+      "totalTemasHabilitados": 34,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19887,7 +19908,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19910,7 +19931,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19933,7 +19954,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19956,7 +19977,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19979,7 +20000,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20002,7 +20023,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20025,7 +20046,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20048,7 +20069,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20071,7 +20092,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20094,7 +20115,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20117,7 +20138,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20140,7 +20161,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20163,7 +20184,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20186,7 +20207,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20209,7 +20230,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20232,7 +20253,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20255,7 +20276,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20278,7 +20299,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20301,7 +20322,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20324,7 +20345,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20347,7 +20368,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20370,7 +20391,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20393,7 +20414,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20416,7 +20437,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20439,7 +20460,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20462,7 +20483,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20485,7 +20506,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20508,7 +20529,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20531,7 +20552,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20554,7 +20575,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20577,7 +20598,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20600,7 +20621,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20623,7 +20644,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20646,7 +20667,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20669,7 +20690,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 6,
       "temasVistos": 0,
-      "totalTemasHabilitados": 36,
+      "totalTemasHabilitados": 34,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20692,7 +20713,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20715,7 +20736,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20738,7 +20759,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20761,7 +20782,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20784,7 +20805,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20807,7 +20828,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20830,7 +20851,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20853,7 +20874,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20876,7 +20897,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20899,7 +20920,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20922,7 +20943,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20945,7 +20966,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20968,7 +20989,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20991,7 +21012,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21014,7 +21035,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21037,7 +21058,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21060,7 +21081,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21083,7 +21104,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21106,7 +21127,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21129,7 +21150,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21152,7 +21173,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21185,7 +21206,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21208,7 +21229,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21254,7 +21275,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21277,7 +21298,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21300,7 +21321,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21323,7 +21344,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21345,9 +21366,9 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "ultimoTemaTitulo": "Bienestar",
       "modulosCompletados": 4,
       "totalModulosHabilitados": 14,
-      "temasVistos": 33,
-      "totalTemasHabilitados": 62,
-      "porcentajeAvance": 53,
+      "temasVistos": 28,
+      "totalTemasHabilitados": 57,
+      "porcentajeAvance": 49,
       "progresoModulos": {
         "1": {
           "0": true,
@@ -21444,7 +21465,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21477,7 +21498,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21500,7 +21521,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21523,7 +21544,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21546,7 +21567,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21569,7 +21590,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21592,7 +21613,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21615,7 +21636,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21638,7 +21659,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21671,7 +21692,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21694,7 +21715,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21717,7 +21738,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21740,7 +21761,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21763,7 +21784,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21786,7 +21807,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21809,7 +21830,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21832,7 +21853,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21855,7 +21876,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21878,7 +21899,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21901,7 +21922,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21924,7 +21945,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21947,7 +21968,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21970,7 +21991,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21993,7 +22014,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22016,7 +22037,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22039,7 +22060,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22062,7 +22083,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22085,7 +22106,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22108,7 +22129,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22131,7 +22152,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22154,7 +22175,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22177,7 +22198,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22200,7 +22221,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22223,7 +22244,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22246,7 +22267,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22269,7 +22290,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22292,7 +22313,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22315,7 +22336,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22338,7 +22359,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22361,7 +22382,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22384,7 +22405,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22407,7 +22428,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22430,7 +22451,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22453,7 +22474,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 53,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22476,7 +22497,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22499,7 +22520,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22522,7 +22543,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22545,7 +22566,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22568,7 +22589,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22591,7 +22612,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22614,7 +22635,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22637,7 +22658,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22660,7 +22681,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22683,7 +22704,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22706,7 +22727,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22729,7 +22750,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22752,7 +22773,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22775,7 +22796,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22798,7 +22819,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22821,7 +22842,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22844,7 +22865,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22867,7 +22888,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22890,7 +22911,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22913,7 +22934,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22936,7 +22957,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22959,7 +22980,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22982,7 +23003,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23005,7 +23026,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23028,7 +23049,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23051,7 +23072,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23074,7 +23095,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23097,7 +23118,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23120,7 +23141,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23143,7 +23164,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23166,7 +23187,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23189,7 +23210,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23212,7 +23233,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23235,7 +23256,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23258,7 +23279,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23281,7 +23302,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23304,7 +23325,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23327,7 +23348,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23350,7 +23371,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23373,7 +23394,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23396,7 +23417,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23419,7 +23440,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23442,7 +23463,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23465,7 +23486,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23488,7 +23509,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23511,7 +23532,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23534,7 +23555,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23557,7 +23578,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23580,7 +23601,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23603,7 +23624,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23626,7 +23647,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23649,7 +23670,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23672,7 +23693,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23705,7 +23726,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23728,7 +23749,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23741,8 +23762,8 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "jefe": "",
       "rol": "Super Administrador",
       "primerIngreso": "5/11/26, 10:33:56 p. m.",
-      "ultimoIngreso": "25/11/26, 4:49:56 p. m.",
-      "cantidadIngresos": 19,
+      "ultimoIngreso": "24/12/26, 9:46:23 a. m.",
+      "cantidadIngresos": 23,
       "moduloActual": "Módulo 6: Política HSE",
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 12,
@@ -23750,9 +23771,9 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "ultimoTemaTitulo": "Correo corporativo",
       "modulosCompletados": 8,
       "totalModulosHabilitados": 14,
-      "temasVistos": 40,
-      "totalTemasHabilitados": 62,
-      "porcentajeAvance": 65,
+      "temasVistos": 38,
+      "totalTemasHabilitados": 60,
+      "porcentajeAvance": 63,
       "progresoModulos": {
         "1": {
           "0": true,
@@ -23881,7 +23902,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23904,7 +23925,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23927,7 +23948,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 6,
       "temasVistos": 0,
-      "totalTemasHabilitados": 36,
+      "totalTemasHabilitados": 34,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23950,7 +23971,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23973,7 +23994,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23996,7 +24017,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24019,7 +24040,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24042,7 +24063,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24065,7 +24086,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24088,7 +24109,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24134,7 +24155,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24157,7 +24178,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24180,7 +24201,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24203,7 +24224,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24226,7 +24247,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24249,7 +24270,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24272,7 +24293,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24295,7 +24316,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24318,7 +24339,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24341,7 +24362,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "modulosCompletados": 0,
       "totalModulosHabilitados": 11,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 51,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     }
