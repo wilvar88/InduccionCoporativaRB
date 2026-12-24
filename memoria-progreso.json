@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-24T16:54:25.894Z",
+  "ultimaActualizacion": "2026-12-24T16:56:03.560Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -23767,12 +23767,12 @@
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 12,
       "ultimoModuloNombre": "Módulo 12: Herramientas corporativas",
-      "ultimoTemaTitulo": "Correo corporativo",
+      "ultimoTemaTitulo": "Workforce",
       "modulosCompletados": 8,
       "totalModulosHabilitados": 14,
-      "temasVistos": 38,
+      "temasVistos": 39,
       "totalTemasHabilitados": 60,
-      "porcentajeAvance": 63,
+      "porcentajeAvance": 65,
       "progresoModulos": {
         "1": {
           "0": true,
@@ -23849,9 +23849,9 @@
           "1": true,
           "2": true,
           "3": true,
-          "col_31": true,
-          "col_32": true,
           "col_33": true,
+          "col_32": true,
+          "col_31": true,
           "col_34": true
         },
         "6": {
@@ -23874,7 +23874,9 @@
         },
         "12": {
           "0": true,
-          "col_67": true
+          "1": true,
+          "col_67": true,
+          "col_68": true
         },
         "13": {
           "0": true,
@@ -24366,6 +24368,5 @@
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
-  "_syncJsFile": true
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
 }
