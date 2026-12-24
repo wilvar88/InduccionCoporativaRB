@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-12-24T16:59:53.518Z",
+  "ultimaActualizacion": "2026-12-24T16:59:57.627Z",
   "version": "2.4",
   "temasEliminados": [
     21,
