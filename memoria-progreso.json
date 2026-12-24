@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-24T17:00:32.524Z",
+  "ultimaActualizacion": "2026-12-24T17:00:37.681Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -23785,9 +23785,9 @@
       "ultimoTemaTitulo": "Correo corporativo",
       "modulosCompletados": 8,
       "totalModulosHabilitados": 14,
-      "temasVistos": 39,
+      "temasVistos": 40,
       "totalTemasHabilitados": 60,
-      "porcentajeAvance": 65,
+      "porcentajeAvance": 67,
       "progresoModulos": {
         "1": {
           "0": true,
@@ -23890,8 +23890,10 @@
         "12": {
           "0": true,
           "1": true,
+          "3": true,
           "col_67": true,
-          "col_68": true
+          "col_68": true,
+          "col_70": true
         },
         "13": {
           "0": true,
