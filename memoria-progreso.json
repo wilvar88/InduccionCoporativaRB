@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-24T16:56:21.242Z",
+  "ultimaActualizacion": "2026-12-24T16:58:27.087Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -23767,7 +23767,7 @@
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 12,
       "ultimoModuloNombre": "Módulo 12: Herramientas corporativas",
-      "ultimoTemaTitulo": "Workforce",
+      "ultimoTemaTitulo": "Correo corporativo",
       "modulosCompletados": 8,
       "totalModulosHabilitados": 14,
       "temasVistos": 39,
@@ -23849,9 +23849,9 @@
           "1": true,
           "2": true,
           "3": true,
-          "col_33": true,
-          "col_32": true,
           "col_31": true,
+          "col_32": true,
+          "col_33": true,
           "col_34": true
         },
         "6": {
