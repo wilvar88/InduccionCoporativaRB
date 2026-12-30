@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T16:28:21.779Z",
+  "ultimaActualizacion": "2026-12-30T16:28:30.976Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -559,7 +559,7 @@
       "audio": "",
       "popup": null,
       "isAddedByAdmin": false,
-      "updatedAt": "2026-12-24T16:59:46.160Z"
+      "updatedAt": "2026-12-30T16:27:50.429Z"
     },
     "69": {
       "colIndex": 69,
@@ -23814,7 +23814,7 @@
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 12,
       "ultimoModuloNombre": "Módulo 12: Herramientas corporativas",
-      "ultimoTemaTitulo": "Correo corporativo",
+      "ultimoTemaTitulo": "Workforce (Gestión de Turnos y Marcación)",
       "modulosCompletados": 9,
       "totalModulosHabilitados": 14,
       "temasVistos": 40,
