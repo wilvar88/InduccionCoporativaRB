@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-12-24T17:15:05.865Z",
+  "ultimaActualizacion": "2026-12-30T16:27:50.652Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -560,7 +560,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": false,
-      "updatedAt": "2026-12-24T16:59:46.160Z"
+      "updatedAt": "2026-12-30T16:27:50.429Z"
     },
     "69": {
       "colIndex": 69,
@@ -23809,18 +23809,18 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "jefe": "",
       "rol": "Super Administrador",
       "primerIngreso": "5/11/26, 10:33:56 p. m.",
-      "ultimoIngreso": "24/12/26, 9:46:23 a. m.",
-      "cantidadIngresos": 23,
+      "ultimoIngreso": "30/12/26, 11:25:52 a. m.",
+      "cantidadIngresos": 24,
       "moduloActual": "Módulo 6: Política HSE",
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 12,
       "ultimoModuloNombre": "Módulo 12: Herramientas corporativas",
-      "ultimoTemaTitulo": "Correo corporativo",
-      "modulosCompletados": 8,
+      "ultimoTemaTitulo": "BUK",
+      "modulosCompletados": 9,
       "totalModulosHabilitados": 14,
       "temasVistos": 40,
-      "totalTemasHabilitados": 58,
-      "porcentajeAvance": 69,
+      "totalTemasHabilitados": 57,
+      "porcentajeAvance": 70,
       "progresoModulos": {
         "1": {
           "0": true,
