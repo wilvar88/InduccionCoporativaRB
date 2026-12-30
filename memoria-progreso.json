@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T20:42:59.816Z",
+  "ultimaActualizacion": "2026-12-30T20:44:15.193Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -23861,8 +23861,8 @@
       "jefe": "",
       "rol": "Super Administrador",
       "primerIngreso": "5/11/26, 10:33:56 p. m.",
-      "ultimoIngreso": "30/12/26, 3:25:46 p. m.",
-      "cantidadIngresos": 27,
+      "ultimoIngreso": "30/12/26, 3:44:14 p. m.",
+      "cantidadIngresos": 28,
       "moduloActual": "Módulo 6: Política HSE",
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 4,
@@ -23949,9 +23949,9 @@
           "1": true,
           "2": true,
           "3": true,
-          "col_33": true,
-          "col_32": true,
           "col_31": true,
+          "col_32": true,
+          "col_33": true,
           "col_34": true
         },
         "6": {
