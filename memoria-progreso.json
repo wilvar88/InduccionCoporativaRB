@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T18:54:14.034Z",
+  "ultimaActualizacion": "2026-12-30T18:54:20.545Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -23865,9 +23865,9 @@
       "cantidadIngresos": 25,
       "moduloActual": "Módulo 6: Política HSE",
       "temaActual": "Principios y responsabilidades generales",
-      "ultimoModuloId": 10,
-      "ultimoModuloNombre": "Módulo 10: Normas y cultura operacional",
-      "ultimoTemaTitulo": "Recomendaciones y Lineamientos",
+      "ultimoModuloId": 1,
+      "ultimoModuloNombre": "Módulo 1: Bienvenida e introducción corporativa",
+      "ultimoTemaTitulo": "Bienvenida",
       "modulosCompletados": 9,
       "totalModulosHabilitados": 14,
       "temasVistos": 41,
