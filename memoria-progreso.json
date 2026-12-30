@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T20:12:25.480Z",
+  "ultimaActualizacion": "2026-12-30T20:13:34.225Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -18574,8 +18574,8 @@
     "bienvenida": {
       "visible": true,
       "tipo": "audio",
-      "titulo": "",
-      "url": "https://wilvar88.github.io/Audios/Audio bienvenida.mp3"
+      "url": "https://wilvar88.github.io/Audios/Audio bienvenida.mp3",
+      "titulo": ""
     },
     "guias": {
       "general": {
@@ -23949,9 +23949,9 @@
           "1": true,
           "2": true,
           "3": true,
-          "col_31": true,
-          "col_32": true,
           "col_33": true,
+          "col_32": true,
+          "col_31": true,
           "col_34": true
         },
         "6": {
@@ -24472,6 +24472,5 @@
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
-  "_syncJsFile": true
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
 }
