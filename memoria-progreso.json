@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T16:27:57.528Z",
+  "ultimaActualizacion": "2026-12-30T16:28:17.515Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -559,7 +559,7 @@
       "audio": "",
       "popup": null,
       "isAddedByAdmin": false,
-      "updatedAt": "2026-12-30T16:27:56.322Z"
+      "updatedAt": "2026-12-24T16:59:46.160Z"
     },
     "69": {
       "colIndex": 69,
@@ -23814,7 +23814,7 @@
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 12,
       "ultimoModuloNombre": "Módulo 12: Herramientas corporativas",
-      "ultimoTemaTitulo": "BUK",
+      "ultimoTemaTitulo": "Correo corporativo",
       "modulosCompletados": 9,
       "totalModulosHabilitados": 14,
       "temasVistos": 40,
@@ -24417,6 +24417,5 @@
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
-  "_syncJsFile": true
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
 }
