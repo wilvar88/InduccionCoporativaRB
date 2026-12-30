@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T20:25:55.144Z",
+  "ultimaActualizacion": "2026-12-30T20:26:05.847Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -92,7 +92,7 @@
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-24T16:53:53.319Z"
+      "updatedAt": "2026-12-30T20:26:05.390Z"
     },
     {
       "colIndex": 1006,
@@ -694,7 +694,7 @@
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-24T16:53:50.361Z"
+      "updatedAt": "2026-12-30T20:26:05.390Z"
     },
     "1006": {
       "colIndex": 1006,
@@ -24472,5 +24472,6 @@
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
+  "_syncJsFile": true
 }
