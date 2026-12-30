@@ -715,6 +715,7 @@ async function cargarTodosSubtemasCustomDeDB() {
                     fileName: nuevoTema.fileName || null,
                     audio: nuevoTema.audio || '',
                     popup: nuevoTema.popup || null,
+                    updatedAt: nuevoTema.updatedAt || null,
                     isAddedByAdmin: true,
                     isCustomized: true
                 });
@@ -727,6 +728,7 @@ async function cargarTodosSubtemasCustomDeDB() {
             if (custom) {
                 mod.subtemas[idx] = {
                     ...st,
+                    updatedAt: custom.updatedAt || st.updatedAt || null,
                     titulo: custom.titulo ? custom.titulo : st.titulo,
                     descripcion: custom.descripcion !== undefined ? custom.descripcion : (st.descripcion || ''),
                     tipo: custom.tipo || st.tipo,
@@ -1899,11 +1901,19 @@ function aplicarPermisosCargosPersonalizados() {
             const prev = mapa.get(normKey);
             // Si fue editado explícitamente por el Super Admin o si no existía en la hoja (ej. filtro activo en Google Sheets), aplicarlo
             if (!prev || customItem.isCustomizedByAdmin) {
+                const mergedEnabledCols = { ...(customItem.enabledCols || {}) };
+                if (prev && prev.enabledCols) {
+                    [82, 83, 84].forEach(evCol => {
+                        if (prev.enabledCols[evCol] && mergedEnabledCols[evCol] === undefined) {
+                            mergedEnabledCols[evCol] = true;
+                        }
+                    });
+                }
                 mapa.set(normKey, {
                     ...prev,
                     ...customItem,
                     cargo: (prev && prev.cargo) ? prev.cargo : customItem.cargo,
-                    enabledCols: { ...(customItem.enabledCols || {}) },
+                    enabledCols: mergedEnabledCols,
                     modulosHabilitados: { ...(customItem.modulosHabilitados || {}) }
                 });
             }
