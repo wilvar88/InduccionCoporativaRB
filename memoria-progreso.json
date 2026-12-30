@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T16:51:49.892Z",
+  "ultimaActualizacion": "2026-12-30T17:58:51.120Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -22510,8 +22510,8 @@
       "jefe": "79207627",
       "rol": "Estudiante",
       "primerIngreso": "Sin registro",
-      "ultimoIngreso": "Sin registro",
-      "cantidadIngresos": 0,
+      "ultimoIngreso": "30/12/26, 12:58:50 p. m.",
+      "cantidadIngresos": 2,
       "moduloActual": "Sin iniciar",
       "temaActual": "Sin iniciar",
       "ultimoModuloId": null,
