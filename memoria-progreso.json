@@ -1,6 +1,6 @@
 {
-  "ultimaActualizacion": "2026-12-30T20:44:15.193Z",
-  "version": "2.4",
+  "ultimaActualizacion": "2026-12-30T20:49:42.189Z",
+  "version": "2.3",
   "temasEliminados": [
     21,
     22,
@@ -19609,7 +19609,7 @@
       "modulosCompletados": 3,
       "totalModulosHabilitados": 14,
       "temasVistos": 22,
-      "totalTemasHabilitados": 55,
+      "totalTemasHabilitados": 58,
       "porcentajeAvance": 40,
       "progresoModulos": {
         "1": {
@@ -21284,7 +21284,14 @@
       "ultimoModuloId": null,
       "ultimoModuloNombre": "",
       "ultimoTemaTitulo": "",
-      "progresoModulos": {}
+      "progresoModulos": {},
+      "modulosCompletados": 0,
+      "totalModulosHabilitados": 0,
+      "temasVistos": 0,
+      "totalTemasHabilitados": 0,
+      "porcentajeAvance": 0,
+      "moduloActual": "Sin iniciar",
+      "temaActual": "Sin iniciar"
     },
     "1003233400": {
       "cedula": "1.003.233.400",
@@ -21465,9 +21472,9 @@
       "ultimoTemaTitulo": "Bienestar",
       "modulosCompletados": 4,
       "totalModulosHabilitados": 14,
-      "temasVistos": 27,
-      "totalTemasHabilitados": 55,
-      "porcentajeAvance": 49,
+      "temasVistos": 30,
+      "totalTemasHabilitados": 58,
+      "porcentajeAvance": 52,
       "progresoModulos": {
         "1": {
           "0": true,
@@ -21576,7 +21583,14 @@
       "ultimoModuloId": null,
       "ultimoModuloNombre": "",
       "ultimoTemaTitulo": "",
-      "progresoModulos": {}
+      "progresoModulos": {},
+      "modulosCompletados": 0,
+      "totalModulosHabilitados": 0,
+      "temasVistos": 0,
+      "totalTemasHabilitados": 0,
+      "porcentajeAvance": 0,
+      "moduloActual": "Sin iniciar",
+      "temaActual": "Sin iniciar"
     },
     "1010162292": {
       "cedula": "1.010.162.292",
@@ -21770,7 +21784,14 @@
       "ultimoModuloId": null,
       "ultimoModuloNombre": "",
       "ultimoTemaTitulo": "",
-      "progresoModulos": {}
+      "progresoModulos": {},
+      "modulosCompletados": 0,
+      "totalModulosHabilitados": 0,
+      "temasVistos": 0,
+      "totalTemasHabilitados": 0,
+      "porcentajeAvance": 0,
+      "moduloActual": "Sin iniciar",
+      "temaActual": "Sin iniciar"
     },
     "1013104298": {
       "cedula": "1.013.104.298",
@@ -23804,7 +23825,14 @@
       "ultimoModuloId": null,
       "ultimoModuloNombre": "",
       "ultimoTemaTitulo": "",
-      "progresoModulos": {}
+      "progresoModulos": {},
+      "modulosCompletados": 0,
+      "totalModulosHabilitados": 0,
+      "temasVistos": 0,
+      "totalTemasHabilitados": 0,
+      "porcentajeAvance": 0,
+      "moduloActual": "Sin iniciar",
+      "temaActual": "Sin iniciar"
     },
     "1067728159": {
       "cedula": "1.067.728.159",
