@@ -238,21 +238,41 @@ module.exports = async function handler(req, res) {
 
     const apiUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${FILE_PATH}`;
 
+    // Lee el JSON completo desde GitHub; si supera 1 MB (content vacío en Contents API), usa Git Blobs API
+    const leerArchivoMemoriaGitHub = async (tk) => {
+        const resMeta = await fetch(`${apiUrl}?ref=${GITHUB_BRANCH}&_ts=${Date.now()}`, {
+            headers: buildHeaders(tk),
+            cache: 'no-store'
+        });
+        if (!resMeta.ok) {
+            return { ok: false, status: resMeta.status };
+        }
+        const meta = await resMeta.json();
+        let base64Str = meta.content || '';
+        if (!base64Str && meta.sha) {
+            const blobUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/git/blobs/${meta.sha}`;
+            const resBlob = await fetch(blobUrl, {
+                headers: buildHeaders(tk),
+                cache: 'no-store'
+            });
+            if (resBlob.ok) {
+                const blobData = await resBlob.json();
+                base64Str = blobData.content || '';
+            }
+        }
+        const contentJson = Buffer.from(base64Str, 'base64').toString('utf-8');
+        const parsed = contentJson ? JSON.parse(contentJson) : null;
+        return { ok: true, sha: meta.sha, parsed };
+    };
+
     // GET: Consultar el archivo memoria-progreso.json más reciente directamente desde GitHub
     if (req.method === 'GET') {
         try {
-            const response = await fetch(`${apiUrl}?ref=${GITHUB_BRANCH}&_ts=${Date.now()}`, {
-                headers: buildHeaders(token),
-                cache: 'no-store'
-            });
-
-            if (!response.ok) {
-                return res.status(response.status).json({ error: 'No se pudo leer memoria-progreso.json desde GitHub' });
+            const fileRes = await leerArchivoMemoriaGitHub(token);
+            if (!fileRes.ok || !fileRes.parsed) {
+                return res.status(fileRes.status || 500).json({ error: 'No se pudo leer memoria-progreso.json desde GitHub' });
             }
-
-            const data = await response.json();
-            const contentJson = Buffer.from(data.content || '', 'base64').toString('utf-8');
-            const parsed = JSON.parse(contentJson);
+            const parsed = fileRes.parsed;
 
             // Si el archivo tiene _syncVault cifrado, hidratar la caché del servidor para permitir escritura desde cualquier navegador
             if (!token && parsed && parsed._syncVault) {
@@ -281,19 +301,13 @@ module.exports = async function handler(req, res) {
                 let currentSha = undefined;
                 let currentJsonOnGitHub = null;
 
-                const getRes = await fetch(`${apiUrl}?ref=${GITHUB_BRANCH}&_ts=${Date.now()}`, {
-                    headers: buildHeaders(token),
-                    cache: 'no-store'
-                });
-
-                if (getRes.ok) {
-                    const fileMeta = await getRes.json();
-                    currentSha = fileMeta.sha;
-                    try {
-                        const rawStr = Buffer.from(fileMeta.content || '', 'base64').toString('utf-8');
-                        currentJsonOnGitHub = JSON.parse(rawStr);
-                    } catch (e) {}
-                }
+                try {
+                    const fileRes = await leerArchivoMemoriaGitHub(token);
+                    if (fileRes.ok) {
+                        currentSha = fileRes.sha;
+                        currentJsonOnGitHub = fileRes.parsed;
+                    }
+                } catch (e) {}
 
                 // Si este navegador no envió token pero memoria-progreso.json ya tiene el _syncVault cifrado, desbloquearlo en el servidor
                 if (!token && currentJsonOnGitHub && currentJsonOnGitHub._syncVault) {

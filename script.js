@@ -813,8 +813,19 @@ async function obtenerJsonRemotoMasReciente() {
         });
         if (resGh.ok) {
             const ghData = await resGh.json();
-            if (ghData && ghData.content) {
-                return JSON.parse(base64ToUtf8(ghData.content));
+            let base64Str = ghData && ghData.content ? ghData.content : '';
+            if (!base64Str && ghData && ghData.sha) {
+                const blobRes = await fetch(`https://api.github.com/repos/${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}/git/blobs/${ghData.sha}`, {
+                    headers: ghHeaders,
+                    cache: 'no-store'
+                });
+                if (blobRes.ok) {
+                    const blobData = await blobRes.json();
+                    base64Str = blobData && blobData.content ? blobData.content : '';
+                }
+            }
+            if (base64Str) {
+                return JSON.parse(base64ToUtf8(base64Str));
             }
         }
     } catch (e) {}
@@ -1234,8 +1245,19 @@ async function guardarMemoriaEnNubeGitHubOVercel(payload, permitirPedirToken = f
                 if (getRes.ok) {
                     const meta = await getRes.json();
                     currentSha = meta.sha;
-                    if (meta.content) {
-                        const remoteJson = JSON.parse(base64ToUtf8(meta.content));
+                    let base64Str = meta.content || '';
+                    if (!base64Str && meta.sha) {
+                        const blobRes = await fetch(`https://api.github.com/repos/${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}/git/blobs/${meta.sha}`, {
+                            headers: ghHeaders,
+                            cache: 'no-store'
+                        });
+                        if (blobRes.ok) {
+                            const blobData = await blobRes.json();
+                            base64Str = blobData && blobData.content ? blobData.content : '';
+                        }
+                    }
+                    if (base64Str) {
+                        const remoteJson = JSON.parse(base64ToUtf8(base64Str));
                         await fusionarDatosMemoriaExterna(remoteJson, true);
                         payload = construirObjetoMemoriaJSON(payload._syncJsFile);
                     }
@@ -2095,16 +2117,22 @@ function cerrarSesion() {
 function isSubtemaHabilitadoParaCargo(subtema, cargoPerms, moduloObj = null) {
     if (!cargoPerms) return false;
     // 1. Verificar por colIndex mapeado del tema (incluye temas 1..81 y temas añadidos 1001, 1002...)
-    if (cargoPerms.enabledCols && subtema.colIndex && cargoPerms.enabledCols[subtema.colIndex]) {
-        return true;
+    if (cargoPerms.enabledCols && subtema.colIndex) {
+        if (cargoPerms.enabledCols[subtema.colIndex] === true) return true;
+        if (cargoPerms.enabledCols[subtema.colIndex] === false) return false;
     }
-    // Si el cargo fue configurado explícitamente desde el gestor "Temas por Cargo", respetar exactamente sus checks
+    // 2. Si es un tema nuevo añadido por el Super Administrador (colIndex >= 1000 o isAddedByAdmin):
+    // Si el cargo fue personalizado antes de que se creara este tema, heredar el permiso si el cargo ya tiene el módulo habilitado.
+    const esTemaNuevoAdmin = Boolean(subtema.isAddedByAdmin || Number(subtema.colIndex) >= 1000);
     if (cargoPerms.isCustomizedByAdmin) {
-        return false;
+        if (!esTemaNuevoAdmin) return false;
+        const tsCargo = cargoPerms.updatedAt ? new Date(cargoPerms.updatedAt).getTime() || 0 : 0;
+        const tsTema = subtema.updatedAt ? new Date(subtema.updatedAt).getTime() || 0 : 0;
+        if (tsCargo && (!tsTema || tsTema <= tsCargo)) {
+            return false;
+        }
     }
-    // 2. Si es un tema nuevo añadido por el Super Administrador (colIndex >= 1000 o isAddedByAdmin),
-    // verificar primero si su título está en modulosHabilitados o si el cargo tiene habilitado ese módulo
-    if (subtema.isAddedByAdmin || Number(subtema.colIndex) >= 1000) {
+    if (esTemaNuevoAdmin) {
         if (cargoPerms.modulosHabilitados && (cargoPerms.modulosHabilitados[subtema.titulo] || cargoPerms.modulosHabilitados[normalizeStr(subtema.titulo)])) {
             return true;
         }

@@ -43,10 +43,10 @@ const GUIA_BLOQUES = {
             { sel: '#userProfileBadge', t: 'Tu perfil', d: 'Aquí aparecen tu nombre, cargo y área. Desde este encabezado también consultas tu organigrama y cierras sesión.' },
             { sel: '#btnGuiaGeneral', t: 'Recorrido y ayuda', d: 'Este botón siempre está disponible: vuelve a ver este recorrido o escucha el audio explicativo cuando lo necesites. Además, cada apartado tiene su propio botón "Ayuda".' },
             { sel: '.busqueda-box', t: 'Buscador', d: 'Escribe una palabra para encontrar rápidamente un módulo o tema.' },
-            { sel: '.columna-categorias', t: 'Módulos habilitados', d: 'Es el menú de los módulos que tu cargo debe realizar. Selecciona uno para ver solo ese módulo.' },
-            { sel: '.welcome-user-banner', t: 'Tu avance', d: 'Resume cuántos módulos y temas tienes habilitados y qué porcentaje de la inducción has completado.' },
-            { sel: '#modulosGrid', t: 'Tus módulos', d: 'Cada tarjeta es un módulo. Ingresa a cada uno y revisa sus temas: se marcan como vistos al avanzar más del 50 %.' },
-            { sel: '#seccionEvaluaciones', t: 'Evaluación final', d: 'Al final de la inducción encontrarás la evaluación que corresponde a tu cargo, con recomendaciones y el enlace a Moodle.' }
+            { sel: '.columna-categorias', t: 'Módulos habilitados', d: 'Es el menú de los módulos que tu cargo debe realizar. Selecciona uno para ver solo ese módulo.', audioKey: 'categorias' },
+            { sel: '.welcome-user-banner', t: 'Tu avance', d: 'Resume cuántos módulos y temas tienes habilitados y qué porcentaje de la inducción has completado.', audioKey: 'banner' },
+            { sel: '#modulosGrid', t: 'Tus módulos', d: 'Cada tarjeta es un módulo. Ingresa a cada uno y revisa sus temas: se marcan como vistos al avanzar más del 50 %.', audioKey: 'modulos' },
+            { sel: '#seccionEvaluaciones', t: 'Evaluación final', d: 'Al final de la inducción encontrarás la evaluación que corresponde a tu cargo, con recomendaciones y el enlace a Moodle.', audioKey: 'evaluacion' }
         ]
     },
     categorias: {
@@ -255,15 +255,24 @@ async function guardarConfiguracionApp(opts = {}) {
 // REPRODUCTOR UNIVERSAL DE AUDIO / VIDEO POR LINK
 // (YouTube, Google Drive, Vimeo, Spotify o archivos directos .mp3 / .mp4)
 // =============================================================================
-function resolverMediaLink(url) {
-    const raw = sanitizarUrlGuia(url);
-    if (!raw) return null;
+function normalizarUrlMedia(raw) {
+    if (!raw) return '';
+    if (/^https?:\/\//i.test(raw) && /[\s\u0080-\uFFFF]/.test(raw) && !/%[0-9A-Fa-f]{2}/.test(raw)) {
+        try { return encodeURI(raw); } catch (e) { return raw; }
+    }
+    return raw;
+}
+
+function resolverMediaLink(url, tipo = '') {
+    const rawOriginal = sanitizarUrlGuia(url);
+    if (!rawOriginal) return null;
+    const raw = normalizarUrlMedia(rawOriginal);
 
     // Google Drive
     let m = raw.match(/drive\.google\.com\/file\/d\/([^\/\?&#]+)/) ||
         raw.match(/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([^&#]+)/);
     if (m && m[1]) {
-        return { kind: 'iframe', src: `https://drive.google.com/file/d/${m[1]}/preview`, original: raw };
+        return { kind: 'iframe', src: `https://drive.google.com/file/d/${m[1]}/preview`, original: rawOriginal };
     }
 
     // YouTube
@@ -275,37 +284,37 @@ function resolverMediaLink(url) {
             if (window.location.protocol.startsWith('http') && src.indexOf('youtube.com/embed') !== -1) {
                 src += (src.indexOf('?') === -1 ? '?' : '&') + 'autoplay=1';
             }
-            return { kind: 'iframe', src, original: raw };
+            return { kind: 'iframe', src, original: rawOriginal };
         }
     }
 
     // Vimeo
     m = raw.match(/vimeo\.com\/(?:video\/)?(\d+)/i);
     if (m && m[1]) {
-        return { kind: 'iframe', src: `https://player.vimeo.com/video/${m[1]}`, original: raw };
+        return { kind: 'iframe', src: `https://player.vimeo.com/video/${m[1]}`, original: rawOriginal };
     }
 
     // Spotify (episodios, canciones, podcasts)
     m = raw.match(/open\.spotify\.com\/(?:intl-[a-z]+\/)?(episode|track|show|playlist|album)\/([A-Za-z0-9]+)/i);
     if (m) {
-        return { kind: 'iframe', src: `https://open.spotify.com/embed/${m[1]}/${m[2]}`, original: raw, alto: 232 };
+        return { kind: 'iframe', src: `https://open.spotify.com/embed/${m[1]}/${m[2]}`, original: rawOriginal, alto: 232 };
     }
 
     // Archivos directos
     const limpio = raw.split('#')[0].split('?')[0];
-    if (/\.(mp3|wav|ogg|oga|m4a|aac|flac|opus)$/i.test(limpio) || /^data:audio\//i.test(raw)) {
-        return { kind: 'audio', src: raw, original: raw };
+    if (/\.(mp3|wav|ogg|oga|m4a|aac|flac|opus)$/i.test(limpio) || /^data:audio\//i.test(raw) || tipo === 'audio') {
+        return { kind: 'audio', src: raw, original: rawOriginal };
     }
     if (/\.(mp4|webm|ogv|mov|m4v)$/i.test(limpio) || /^data:video\//i.test(raw)) {
-        return { kind: 'video', src: raw, original: raw };
+        return { kind: 'video', src: raw, original: rawOriginal };
     }
 
     // Cualquier otro enlace: intentar incrustarlo
-    return { kind: 'iframe', src: raw, original: raw };
+    return { kind: 'iframe', src: raw, original: rawOriginal };
 }
 
 function htmlReproductorMedia(url, tipo) {
-    const media = resolverMediaLink(url);
+    const media = resolverMediaLink(url, tipo);
     if (!media) {
         return '<div class="media-vacio"><i class="fas fa-link-slash"></i> No hay un enlace configurado.</div>';
     }
@@ -596,14 +605,19 @@ function mostrarPasoTour(idx) {
     const paso = tourEstado.pasos[idx];
     const total = tourEstado.pasos.length;
     const def = GUIA_BLOQUES[tourEstado.key];
-    const cfg = (configuracionApp.guias && configuracionApp.guias[tourEstado.key]) || {};
+    const guiasCfg = configuracionApp.guias || {};
+    const cfgPaso = (paso.audioKey && guiasCfg[paso.audioKey]) || {};
+    const audioPaso = sanitizarUrlGuia(cfgPaso.audio);
+    const tourPaso = sanitizarUrlGuia(cfgPaso.tour);
+    const mediaKey = (audioPaso || tourPaso) ? paso.audioKey : tourEstado.key;
+    const cfg = guiasCfg[mediaKey] || {};
     const audio = sanitizarUrlGuia(cfg.audio);
     const tourLink = sanitizarUrlGuia(cfg.tour);
     const esUltimo = idx === total - 1;
 
     let extras = '';
-    if (audio) extras += `<button type="button" class="tour-link" onclick="abrirMediaGuia('${tourEstado.key}', 'audio')"><i class="fas fa-volume-up"></i> Audio explicativo</button>`;
-    if (tourLink) extras += `<button type="button" class="tour-link" onclick="abrirMediaGuia('${tourEstado.key}', 'tour')"><i class="fas fa-film"></i> Ver tour / video</button>`;
+    if (audio) extras += `<button type="button" class="tour-link" onclick="abrirMediaGuia('${mediaKey}', 'audio')"><i class="fas fa-volume-up"></i> Audio explicativo</button>`;
+    if (tourLink) extras += `<button type="button" class="tour-link" onclick="abrirMediaGuia('${mediaKey}', 'tour')"><i class="fas fa-film"></i> Ver tour / video</button>`;
 
     let noMostrar = '';
     if (tourEstado.key === 'general') {
