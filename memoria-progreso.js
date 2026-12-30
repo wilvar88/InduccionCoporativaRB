@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-12-30T20:26:05.847Z",
+  "ultimaActualizacion": "2026-12-30T20:26:16.642Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -93,7 +93,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-30T20:26:05.390Z"
+      "updatedAt": "2026-12-24T16:53:53.319Z"
     },
     {
       "colIndex": 1006,
@@ -695,7 +695,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-30T20:26:05.390Z"
+      "updatedAt": "2026-12-24T16:53:50.361Z"
     },
     "1006": {
       "colIndex": 1006,
