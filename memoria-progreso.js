@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-12-30T19:08:59.460Z",
+  "ultimaActualizacion": "2026-12-30T19:39:08.689Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -18571,12 +18571,12 @@ window.RB_MEMORIA_INICIAL_JSON = {
     }
   },
   "configuracionApp": {
-    "updatedAt": "2026-12-30T19:08:59.192Z",
+    "updatedAt": "2026-12-30T19:39:08.296Z",
     "bienvenida": {
-      "visible": false,
-      "tipo": "video",
+      "visible": true,
+      "tipo": "audio",
       "titulo": "",
-      "url": ""
+      "url": "https://wilvar88.github.io/Audios/Audio bienvenida.mp3"
     },
     "guias": {
       "general": {
@@ -18608,17 +18608,17 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "general": {
         "texto": "",
         "audio": "",
-        "moodle": "https://moodle.rbsas.co/login/"
+        "moodle": "Evaluación 1:https://moodle.rbsas.co/mod/quiz/view.php?id=1280"
       },
       "administrativos": {
         "texto": "",
         "audio": "",
-        "moodle": "https://moodle.rbsas.co/login/"
+        "moodle": "Evaluación 2:https://moodle.rbsas.co/mod/quiz/view.php?id=1281"
       },
       "tecnicos": {
         "texto": "",
         "audio": "",
-        "moodle": "https://moodle.rbsas.co/login/"
+        "moodle": "Evaluación 3:https://moodle.rbsas.co/mod/quiz/view.php?id=1282"
       }
     },
     "evaluacionesColaborador": {}
