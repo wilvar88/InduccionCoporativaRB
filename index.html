@@ -22,7 +22,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 
     <!-- Estilos de la aplicación -->
-    <link rel="stylesheet" href="style.css?v=20261119v1">
+    <link rel="stylesheet" href="style.css?v=20261230v1">
 </head>
 
 <body>
@@ -51,6 +51,11 @@
                     <button class="btn-header-org" onclick="abrirOrganigrama()" title="Ver mi organigrama">
                         <i class="fas fa-sitemap"></i> Organigrama
                     </button>
+                    <!-- RECORRIDO / AYUDA GENERAL (siempre visible) -->
+                    <button class="btn-header-guia" id="btnGuiaGeneral" onclick="abrirMenuGuia('general', this)" title="Recorrido de la herramienta y audio explicativo">
+                        <i class="fas fa-route"></i> Recorrido
+                    </button>
+
                     <!-- BOTÓN SUPER ADMINISTRADOR / ADMINISTRADOR -->
                     <button class="btn-header-superadmin" id="btnSuperAdminContent" onclick="abrirPanelAdmin('contenidos')" title="Módulo Super Administrador: Subir y Gestionar Contenidos" style="display: none;">
                         <i class="fas fa-cloud-upload-alt"></i> Super Admin
@@ -70,7 +75,9 @@
     <div class="contenedor-principal">
         <!-- COLUMNA IZQUIERDA: CATEGORÍAS/MÓDULOS -->
         <aside class="columna-categorias">
-            <h3 class="titulo-categorias"><i class="fas fa-layer-group"></i> Módulos Habilitados</h3>
+            <h3 class="titulo-categorias"><i class="fas fa-layer-group"></i> Módulos Habilitados
+                <button type="button" class="btn-guia btn-guia-mini" id="btnGuiaCategorias" onclick="abrirMenuGuia('categorias', this)" title="Ayuda de este apartado" aria-label="Ayuda del menú de módulos"><i class="fas fa-question"></i></button>
+            </h3>
             <div class="carrusel-vertical" id="carruselTrack">
                 <div class="categoria-item-vertical active" data-categoria="todos">
                     <i class="fas fa-th"></i>
@@ -83,6 +90,9 @@
         <!-- COLUMNA CENTRAL: GALERÍA DE MÓDULOS Y CONTENIDOS -->
         <main class="columna-videos">
             <div class="welcome-user-banner" id="userWelcomeBanner">
+                <button type="button" class="btn-guia on-dark btn-guia-banner" id="btnGuiaBanner" onclick="abrirMenuGuia('banner', this)" title="Ayuda de este apartado">
+                    <i class="fas fa-question-circle"></i> <span>Ayuda</span>
+                </button>
                 <div class="welcome-banner-content">
                     <h2 id="welcomeGreeting">¡Bienvenido(a) a la Inducción Corporativa!</h2>
                     <p id="welcomeSubtext">Selecciona uno de los módulos habilitados para tu cargo para comenzar la capacitación.</p>
@@ -114,10 +124,30 @@
                 </div>
             </div>
 
+            <!-- ENCABEZADO DE LA SECCIÓN DE MÓDULOS (con ayuda) -->
+            <div class="seccion-encabezado">
+                <h3><i class="fas fa-th-large"></i> Mis módulos de inducción</h3>
+                <button type="button" class="btn-guia" id="btnGuiaModulos" onclick="abrirMenuGuia('modulos', this)" title="Ayuda de este apartado">
+                    <i class="fas fa-question-circle"></i> <span>Ayuda</span>
+                </button>
+            </div>
+
             <!-- GRILLA DE TARJETAS DE MÓDULOS -->
             <div class="modulos-grid" id="modulosGrid">
                 <!-- Se poblará con las tarjetas de los módulos según el cargo -->
             </div>
+
+            <!-- EVALUACIÓN FINAL ÚNICA: General / Administrativos / Técnicos (según el cargo) -->
+            <section class="evaluaciones-section" id="seccionEvaluaciones" style="display: none;">
+                <div class="seccion-encabezado">
+                    <h3><i class="fas fa-graduation-cap"></i> Evaluación final</h3>
+                    <button type="button" class="btn-guia" id="btnGuiaEvaluacion" onclick="abrirMenuGuia('evaluacion', this)" title="Ayuda de este apartado">
+                        <i class="fas fa-question-circle"></i> <span>Ayuda</span>
+                    </button>
+                </div>
+                <p class="evaluaciones-intro">Al terminar tus módulos presenta la evaluación que corresponde a tu cargo. Lee las recomendaciones y accede a Moodle desde aquí.</p>
+                <div class="evaluaciones-grid" id="evaluacionesGrid"></div>
+            </section>
         </main>
     </div>
 
@@ -129,6 +159,14 @@
                 <img src="assets/logo.png" alt="Recaudo Bogotá" class="auth-logo" onerror="this.src='https://placehold.co/150x50/001e47/ffffff?text=Recaudo+Bogotá'">
                 <h2>Ingreso a Inducción Corporativa</h2>
                 <p>Ingresa tu número de documento de identidad para validar tu perfil y consultar tus módulos asignados.</p>
+            </div>
+
+            <!-- AUDIO / VIDEO DE BIENVENIDA (visible u oculto desde el administrador) -->
+            <div class="auth-media-box" id="authMediaBox" style="display: none;">
+                <button type="button" class="btn-auth-media" id="btnAuthMedia" onclick="alternarMediaBienvenidaAuth()">
+                    <i class="fas fa-play-circle"></i> <span>Ver video de bienvenida</span>
+                </button>
+                <div class="auth-media-player" id="authMediaPlayer" style="display: none;" data-activo="0"></div>
             </div>
 
             <form id="authForm" onsubmit="validarUsuario(event)">
@@ -195,6 +233,9 @@
                     </button>
                     <button class="admin-tab-btn" id="tabBtnCargos" onclick="cambiarTabAdmin('cargos')">
                         <i class="fas fa-id-badge"></i> Temas por Cargo
+                    </button>
+                    <button class="admin-tab-btn" id="tabBtnConfig" onclick="cambiarTabAdmin('config')" title="Evaluación final, guías y audio/video de bienvenida">
+                        <i class="fas fa-graduation-cap"></i> Evaluación y Guías
                     </button>
                     <button class="admin-tab-btn" id="tabBtnAvance" onclick="cambiarTabAdmin('avance')">
                         <i class="fas fa-users-cog"></i> Status de Colaboradores y Reporte Excel
@@ -473,6 +514,9 @@
                 </div>
             </div>
 
+            <!-- VISTA 2.5: CONFIGURACIÓN DE EVALUACIÓN FINAL, GUÍAS Y BIENVENIDA (SUPER ADMIN) -->
+            <div class="modal-admin-body" id="adminTabConfig" style="display: none;"></div>
+
             <!-- VISTA 3: STATUS DETALLADO DE COLABORADORES, MEMORIA JSON Y DESCARGA DE EXCEL / ACTAS -->
             <div class="modal-admin-body" id="adminTabAvance" style="display: none;">
                 <div class="admin-toolbar admin-toolbar-wrap">
@@ -531,6 +575,7 @@
                                 <th>M12</th>
                                 <th>M13</th>
                                 <th>M14</th>
+                                <th title="G = General · A = Administrativos · T = Técnicos">Evaluaciones</th>
                                 <th>Acta PDF</th>
                             </tr>
                         </thead>
@@ -551,9 +596,14 @@
                     <span class="modulo-badge-tag" id="viewerModuloTag">Módulo 1</span>
                     <h3 id="viewerModuloTitulo">Título del Módulo</h3>
                 </div>
-                <button class="modal-cerrar" onclick="cerrarModuloViewer()">
-                    <i class="fas fa-times"></i>
-                </button>
+                <div style="display: flex; align-items: center; gap: 0.7rem;">
+                    <button type="button" class="btn-guia on-dark" id="btnGuiaVisor" onclick="abrirMenuGuia('visor', this)" title="Ayuda del visor">
+                        <i class="fas fa-question-circle"></i> <span>Ayuda</span>
+                    </button>
+                    <button class="modal-cerrar" onclick="cerrarModuloViewer()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
             </div>
 
             <!-- CONTENEDOR DEL VISOR INTEGRADO -->
@@ -571,7 +621,7 @@
                 </div>
             </div>
 
-            <!-- FOOTER CON INDICADOR DE 50% AUTOMÁTICO, BOTÓN DE MARCAR VISTO Y EVALUACIÓN EN MOODLE -->
+            <!-- FOOTER CON INDICADOR DE 50% AUTOMÁTICO Y BOTÓN DE MARCAR VISTO (la evaluación ahora es una sola sección final) -->
             <div class="modal-viewer-footer">
                 <div class="viewer-progress-status" id="viewerFooterStatus">
                     <div class="viewer-progress-label-row">
@@ -587,9 +637,6 @@
                     <button class="btn-completar-tema" id="btnCompletarTema" onclick="marcarSubtemaComoVisto()">
                         <i class="fas fa-check-circle"></i> Marcar Tema como Visto
                     </button>
-                    <a href="https://moodle.rbsas.co/login/" target="_blank" class="btn-evaluacion-moodle" id="btnEvaluacionMoodle">
-                        <i class="fas fa-graduation-cap"></i> Ir a Evaluación en Moodle
-                    </a>
                 </div>
             </div>
         </div>
@@ -613,6 +660,19 @@
         </div>
     </div>
 
+    <!-- REPRODUCTOR UNIVERSAL DE AUDIO / VIDEO POR LINK (guías, evaluación y pruebas del administrador) -->
+    <div class="modal-media-player" id="mediaPlayerModal" onclick="if (event.target === this) cerrarReproductorMedia()">
+        <div class="modal-media-card">
+            <div class="modal-media-header">
+                <h3 id="mediaPlayerTitle"><i class="fas fa-play-circle"></i> Reproducción</h3>
+                <button class="modal-cerrar" onclick="cerrarReproductorMedia()" aria-label="Cerrar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-media-body" id="mediaPlayerBody"></div>
+        </div>
+    </div>
+
     <!-- INDICADOR DE CARGA -->
     <div class="loading" id="loading" style="display: none;">
         <i class="fas fa-spinner fa-spin"></i>
@@ -620,7 +680,9 @@
     </div>
 
     <!-- JAVASCRIPT PRINCIPAL -->
-    <script src="script.js?v=20261119v1"></script>
+    <script src="script.js?v=20261230v1"></script>
+    <!-- GUÍAS (recorrido + audio), BIENVENIDA EN EL INGRESO Y EVALUACIÓN FINAL (se carga después de script.js) -->
+    <script src="guias-evaluacion.js?v=20261230v1"></script>
 </body>
 
 </html>

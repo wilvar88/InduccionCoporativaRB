@@ -887,14 +887,20 @@ async function refrescarProgresoDesdeNube(reRenderizarUI = true) {
 
     const prevProgressStr = localStorage.getItem('rb_user_progress') || '{}';
     const prevLogsStr = localStorage.getItem('rb_user_logs') || '{}';
+    const prevConfigStr = JSON.stringify(configuracionApp);
 
     await fusionarDatosMemoriaExterna(remoteJson, true);
     await cargarTodosSubtemasCustomDeDB();
 
     const newProgressStr = localStorage.getItem('rb_user_progress') || '{}';
     const newLogsStr = localStorage.getItem('rb_user_logs') || '{}';
+    const configCambio = prevConfigStr !== JSON.stringify(configuracionApp);
 
-    if (reRenderizarUI && (prevProgressStr !== newProgressStr || prevLogsStr !== newLogsStr)) {
+    if (configCambio) {
+        actualizarMediaBienvenidaAuth();
+    }
+
+    if (reRenderizarUI && (prevProgressStr !== newProgressStr || prevLogsStr !== newLogsStr || configCambio)) {
         if (currentUser) {
             renderizarCategoriasLaterales();
             renderizarModulos(currentUser, document.getElementById('busquedaInput') ? document.getElementById('busquedaInput').value : '');
@@ -995,6 +1001,11 @@ async function fusionarDatosMemoriaExterna(jsonObj, esDesdeArchivoProyecto = tru
             localStorage.setItem('rb_permisos_cargos_v2', JSON.stringify(permisosCargosCustomCache));
         } catch (e) {}
         aplicarPermisosCargosPersonalizados();
+    }
+
+    // A.3) Fusionar configuración de la app (audio/video de bienvenida, guías, evaluación final y evaluaciones por colaborador)
+    if (jsonObj.configuracionApp) {
+        aplicarConfiguracionExterna(jsonObj.configuracionApp);
     }
 
     // B) Fusionar historial y avance de colaboradores (UNIÓN ADITIVA ENTRE NAVEGADOR Y ARCHIVO .JSON)
@@ -1127,6 +1138,7 @@ function construirObjetoMemoriaJSON(syncJsFile = false) {
         totalTemasPersonalizados: Object.keys(temasExport).length,
         contenidosTemas: temasExport,
         permisosPorCargo: permisosCargosCustomCache,
+        configuracionApp: configuracionApp,
         totalColaboradores: Object.keys(colaboradoresMap).length,
         colaboradores: colaboradoresMap
     };
@@ -1829,6 +1841,12 @@ function mapModulosCargo(headers, row) {
         const topic = headers[i] ? String(headers[i]).trim() : '';
         const val = row[i] ? String(row[i]).toUpperCase().trim() : '';
         if (val === 'X') {
+            // Columnas finales "Evaluación General / Administrativos / Técnicos": no son temas, habilitan la evaluación final
+            const evalCol = (typeof detectarEvaluacionPorEncabezado === 'function') ? detectarEvaluacionPorEncabezado(topic) : null;
+            if (evalCol) {
+                enabledCols[evalCol.colIndex] = true;
+                continue;
+            }
             const mappedColIndex = resolverColIndexDesdeColumnaSheet(i, topic, activosList);
             enabledCols[mappedColIndex] = true;
             if (topic) {
@@ -2030,6 +2048,9 @@ function iniciarSesionUsuario(user, isNewLogin = true) {
     renderizarModulos(user);
     actualizarGraficaCircularBanner(user);
 
+    // Recorrido general automático (con opción "No volver a mostrar")
+    programarTourGeneralAutomatico(user);
+
     // Refrescar progreso desde memoria-progreso.json en segundo plano al iniciar sesión
     refrescarProgresoDesdeNube(true);
 }
@@ -2056,6 +2077,10 @@ function actualizarBotonToggleSuperAdmin() {
 
 function cerrarSesion() {
     cerrarModuloViewer();
+    cerrarTour(false);
+    cerrarMenuGuia();
+    cerrarReproductorMedia();
+    limpiarMarcaTourAutomatico(currentUser);
     sessionStorage.removeItem('rb_user');
     currentUser = null;
     superAdminVerTodosModulos = false;
@@ -2180,11 +2205,14 @@ function renderizarCategoriasLaterales() {
         `;
     });
 
-    track.innerHTML = html;
+    track.innerHTML = html + htmlItemEvaluacionSidebar();
 
     const modLabel = enabledModulos.length === 1 ? '1 Módulo' : `${enabledModulos.length} Módulos`;
     const temaLabel = totalTemas === 1 ? '1 Tema Habilitado' : `${totalTemas} Temas Habilitados`;
     document.getElementById('statModulosCount').textContent = `${modLabel} · ${temaLabel}`;
+
+    // Sección única de evaluación final (General / Administrativos / Técnicos) según el cargo
+    renderizarEvaluacionesUsuario();
 }
 
 function renderizarModulos(user, filterSearch = '') {
@@ -2748,6 +2776,13 @@ function reproducirAudioTema(audioUrl) {
     if (activeAudio) {
         activeAudio.pause();
     }
+    // Enlaces de Drive / YouTube u otros sitios: se reproducen en el reproductor universal
+    const esArchivoDirecto = /\.(mp3|wav|ogg|oga|m4a|aac|flac|opus)(\?.*)?$/i.test(audioUrl) || /^(assets\/|data:|blob:)/i.test(audioUrl);
+    if (!esArchivoDirecto && /^https?:\/\//i.test(audioUrl)) {
+        activeAudio = null;
+        abrirReproductorMedia(audioUrl, 'Audio explicativo del tema', 'audio');
+        return;
+    }
     activeAudio = new Audio(audioUrl);
     activeAudio.play().catch(() => {
         alert(`Para reproducir este audio, asegúrate de colocar el archivo MP3 en la ruta configurada o subirlo desde el módulo Super Administrador:\n${audioUrl}`);
@@ -2786,6 +2821,7 @@ function marcarSubtemaComoVisto(isAuto50 = false) {
 
 function cerrarModuloViewer() {
     detenerTracking50Porciento();
+    if (tourEstado && tourEstado.key === 'visor') cerrarTour(false);
     if (activeAudio) {
         activeAudio.pause();
         activeAudio = null;
@@ -2822,12 +2858,15 @@ function abrirPanelAdmin(defaultTab = 'contenidos') {
 
     const tabBtnContenidos = document.getElementById('tabBtnContenidos');
     const tabBtnCargos = document.getElementById('tabBtnCargos');
+    const tabBtnConfig = document.getElementById('tabBtnConfig');
     if (isSuperAdmin(currentUser)) {
         if (tabBtnContenidos) tabBtnContenidos.style.display = 'flex';
         if (tabBtnCargos) tabBtnCargos.style.display = 'flex';
+        if (tabBtnConfig) tabBtnConfig.style.display = 'flex';
     } else {
         if (tabBtnContenidos) tabBtnContenidos.style.display = 'none';
         if (tabBtnCargos) tabBtnCargos.style.display = 'none';
+        if (tabBtnConfig) tabBtnConfig.style.display = 'none';
         defaultTab = 'avance';
     }
 
@@ -2846,33 +2885,34 @@ function cerrarPanelAdmin() {
 function cambiarTabAdmin(tab) {
     const tabContenidos = document.getElementById('adminTabContenidos');
     const tabCargos = document.getElementById('adminTabCargos');
+    const tabConfig = document.getElementById('adminTabConfig');
     const tabAvance = document.getElementById('adminTabAvance');
     const btnContenidos = document.getElementById('tabBtnContenidos');
     const btnCargos = document.getElementById('tabBtnCargos');
+    const btnConfig = document.getElementById('tabBtnConfig');
     const btnAvance = document.getElementById('tabBtnAvance');
 
-    if (tab === 'contenidos' && isSuperAdmin(currentUser)) {
-        tabContenidos.style.display = 'flex';
-        if (tabCargos) tabCargos.style.display = 'none';
-        tabAvance.style.display = 'none';
-        btnContenidos.classList.add('active');
-        if (btnCargos) btnCargos.classList.remove('active');
-        btnAvance.classList.remove('active');
-    } else if (tab === 'cargos' && isSuperAdmin(currentUser)) {
-        tabContenidos.style.display = 'none';
-        if (tabCargos) tabCargos.style.display = 'flex';
-        tabAvance.style.display = 'none';
-        btnContenidos.classList.remove('active');
-        if (btnCargos) btnCargos.classList.add('active');
-        btnAvance.classList.remove('active');
+    const esSA = isSuperAdmin(currentUser);
+    let activa = 'avance';
+    if (tab === 'contenidos' && esSA) activa = 'contenidos';
+    else if (tab === 'cargos' && esSA) activa = 'cargos';
+    else if (tab === 'config' && esSA) activa = 'config';
+
+    if (tabContenidos) tabContenidos.style.display = activa === 'contenidos' ? 'flex' : 'none';
+    if (tabCargos) tabCargos.style.display = activa === 'cargos' ? 'flex' : 'none';
+    if (tabConfig) tabConfig.style.display = activa === 'config' ? 'flex' : 'none';
+    if (tabAvance) tabAvance.style.display = activa === 'avance' ? 'flex' : 'none';
+
+    if (btnContenidos) btnContenidos.classList.toggle('active', activa === 'contenidos');
+    if (btnCargos) btnCargos.classList.toggle('active', activa === 'cargos');
+    if (btnConfig) btnConfig.classList.toggle('active', activa === 'config');
+    if (btnAvance) btnAvance.classList.toggle('active', activa === 'avance');
+
+    if (activa === 'cargos') {
         inicializarGestorCargosSA();
-    } else {
-        tabContenidos.style.display = 'none';
-        if (tabCargos) tabCargos.style.display = 'none';
-        tabAvance.style.display = 'flex';
-        btnContenidos.classList.remove('active');
-        if (btnCargos) btnCargos.classList.remove('active');
-        btnAvance.classList.add('active');
+    } else if (activa === 'config') {
+        renderizarConfigAdminSA();
+    } else if (activa === 'avance') {
         renderizarTablaAdmin(document.getElementById('adminSearchInput') ? document.getElementById('adminSearchInput').value : '');
         // Consultar memoria-progreso.json en tiempo real al abrir la tabla de Status de Colaboradores
         refrescarProgresoDesdeNube(true);
@@ -2953,7 +2993,7 @@ function renderizarListaCargosSA() {
                     ${item.isCustomizedByAdmin ? '<i class="fas fa-check-circle" style="color:#22c55e; margin-right:4px;" title="Configurado en plataforma"></i>' : ''}
                     ${item.cargo}
                 </span>
-                <span class="sa-tema-type-pill" style="${isActive ? '' : pillColor}">${stats.modulos}M · ${stats.temas}T</span>
+                <span class="sa-tema-type-pill" style="${isActive ? '' : pillColor}">${stats.modulos}M · ${stats.temas}T${contarEvaluacionesDeCargo(item) > 0 ? ` · ${contarEvaluacionesDeCargo(item)}E` : ''}</span>
             </div>
         `;
     });
@@ -3024,6 +3064,9 @@ function renderizarEditorCargoSA() {
         `;
     });
 
+    // Tarjeta final: evaluaciones habilitadas para este cargo (General / Administrativos / Técnicos)
+    cardsHtml += htmlEvaluacionesCargoSA(cargoObj);
+
     gridEl.innerHTML = cardsHtml;
 }
 
@@ -3039,6 +3082,8 @@ function sincronizarEstadoExplicitoCargo(cargoObj) {
             }
         });
     });
+    // Conservar las evaluaciones finales (General / Administrativos / Técnicos) ya habilitadas para el cargo
+    preservarColsEvaluacion(cargoObj.enabledCols, newEnabledCols);
     cargoObj.enabledCols = newEnabledCols;
     cargoObj.modulosHabilitados = newModulosHab;
     cargoObj.isCustomizedByAdmin = true;
@@ -3100,7 +3145,8 @@ function marcarTodosTemasCargoActualSA(habilitarTodos) {
     const cargoObj = obtenerObjetoPermisosCargo(saCurrentCargoSelected);
     if (!cargoObj) return;
 
-    cargoObj.enabledCols = {};
+    // "Marcar/Desmarcar todos" solo afecta módulos y temas; las evaluaciones finales se controlan aparte
+    cargoObj.enabledCols = preservarColsEvaluacion(cargoObj.enabledCols, {});
     cargoObj.modulosHabilitados = {};
     cargoObj.isCustomizedByAdmin = true;
     cargoObj.updatedAt = new Date().toISOString();
@@ -3993,6 +4039,7 @@ function renderizarTablaAdmin(filterText = '') {
                     </div>
                 </td>
                 ${modulosCeldas}
+                ${celdaEvaluacionesAdmin(colab)}
                 <td>
                     <button class="btn-descargar-acta" onclick="generarActaPDF('${colab.cedula}')" title="Descargar Acta de Inducción PDF">
                         <i class="fas fa-file-pdf"></i> PDF
@@ -4002,7 +4049,7 @@ function renderizarTablaAdmin(filterText = '') {
         `;
     });
 
-    tbody.innerHTML = rowsHtml || `<tr><td colspan="28" style="text-align:center; padding: 2rem;">No se encontraron registros de colaboradores.</td></tr>`;
+    tbody.innerHTML = rowsHtml || `<tr><td colspan="29" style="text-align:center; padding: 2rem;">No se encontraron registros de colaboradores.</td></tr>`;
 
     const summaryEl = document.getElementById('adminStatsSummary');
     if (summaryEl) {
@@ -4051,6 +4098,11 @@ function descargarReporteExcelColaboradores() {
             const estadoMod = isModuloCompletado(colab.cedula, mId);
             rowObj[`M${mId}`] = estadoMod === null ? 'N/A' : (estadoMod === true ? 'COMPLETADO' : 'PENDIENTE');
         }
+
+        const evalsHab = evaluacionesHabilitadasDe(colab);
+        EVALUACIONES_TIPOS.forEach(ev => {
+            rowObj[ev.titulo] = evalsHab[ev.key] ? 'HABILITADA' : 'NO APLICA';
+        });
 
         return rowObj;
     });
@@ -4233,11 +4285,14 @@ function generarActaPDF(cedula) {
 function mostrarModalAuth() {
     const modal = document.getElementById('authModal');
     if (modal) modal.style.display = 'flex';
+    // Audio / video de bienvenida configurable (visible u oculto desde el administrador)
+    actualizarMediaBienvenidaAuth();
 }
 
 function ocultarModalAuth() {
     const modal = document.getElementById('authModal');
     if (modal) modal.style.display = 'none';
+    detenerMediaBienvenidaAuth();
 }
 
 function mostrarLoading(state) {

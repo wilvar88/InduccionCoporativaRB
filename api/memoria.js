@@ -129,6 +129,19 @@ function fusionarMemoriaEnServidor(actual, entrante) {
     });
     resultado.permisosPorCargo = permisosCombinados;
 
+    // 3.6. Fusionar configuracionApp (audio/video de bienvenida, guías, evaluación final y evaluaciones por colaborador).
+    // Es un único registro: prevalece el que tenga updatedAt más reciente. Un navegador sin fecha nunca pisa la configuración guardada.
+    const cfgActual = actual.configuracionApp;
+    const cfgEntrante = entrante.configuracionApp;
+    const tsCfg = (c) => (c && c.updatedAt ? new Date(c.updatedAt).getTime() || 0 : 0);
+    if (cfgEntrante && typeof cfgEntrante === 'object' && tsCfg(cfgEntrante) > tsCfg(cfgActual)) {
+        resultado.configuracionApp = cfgEntrante;
+    } else if (cfgActual) {
+        resultado.configuracionApp = cfgActual;
+    } else if (cfgEntrante) {
+        resultado.configuracionApp = cfgEntrante;
+    }
+
     // 4. Fusionar colaboradores y su progreso por usuario (UNIÓN ADITIVA DE AVANCES)
     const colabActuales = actual.colaboradores || {};
     const colabEntrantes = entrante.colaboradores || {};
