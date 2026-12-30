@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-12-30T16:27:57.528Z",
+  "ultimaActualizacion": "2026-12-30T16:29:29.801Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -560,7 +560,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": false,
-      "updatedAt": "2026-12-30T16:27:56.322Z"
+      "updatedAt": "2026-12-30T16:29:29.579Z"
     },
     "69": {
       "colIndex": 69,
@@ -23815,7 +23815,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 12,
       "ultimoModuloNombre": "Módulo 12: Herramientas corporativas",
-      "ultimoTemaTitulo": "BUK",
+      "ultimoTemaTitulo": "Correo corporativo",
       "modulosCompletados": 9,
       "totalModulosHabilitados": 14,
       "temasVistos": 40,
