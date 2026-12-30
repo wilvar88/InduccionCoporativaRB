@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T18:58:54.891Z",
+  "ultimaActualizacion": "2026-12-30T19:08:59.460Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -18570,12 +18570,12 @@
     }
   },
   "configuracionApp": {
-    "updatedAt": null,
+    "updatedAt": "2026-12-30T19:08:59.192Z",
     "bienvenida": {
       "visible": false,
       "tipo": "video",
-      "url": "",
-      "titulo": ""
+      "titulo": "",
+      "url": ""
     },
     "guias": {
       "general": {
@@ -18587,7 +18587,7 @@
         "tour": ""
       },
       "banner": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Audio CIrculo de Avance.mp3",
         "tour": ""
       },
       "modulos": {
@@ -24472,5 +24472,6 @@
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
+  "_syncJsFile": true
 }
