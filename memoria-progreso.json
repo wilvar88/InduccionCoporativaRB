@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T19:41:52.958Z",
+  "ultimaActualizacion": "2026-12-30T20:12:25.480Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -18570,20 +18570,20 @@
     }
   },
   "configuracionApp": {
-    "updatedAt": "2026-12-30T19:39:33.848Z",
+    "updatedAt": "2026-12-30T20:12:25.225Z",
     "bienvenida": {
       "visible": true,
       "tipo": "audio",
-      "url": "https://wilvar88.github.io/Audios/Audio bienvenida.mp3",
-      "titulo": ""
+      "titulo": "",
+      "url": "https://wilvar88.github.io/Audios/Audio bienvenida.mp3"
     },
     "guias": {
       "general": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Recorrido general de la herramienta.mp3",
         "tour": ""
       },
       "categorias": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Menú de módulos.mp3",
         "tour": ""
       },
       "banner": {
@@ -18591,15 +18591,15 @@
         "tour": ""
       },
       "modulos": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Tarjetas de módulos.mp3",
         "tour": ""
       },
       "visor": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Visor de temas.mp3",
         "tour": ""
       },
       "evaluacion": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Evaluación final.mp3",
         "tour": ""
       }
     },
@@ -23949,9 +23949,9 @@
           "1": true,
           "2": true,
           "3": true,
-          "col_33": true,
-          "col_32": true,
           "col_31": true,
+          "col_32": true,
+          "col_33": true,
           "col_34": true
         },
         "6": {
@@ -24472,5 +24472,6 @@
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
+  "_syncJsFile": true
 }
