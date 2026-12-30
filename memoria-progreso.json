@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T20:25:12.238Z",
+  "ultimaActualizacion": "2026-12-30T20:25:35.034Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -19603,9 +19603,9 @@
       "cantidadIngresos": 15,
       "moduloActual": "Módulo 3: Tecnología y sistemas de recaudo",
       "temaActual": "Estructura tecnológica de recaudo",
-      "ultimoModuloId": 1,
-      "ultimoModuloNombre": "Módulo 1: Bienvenida e introducción corporativa",
-      "ultimoTemaTitulo": "Bienvenida",
+      "ultimoModuloId": 4,
+      "ultimoModuloNombre": "Módulo 4: Tarjetas y medios de acceso",
+      "ultimoTemaTitulo": "Tarjeta básica",
       "modulosCompletados": 3,
       "totalModulosHabilitados": 14,
       "temasVistos": 22,
