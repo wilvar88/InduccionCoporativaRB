@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T20:49:42.189Z",
+  "ultimaActualizacion": "2026-12-30T20:51:34.051Z",
   "version": "2.3",
   "temasEliminados": [
     21,
@@ -19609,7 +19609,7 @@
       "modulosCompletados": 3,
       "totalModulosHabilitados": 14,
       "temasVistos": 22,
-      "totalTemasHabilitados": 58,
+      "totalTemasHabilitados": 55,
       "porcentajeAvance": 40,
       "progresoModulos": {
         "1": {
@@ -21473,7 +21473,7 @@
       "modulosCompletados": 4,
       "totalModulosHabilitados": 14,
       "temasVistos": 30,
-      "totalTemasHabilitados": 58,
+      "totalTemasHabilitados": 55,
       "porcentajeAvance": 52,
       "progresoModulos": {
         "1": {
@@ -22584,8 +22584,8 @@
       "jefe": "79207627",
       "rol": "Estudiante",
       "primerIngreso": "Sin registro",
-      "ultimoIngreso": "30/12/26, 12:58:50 p. m.",
-      "cantidadIngresos": 2,
+      "ultimoIngreso": "30/12/26, 3:51:27 p. m.",
+      "cantidadIngresos": 3,
       "moduloActual": "Sin iniciar",
       "temaActual": "Sin iniciar",
       "ultimoModuloId": null,
