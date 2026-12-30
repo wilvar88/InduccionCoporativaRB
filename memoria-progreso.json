@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T16:29:19.347Z",
+  "ultimaActualizacion": "2026-12-30T16:29:29.801Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -559,7 +559,7 @@
       "audio": "",
       "popup": null,
       "isAddedByAdmin": false,
-      "updatedAt": "2026-12-24T16:59:46.160Z"
+      "updatedAt": "2026-12-30T16:29:29.579Z"
     },
     "69": {
       "colIndex": 69,
@@ -23808,13 +23808,13 @@
       "jefe": "",
       "rol": "Super Administrador",
       "primerIngreso": "5/11/26, 10:33:56 p. m.",
-      "ultimoIngreso": "30/12/26, 11:29:06 a. m.",
-      "cantidadIngresos": 25,
+      "ultimoIngreso": "30/12/26, 11:25:52 a. m.",
+      "cantidadIngresos": 24,
       "moduloActual": "Módulo 6: Política HSE",
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 12,
       "ultimoModuloNombre": "Módulo 12: Herramientas corporativas",
-      "ultimoTemaTitulo": "BUK",
+      "ultimoTemaTitulo": "Correo corporativo",
       "modulosCompletados": 9,
       "totalModulosHabilitados": 14,
       "temasVistos": 40,
@@ -23896,9 +23896,9 @@
           "1": true,
           "2": true,
           "3": true,
-          "col_33": true,
-          "col_32": true,
           "col_31": true,
+          "col_32": true,
+          "col_33": true,
           "col_34": true
         },
         "6": {
@@ -24417,5 +24417,6 @@
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
+  "_syncJsFile": true
 }
