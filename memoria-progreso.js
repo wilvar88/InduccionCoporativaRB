@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-12-30T20:12:25.480Z",
+  "ultimaActualizacion": "2026-12-30T20:26:05.847Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -93,7 +93,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-24T16:53:53.319Z"
+      "updatedAt": "2026-12-30T20:26:05.390Z"
     },
     {
       "colIndex": 1006,
@@ -695,7 +695,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "audio": "",
       "popup": null,
       "isAddedByAdmin": true,
-      "updatedAt": "2026-12-24T16:53:50.361Z"
+      "updatedAt": "2026-12-30T20:26:05.390Z"
     },
     "1006": {
       "colIndex": 1006,
@@ -19600,13 +19600,13 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "jefe": "52.782.882",
       "rol": "Estudiante",
       "primerIngreso": "5/11/26, 9:49:04 p. m.",
-      "ultimoIngreso": "30/12/26, 2:40:59 p. m.",
-      "cantidadIngresos": 13,
+      "ultimoIngreso": "30/12/26, 3:25:11 p. m.",
+      "cantidadIngresos": 15,
       "moduloActual": "Módulo 3: Tecnología y sistemas de recaudo",
       "temaActual": "Estructura tecnológica de recaudo",
-      "ultimoModuloId": 1,
-      "ultimoModuloNombre": "Módulo 1: Bienvenida e introducción corporativa",
-      "ultimoTemaTitulo": "Bienvenida",
+      "ultimoModuloId": 4,
+      "ultimoModuloNombre": "Módulo 4: Tarjetas y medios de acceso",
+      "ultimoTemaTitulo": "Tarjeta básica",
       "modulosCompletados": 3,
       "totalModulosHabilitados": 14,
       "temasVistos": 22,
@@ -23862,13 +23862,13 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "jefe": "",
       "rol": "Super Administrador",
       "primerIngreso": "5/11/26, 10:33:56 p. m.",
-      "ultimoIngreso": "30/12/26, 11:29:06 a. m.",
-      "cantidadIngresos": 25,
+      "ultimoIngreso": "30/12/26, 3:25:46 p. m.",
+      "cantidadIngresos": 27,
       "moduloActual": "Módulo 6: Política HSE",
       "temaActual": "Principios y responsabilidades generales",
-      "ultimoModuloId": 1,
-      "ultimoModuloNombre": "Módulo 1: Bienvenida e introducción corporativa",
-      "ultimoTemaTitulo": "Bienvenida",
+      "ultimoModuloId": 4,
+      "ultimoModuloNombre": "Módulo 4: Tarjetas y medios de acceso",
+      "ultimoTemaTitulo": "Tarjeta básica",
       "modulosCompletados": 9,
       "totalModulosHabilitados": 14,
       "temasVistos": 41,
