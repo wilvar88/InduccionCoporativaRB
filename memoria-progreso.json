@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T20:27:20.379Z",
+  "ultimaActualizacion": "2026-12-30T20:42:38.732Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -18574,8 +18574,8 @@
     "bienvenida": {
       "visible": true,
       "tipo": "audio",
-      "titulo": "",
-      "url": "https://wilvar88.github.io/Audios/Audio bienvenida.mp3"
+      "url": "https://wilvar88.github.io/Audios/Audio bienvenida.mp3",
+      "titulo": ""
     },
     "guias": {
       "general": {
@@ -18689,7 +18689,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18712,7 +18712,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18735,7 +18735,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18758,7 +18758,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18781,7 +18781,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18804,7 +18804,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18827,7 +18827,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18850,7 +18850,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18873,7 +18873,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18896,7 +18896,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18919,7 +18919,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18942,7 +18942,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18965,7 +18965,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -18988,7 +18988,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19011,7 +19011,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19034,7 +19034,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19057,7 +19057,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19080,7 +19080,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19103,7 +19103,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19126,7 +19126,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19149,7 +19149,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19172,7 +19172,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19195,7 +19195,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19218,7 +19218,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19241,7 +19241,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19264,7 +19264,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19287,7 +19287,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19310,7 +19310,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19333,7 +19333,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19356,7 +19356,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19379,7 +19379,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19402,7 +19402,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19425,7 +19425,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19448,7 +19448,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19471,7 +19471,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19494,7 +19494,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19517,7 +19517,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19540,7 +19540,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19563,7 +19563,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19586,7 +19586,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19599,13 +19599,13 @@
       "jefe": "52.782.882",
       "rol": "Estudiante",
       "primerIngreso": "5/11/26, 9:49:04 p. m.",
-      "ultimoIngreso": "30/12/26, 3:25:11 p. m.",
+      "ultimoIngreso": "30/12/26, 3:22:56 p. m.",
       "cantidadIngresos": 15,
       "moduloActual": "Módulo 3: Tecnología y sistemas de recaudo",
       "temaActual": "Estructura tecnológica de recaudo",
       "ultimoModuloId": 4,
       "ultimoModuloNombre": "Módulo 4: Tarjetas y medios de acceso",
-      "ultimoTemaTitulo": "Tarjeta básica",
+      "ultimoTemaTitulo": "Personalizada Plus",
       "modulosCompletados": 3,
       "totalModulosHabilitados": 14,
       "temasVistos": 22,
@@ -19685,7 +19685,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19708,7 +19708,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19731,7 +19731,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19754,7 +19754,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19777,7 +19777,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19800,7 +19800,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19823,7 +19823,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19846,7 +19846,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19869,7 +19869,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19892,7 +19892,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19915,7 +19915,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19938,7 +19938,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -19961,7 +19961,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20007,7 +20007,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20030,7 +20030,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20053,7 +20053,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20076,7 +20076,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20099,7 +20099,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20122,7 +20122,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20145,7 +20145,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20168,7 +20168,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20191,7 +20191,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20214,7 +20214,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20237,7 +20237,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20260,7 +20260,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20283,7 +20283,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20306,7 +20306,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20329,7 +20329,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20352,7 +20352,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20375,7 +20375,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20398,7 +20398,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20421,7 +20421,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20444,7 +20444,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20467,7 +20467,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20490,7 +20490,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20513,7 +20513,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20536,7 +20536,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20559,7 +20559,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20582,7 +20582,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20605,7 +20605,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20628,7 +20628,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20651,7 +20651,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20674,7 +20674,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20697,7 +20697,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20720,7 +20720,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20743,7 +20743,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20766,7 +20766,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20812,7 +20812,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20835,7 +20835,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20858,7 +20858,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20881,7 +20881,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20904,7 +20904,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20927,7 +20927,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20950,7 +20950,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20973,7 +20973,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -20996,7 +20996,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21019,7 +21019,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21042,7 +21042,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21065,7 +21065,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21088,7 +21088,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21111,7 +21111,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21134,7 +21134,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21157,7 +21157,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21180,7 +21180,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21203,7 +21203,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21226,7 +21226,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21249,7 +21249,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21272,7 +21272,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21305,7 +21305,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21328,7 +21328,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21374,7 +21374,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21397,7 +21397,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21420,7 +21420,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21443,7 +21443,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21564,7 +21564,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21597,7 +21597,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21620,7 +21620,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21643,7 +21643,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21666,7 +21666,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21689,7 +21689,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21712,7 +21712,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21735,7 +21735,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21758,7 +21758,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21791,7 +21791,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21814,7 +21814,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21837,7 +21837,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21860,7 +21860,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21883,7 +21883,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21906,7 +21906,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21929,7 +21929,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21952,7 +21952,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21975,7 +21975,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -21998,7 +21998,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22021,7 +22021,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22044,7 +22044,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22067,7 +22067,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22090,7 +22090,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22113,7 +22113,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22136,7 +22136,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22159,7 +22159,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22182,7 +22182,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22205,7 +22205,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22228,7 +22228,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22251,7 +22251,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22274,7 +22274,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22297,7 +22297,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22320,7 +22320,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22343,7 +22343,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22366,7 +22366,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22389,7 +22389,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22412,7 +22412,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22435,7 +22435,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22458,7 +22458,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22481,7 +22481,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22504,7 +22504,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22527,7 +22527,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22550,7 +22550,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22573,7 +22573,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 13,
       "temasVistos": 0,
-      "totalTemasHabilitados": 53,
+      "totalTemasHabilitados": 54,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22596,7 +22596,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22619,7 +22619,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22642,7 +22642,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22665,7 +22665,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22688,7 +22688,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22711,7 +22711,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22734,7 +22734,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22757,7 +22757,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22780,7 +22780,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22803,7 +22803,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22826,7 +22826,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22849,7 +22849,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22872,7 +22872,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22895,7 +22895,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22918,7 +22918,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22941,7 +22941,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22964,7 +22964,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -22987,7 +22987,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23010,7 +23010,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23033,7 +23033,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23056,7 +23056,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23079,7 +23079,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23102,7 +23102,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23125,7 +23125,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23148,7 +23148,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23171,7 +23171,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23194,7 +23194,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23217,7 +23217,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23240,7 +23240,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23263,7 +23263,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23286,7 +23286,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23309,7 +23309,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23332,7 +23332,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23355,7 +23355,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23378,7 +23378,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23401,7 +23401,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23424,7 +23424,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23447,7 +23447,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23470,7 +23470,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23493,7 +23493,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23516,7 +23516,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23539,7 +23539,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23562,7 +23562,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23585,7 +23585,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23608,7 +23608,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23631,7 +23631,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23654,7 +23654,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23677,7 +23677,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23700,7 +23700,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23723,7 +23723,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23746,7 +23746,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23769,7 +23769,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23792,7 +23792,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23825,7 +23825,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23848,7 +23848,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -23867,7 +23867,7 @@
       "temaActual": "Principios y responsabilidades generales",
       "ultimoModuloId": 4,
       "ultimoModuloNombre": "Módulo 4: Tarjetas y medios de acceso",
-      "ultimoTemaTitulo": "Tarjeta básica",
+      "ultimoTemaTitulo": "Condiciones y Usos",
       "modulosCompletados": 9,
       "totalModulosHabilitados": 14,
       "temasVistos": 41,
@@ -23949,9 +23949,9 @@
           "1": true,
           "2": true,
           "3": true,
-          "col_31": true,
-          "col_32": true,
           "col_33": true,
+          "col_32": true,
+          "col_31": true,
           "col_34": true
         },
         "6": {
@@ -24007,7 +24007,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24030,7 +24030,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24076,7 +24076,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24099,7 +24099,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24122,7 +24122,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24145,7 +24145,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24168,7 +24168,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24191,7 +24191,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24214,7 +24214,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24260,7 +24260,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24283,7 +24283,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24306,7 +24306,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24329,7 +24329,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24352,7 +24352,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24375,7 +24375,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24398,7 +24398,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24421,7 +24421,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24444,7 +24444,7 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     },
@@ -24467,11 +24467,10 @@
       "modulosCompletados": 0,
       "totalModulosHabilitados": 12,
       "temasVistos": 0,
-      "totalTemasHabilitados": 51,
+      "totalTemasHabilitados": 52,
       "porcentajeAvance": 0,
       "progresoModulos": {}
     }
   },
-  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA==",
-  "_syncJsFile": true
+  "_syncVault": "BwOR84V1kVMWHJSv.QBnr6clhaTFC2fDPSyTzGA==.ebsz1iIcjkECsEXK3LqzNgMxFmsUTA2rgoFqLVwTkm9FObaCYacllA=="
 }
