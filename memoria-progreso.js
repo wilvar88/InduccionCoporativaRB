@@ -1,6 +1,6 @@
 // Archivo de memoria inicial compatible con apertura local (file://) y sincronizado con memoria-progreso.json
 window.RB_MEMORIA_INICIAL_JSON = {
-  "ultimaActualizacion": "2026-12-30T19:39:34.160Z",
+  "ultimaActualizacion": "2026-12-30T20:12:25.480Z",
   "version": "2.4",
   "temasEliminados": [
     21,
@@ -18571,7 +18571,7 @@ window.RB_MEMORIA_INICIAL_JSON = {
     }
   },
   "configuracionApp": {
-    "updatedAt": "2026-12-30T19:39:33.848Z",
+    "updatedAt": "2026-12-30T20:12:25.225Z",
     "bienvenida": {
       "visible": true,
       "tipo": "audio",
@@ -18580,11 +18580,11 @@ window.RB_MEMORIA_INICIAL_JSON = {
     },
     "guias": {
       "general": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Recorrido general de la herramienta.mp3",
         "tour": ""
       },
       "categorias": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Menú de módulos.mp3",
         "tour": ""
       },
       "banner": {
@@ -18592,15 +18592,15 @@ window.RB_MEMORIA_INICIAL_JSON = {
         "tour": ""
       },
       "modulos": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Tarjetas de módulos.mp3",
         "tour": ""
       },
       "visor": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Visor de temas.mp3",
         "tour": ""
       },
       "evaluacion": {
-        "audio": "",
+        "audio": "https://wilvar88.github.io/Audios/Evaluación final.mp3",
         "tour": ""
       }
     },
@@ -19600,13 +19600,13 @@ window.RB_MEMORIA_INICIAL_JSON = {
       "jefe": "52.782.882",
       "rol": "Estudiante",
       "primerIngreso": "5/11/26, 9:49:04 p. m.",
-      "ultimoIngreso": "30/12/26, 1:50:44 p. m.",
-      "cantidadIngresos": 12,
+      "ultimoIngreso": "30/12/26, 2:40:59 p. m.",
+      "cantidadIngresos": 13,
       "moduloActual": "Módulo 3: Tecnología y sistemas de recaudo",
       "temaActual": "Estructura tecnológica de recaudo",
       "ultimoModuloId": 1,
       "ultimoModuloNombre": "Módulo 1: Bienvenida e introducción corporativa",
-      "ultimoTemaTitulo": "Objetivo de la inducción",
+      "ultimoTemaTitulo": "Bienvenida",
       "modulosCompletados": 3,
       "totalModulosHabilitados": 14,
       "temasVistos": 22,
